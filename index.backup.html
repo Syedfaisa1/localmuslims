@@ -1,0 +1,1970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Local Muslims — Halal Food You Can Verify, Masjids &amp; Iqamah Times | Dallas–Fort Worth</title>
+<meta name="description" content="Local Muslims brings halal food you can verify, your masjid's iqamah times, and Muslim-owned businesses into one place, starting in Dallas–Fort Worth. Free, no tracking, and no account needed."/>
+<!-- Stylesheets -->
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="images/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/favicon.png" rel="icon" type="image/x-icon"/>
+<!-- Responsive -->
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<style>
+.preloader, #preloader, [class*="preloader"] {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+.causes-block .halal-meta-box {
+  background: #fbfdfc;
+  border: 1px solid #e1eee5;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 18px 0;
+  text-align: left;
+}
+.causes-block .halal-meta-item {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #3e4e46;
+  margin-bottom: 10px;
+}
+.causes-block .halal-meta-item:last-child {
+  margin-bottom: 0;
+}
+.causes-block .halal-meta-item strong {
+  color: #0E4D3A;
+  font-weight: 700;
+  display: inline-block;
+  min-width: 110px;
+}
+.causes-block .halal-meta-item i {
+  color: #10551F;
+  margin-right: 6px;
+}
+.gap-card-box {
+  background: #ffffff;
+  border: 1px solid #e6eeea;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+  transition: all 0.3s ease;
+}
+.gap-card-box:hover {
+  border-color: #0E4D3A;
+  transform: translateY(-2px);
+}
+.gap-card-box .gap-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #0E4D3A;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gap-card-box .gap-text {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #555;
+  margin: 0;
+}
+.listing-form-select {
+  width: 100%;
+  height: 60px;
+  background: #ffffff;
+  border: 1px solid #e1e8e3;
+  border-radius: 10px;
+  padding: 0 20px;
+  font-size: 15px;
+  color: #333;
+}
+.listing-form-textarea {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e1e8e3;
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-size: 15px;
+  color: #333;
+  min-height: 120px;
+}
+.badge-highlight-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 50px;
+  background: rgba(14, 77, 58, 0.08);
+  color: #0E4D3A;
+  font-weight: 600;
+  font-size: 13px;
+  margin: 4px;
+}
+.hero-badges-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+.hero-badges-wrap .badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  border-radius: 30px;
+  font-size: 13.5px;
+  font-weight: 500;
+  backdrop-filter: blur(4px);
+}
+.who-box-item {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.who-box-item .who-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #666;
+  margin-top: 10px;
+  padding: 0 15px 15px;
+}
+
+/* ==========================================================================
+   LOCAL MUSLIMS — PRODUCTION CARD & NAVBAR STYLES
+   ========================================================================== */
+
+/* Reading Progress Bar */
+#reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #1f5f3e, #8dc63f, #c5e17e);
+  z-index: 999999;
+  width: 0%;
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+/* Perfect 3-Column Centered Navbar */
+.header-style-one .header-lower .main-box {
+  display: grid !important;
+  grid-template-columns: 1fr auto 1fr !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+.header-style-one .header-lower .logo-box {
+  justify-self: start !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: auto !important;
+}
+.header-style-one .header-lower .nav-outer {
+  justify-self: center !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+  width: auto !important;
+}
+.header-style-one .header-lower .nav-outer .main-menu {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+.header-style-one .header-lower .nav-outer .main-menu .navigation {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  list-style: none !important;
+  gap: 26px !important;
+}
+.header-style-one .header-lower .nav-outer .main-menu .navigation > li {
+  margin: 0 !important;
+  padding: 26px 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+.header-style-one .header-lower .nav-outer .main-menu .navigation > li > a {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.2px !important;
+  color: #123824 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 6px 0 !important;
+  transition: color 200ms ease !important;
+}
+.header-style-one .header-lower .nav-outer .main-menu .navigation > li > a:hover,
+.header-style-one .header-lower .nav-outer .main-menu .navigation > li.current > a {
+  color: #1f5f3e !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+.header-style-one .header-lower .action-box {
+  justify-self: end !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  margin: 0 !important;
+  gap: 16px !important;
+}
+
+/* Sticky Header Centering */
+.sticky-header .inner-container {
+  display: grid !important;
+  grid-template-columns: 1fr auto 1fr !important;
+  align-items: center !important;
+}
+.sticky-header .logo {
+  justify-self: start !important;
+}
+.sticky-header .nav-outer {
+  justify-self: center !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+.sticky-header .main-menu .navigation {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 26px !important;
+}
+.sticky-header .main-menu .navigation > li {
+  margin: 0 !important;
+}
+.sticky-header .main-menu .navigation > li > a {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Dropdown Menu */
+.main-menu .navigation > li.dropdown > ul {
+  position: absolute !important;
+  left: 0 !important;
+  top: 100% !important;
+  min-width: 250px !important;
+  background: #ffffff !important;
+  border-radius: 14px !important;
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.12) !important;
+  border: 1px solid rgba(40, 87, 65, 0.12) !important;
+  padding: 10px 0 !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transform: translateY(10px) !important;
+  transition: all 250ms ease !important;
+  display: block !important;
+  z-index: 9999 !important;
+}
+.main-menu .navigation > li.dropdown:hover > ul {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+}
+.main-menu .navigation > li.dropdown > ul > li {
+  width: 100% !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.main-menu .navigation > li.dropdown > ul > li > a {
+  padding: 10px 22px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #2c3e35 !important;
+  display: block !important;
+  transition: all 200ms ease !important;
+  line-height: 1.4 !important;
+}
+.main-menu .navigation > li.dropdown > ul > li:hover > a {
+  background: rgba(31, 95, 62, 0.08) !important;
+  color: #1f5f3e !important;
+  padding-left: 26px !important;
+}
+
+/* Causes Cards */
+.causes-block .inner-block {
+  padding: 35px 28px !important;
+  background: #ffffff !important;
+  border-radius: 20px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+  border: 1px solid rgba(40, 87, 65, 0.12) !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+.causes-block:hover .inner-block {
+  transform: translateY(-8px) scale(1.01) !important;
+  box-shadow: 0 20px 45px rgba(13, 62, 34, 0.14) !important;
+  border-color: rgba(13, 62, 34, 0.35) !important;
+}
+.causes-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.card-icon-avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: #eef7f0;
+  color: #1f5f3e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  transition: all 0.3s ease;
+}
+.causes-block:hover .card-icon-avatar {
+  background: #1f5f3e;
+  color: #ffffff;
+  transform: scale(1.08) rotate(5deg);
+}
+
+/* Service Cards */
+.service-icon-box {
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+}
+.service-icon-circle {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(197, 225, 126, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  color: #c5e17e;
+  transition: all 400ms ease;
+}
+.service-block:hover .service-icon-circle {
+  background: #c5e17e;
+  color: #0d3e22;
+  transform: scale(1.1);
+  border-color: #c5e17e;
+  box-shadow: 0 0 30px rgba(197, 225, 126, 0.4);
+}
+.service-block .inner-box {
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 350ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.service-block:hover .inner-box {
+  transform: translateY(-8px);
+}
+
+/* Event / Highlights Cards */
+.event-block .inner-box {
+  display: block !important;
+  padding: 45px 50px !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(40, 87, 65, 0.12) !important;
+  border-radius: 30px !important;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05) !important;
+  margin-bottom: 30px !important;
+  transition: all 350ms ease !important;
+}
+.event-block:hover .inner-box {
+  box-shadow: 0 20px 50px rgba(13, 62, 34, 0.12) !important;
+  border-color: rgba(13, 62, 34, 0.3) !important;
+}
+.event-focus-badge {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.focus-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #1f5f3e;
+  color: #ffffff;
+  padding: 7px 18px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: transform 0.2s ease;
+}
+.event-block:hover .focus-pill {
+  transform: scale(1.05);
+}
+.badge-accent {
+  color: #1f5f3e;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Highway Route Drawing Animation Box */
+.route-animation-card {
+  background: #f7faf7;
+  border-radius: 20px;
+  padding: 25px 20px;
+  margin-top: 25px;
+  border: 1px solid rgba(40, 87, 65, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+.route-stops-timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  position: relative;
+  z-index: 2;
+}
+.route-stop-node {
+  background: #ffffff;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(40, 87, 65, 0.1);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+.route-stop-node:hover {
+  transform: translateY(-4px);
+  border-color: #1f5f3e;
+  box-shadow: 0 8px 24px rgba(31, 95, 62, 0.12);
+}
+.route-node-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #eef7f0;
+  color: #1f5f3e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+.route-node-info h6 {
+  margin: 0 0 3px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #123824;
+}
+.route-node-info p {
+  margin: 0;
+  font-size: 12px;
+  color: #555;
+  line-height: 1.4;
+}
+.route-node-info .route-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1f5f3e;
+  background: #e4f3e8;
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-top: 5px;
+}
+.route-highway-line {
+  position: relative;
+  height: 6px;
+  background: #e0eade;
+  border-radius: 10px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+.route-highway-progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #1f5f3e, #8dc63f);
+  border-radius: 10px;
+  transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Who It's For Cards */
+.team-block-two .inner-box {
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(40, 87, 65, 0.12) !important;
+  border-radius: 24px !important;
+  padding: 35px 25px 30px !important;
+  text-align: center !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04) !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  transition: all 350ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+.team-block-two:hover .inner-box {
+  transform: translateY(-8px) scale(1.02) !important;
+  box-shadow: 0 18px 40px rgba(13, 62, 34, 0.12) !important;
+  border-color: rgba(13, 62, 34, 0.3) !important;
+}
+.team-block-two .inner-box .content-box {
+  position: static !important;
+  background: transparent !important;
+  padding: 0 !important;
+  width: 100% !important;
+  display: block !important;
+  margin-bottom: 12px !important;
+}
+.who-icon-circle {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #eef7f0;
+  color: #1f5f3e;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+  transition: all 300ms ease;
+}
+.team-block-two:hover .who-icon-circle {
+  background: #1f5f3e;
+  color: #ffffff;
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* Blog Cards */
+.blog-post .inner-box {
+  background: #ffffff !important;
+  border-radius: 24px !important;
+  border: 1px solid rgba(40, 87, 65, 0.12) !important;
+  padding: 35px 30px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  transition: all 300ms ease !important;
+}
+.blog-post:hover .inner-box {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(13, 62, 34, 0.12) !important;
+  border-color: rgba(13, 62, 34, 0.3) !important;
+}
+.blog-post .inner-box .content-box {
+  position: static !important;
+  transform: none !important;
+  padding: 0 !important;
+  filter: none !important;
+  background: transparent !important;
+}
+.blog-icon-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.blog-icon-circle {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #eef7f0;
+  color: #1f5f3e;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 300ms ease;
+}
+.blog-post:hover .blog-icon-circle {
+  background: #1f5f3e;
+  color: #ffffff;
+}
+
+/* Live Prayer Status Banner */
+.prayer-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #123824;
+  color: #c5e17e;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.live-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8dc63f;
+  box-shadow: 0 0 10px #8dc63f;
+  animation: pulseLive 1.5s infinite ease-in-out;
+}
+@keyframes pulseLive {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.6); opacity: 0.6; }
+}
+
+/* Micro-Shimmer on Primary Buttons */
+.theme-btn.btn-style-one {
+  position: relative;
+  overflow: hidden;
+}
+.theme-btn.btn-style-one::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.4) 50%, rgba(255,255,255,0) 100%);
+  transform: rotate(30deg);
+  animation: btnSweep 4s infinite ease-in-out;
+  pointer-events: none;
+}
+@keyframes btnSweep {
+  0% { left: -60%; }
+  30% { left: 140%; }
+  100% { left: 140%; }
+}
+
+</style>
+</head>
+<body>
+<div id="reading-progress"></div>
+<div class="page-wrapper">
+<!-- Main Header-->
+<header class="main-header header-style-one">
+<div class="outer-container">
+<div class="header-lower anim-fade-move" data-delay="0.25">
+<div class="inner-container">
+<!-- Main box -->
+<div class="main-box">
+<div class="logo-box">
+<div class="logo">
+<a href="index.html"><img alt="Local Muslims Logo" src="images/logo.png"/></a>
+</div>
+</div>
+<!--Nav Box-->
+<div class="nav-outer">
+<nav class="nav main-menu">
+<ul class="navigation">
+<li class="current"><a href="#top">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#causes">How Halal Works</a></li>
+<li><a href="#time">Prayer Times</a></li>
+<li class="dropdown"><a href="#services">Features</a>
+    <ul>
+        <li><a href="#services">App Features</a></li>
+        <li><a href="#highlights">Highway &amp; Trip Highlights</a></li>
+        <li><a href="#who-its-for">Who It's For</a></li>
+        <li><a href="#faqs">Frequently Asked Questions</a></li>
+    </ul>
+    <div class="dropdown-btn"><span class="fa fa-angle-down"></span></div>
+</li>
+<li><a href="#donation">For Masjids</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+<div class="action-box">
+<a class="btn-style-five" href="#contact">Get Notified</a>
+<!-- Mobile Nav toggler -->
+<div class="mobile-nav-toggler">
+<div class="shape-line-img"><i class="fas fa-bars"></i></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mobile Menu  -->
+<div class="mobile-menu">
+<div class="menu-backdrop"></div>
+<nav class="menu-box">
+<div class="upper-box">
+<div class="nav-logo">
+<a href="index.html"><img alt="Local Muslims" src="images/logo-2.png"/></a>
+</div>
+<div class="close-btn"><i class="icon fa fa-times"></i></div>
+</div>
+<ul class="navigation clearfix">
+<!-- Loaded automatically via script.js -->
+</ul>
+<ul class="contact-list-one">
+<li>
+<i class="icon lnr-icon-envelope1"></i>
+<span class="title">Email Us</span>
+<div class="text"><a href="mailto:hello@localmuslims.com">hello@localmuslims.com</a></div>
+</li>
+</ul>
+<ul class="social-links">
+<li><a href="#top"><i class="icon fab fa-x-twitter"></i></a></li>
+<li><a href="#top"><i class="icon fab fa-facebook-f"></i></a></li>
+<li><a href="#top"><i class="icon fab fa-instagram"></i></a></li>
+</ul>
+</nav>
+</div>
+<!-- End Mobile Menu -->
+<!-- Sticky Header  -->
+<div class="sticky-header">
+<div class="auto-container">
+<div class="inner-container">
+<!--Logo-->
+<div class="logo">
+<a href="index.html"><img alt="Local Muslims" src="images/logo.png"/></a>
+</div>
+<!--Right Col-->
+<div class="nav-outer">
+<!-- Main Menu -->
+<nav class="main-menu">
+<div class="navbar-collapse show collapse clearfix">
+<ul class="navigation clearfix">
+<!-- Populated via JS -->
+</ul>
+</div>
+</nav>
+<!-- Mobile Navigation Toggler -->
+<div class="mobile-nav-toggler"><span class="icon lnr-icon-bars"></span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Sticky Menu -->
+</header>
+<!--End Main Header -->
+
+<div id="smooth-wrapper">
+<div id="smooth-content">
+
+<!-- Banner section -->
+<section class="banner-section" id="top">
+<div class="outer-box">
+<div class="leaf"><img alt="Image" class="animation__arryUpDown" src="images/shape/banner-leaf.png"/></div>
+<div class="inner-box">
+<div class="row g-5 align-items-end">
+<div class="col-xl-11 col-lg-12">
+<div class="banner-content">
+<span class="sub-title wow fadeInUp" data-wow-delay=".3s">Bismillahir Rahmanir Rahim • Dallas–Fort Worth, TX • Coming to iOS, Android &amp; Web</span>
+<div class="h1 title wa_title_spilt_1">Halal food, masjids and Muslim businesses near you.</div>
+<p class="text mt-25 wow fadeInUp" data-wow-delay=".4s" style="font-size:18px;line-height:1.6;color:rgba(255,255,255,0.9);max-width:680px;">Built around three everyday questions: where can I eat that is halal and why is it called halal, what time is iqamah at my masjid today, and where can I pray and eat on a road trip. 100% free, zero tracking, and no account needed.</p>
+<div class="btn-box mt-30 wow fadeInUp" data-wow-delay=".5s">
+<a class="theme-btn btn-style-one mr-10 mb-2 mb-sm-0" href="#contact">
+<span class="btn-arrow-left"><i class="fal fa-arrow-right"></i></span>
+<span class="btn-title">Notify Me at Launch</span>
+<span class="btn-arrow-right"><i class="fal fa-arrow-right"></i></span>
+</a>
+<a class="theme-btn btn-style-two" href="#donation">
+<span class="btn-arrow-left"><i class="fa-solid fa-mosque"></i></span>
+<span class="btn-title">I Run a Masjid or Business</span>
+<span class="btn-arrow-right"><i class="fa-solid fa-mosque"></i></span>
+</a>
+</div>
+<div class="hero-badges-wrap wow fadeInUp" data-wow-delay=".6s">
+<span class="badge-pill"><i class="fa-solid fa-badge-check"></i> Verified Halal Evidence</span>
+<span class="badge-pill"><i class="fa-solid fa-mosque"></i> 60+ DFW Masjids &amp; Live Iqamah</span>
+<span class="badge-pill"><i class="fa-solid fa-route"></i> Road Trips with Prayer Stops</span>
+<span class="badge-pill"><i class="fa-solid fa-shield-halved"></i> Zero Tracking &amp; No Account</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sec-bg ripple-image ripples z-0"><img alt="Banner Background" src="images/banner/banner-bg.jpg"/></div>
+<div class="shape1"><img alt="Shape" src="images/shape/banner-shape1.png"/></div>
+<div class="shape2"><img alt="Shape" src="images/shape/banner-shape2.png"/></div>
+</div>
+</section>
+<!-- End Banner section -->
+
+<!-- About Section -->
+<section class="about-section pt-120" id="about">
+<div class="container">
+<div class="row g-4 justify-content-center">
+<div class="col-xl-6 col-lg-9 image-column">
+<div class="inner-column">
+<div class="image-box wow fadeInUp" data-wow-delay=".3s">
+<figure class="image overlay-anim">
+<img alt="DFW Community" src="images/about/about-image1.jpg"/>
+</figure>
+<div class="image-bg">
+<img alt="Shape" src="images/shape/about-image1-shape.png"/>
+</div>
+</div>
+
+<div class="shape">
+<img alt="Leaf Shape" class="animation__arryUpDown" src="images/shape/about-leaf.png"/>
+</div>
+</div>
+</div>
+<div class="col-xl-6 content-column">
+<div class="inner-column">
+<div class="sec-title mb-30">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Welcome to Local Muslims • Why It Exists</span>
+<div class="h2 title tm-itm-title tm-itm-anim">Built for How Our Community Looks Things Up</div>
+<p class="text mt-20 wow fadeInUp" data-wow-delay=".3s">Local Muslims targets four everyday gaps in how Muslims find things locally. We are launching in Dallas–Fort Worth—home to one of the largest Muslim populations in the United States, spanning over 60+ Sunni and Shia masjids and thousands of halal eateries and Muslim-owned businesses across the Metroplex.</p>
+</div>
+
+<!-- Tabs Nav -->
+<div class="about-tab">
+<ul class="nav nav-tabs" id="missionVisionTab" role="tablist">
+<li class="nav-item wow fadeInUp" data-wow-delay=".3s" role="presentation">
+<button class="nav-link active" data-bs-target="#mission" data-bs-toggle="tab" id="mission-tab" role="tab" type="button">
+Our Mission
+<svg class="icon" fill="none" height="9" viewbox="0 0 16 9" width="16" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 9C7.5 2 2.66667 0.833333 0 0H16C10 0 8.5 5.5 8 9Z" fill="#0C2F25"></path>
+</svg>
+</button>
+</li>
+<li class="nav-item wow fadeInUp" data-wow-delay=".5s" role="presentation">
+<button class="nav-link" data-bs-target="#vision" data-bs-toggle="tab" id="vision-tab" role="tab" type="button">
+Our Vision
+<svg class="icon" fill="none" height="9" viewbox="0 0 16 9" width="16" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 9C7.5 2 2.66667 0.833333 0 0H16C10 0 8.5 5.5 8 9Z" fill="#0C2F25"></path>
+</svg>
+</button>
+</li>
+</ul>
+<!-- Tabs Content -->
+<div class="tab-content" id="missionVisionTabContent">
+<div class="tab-pane fade show active" id="mission" role="tabpanel">
+<div class="about-block wow fadeInUp" data-wow-delay=".5s">
+<div class="inner-box">To bring halal food you can verify, your masjid's iqamah times, and Muslim-owned businesses into one trusted place—grounded in evidence instead of generic labels, privacy by design, zero paywalls, and community empowerment with no tracking and no user accounts required.</div>
+<img alt="Border" src="images/shape/about-border.png"/>
+</div>
+</div>
+<div class="tab-pane fade" id="vision" role="tabpanel">
+<div class="about-block">
+<div class="inner-box">A connected community where everyday Muslim questions are answered effortlessly: knowing the exact source behind every halal meal, keeping congregational prayer at the center of each day, and supporting local Muslim enterprises across DFW and every highway route with complete peace of mind.</div>
+<img alt="Border" src="images/shape/about-border.png"/>
+</div>
+</div>
+</div>
+</div>
+
+<!-- 4 Gaps We Solve -->
+<div class="row g-2 mt-20">
+<div class="col-sm-6">
+<div class="gap-card-box">
+<div class="gap-title"><i class="fa-solid fa-circle-exclamation text-warning"></i> 1. "Halal" Says Little</div>
+<p class="gap-text">Certification in the US is voluntary with no single national standard. We show whether it's certified, owner-backed, or community-reported.</p>
+</div>
+</div>
+<div class="col-sm-6">
+<div class="gap-card-box">
+<div class="gap-title"><i class="fa-solid fa-clock text-success"></i> 2. Iqamah Times Scatter</div>
+<p class="gap-text">Masjid iqamah schedules shift constantly. We put your home masjid first with calculated prayer times and congregational iqamah.</p>
+</div>
+</div>
+<div class="col-sm-6">
+<div class="gap-card-box">
+<div class="gap-title"><i class="fa-solid fa-road text-primary"></i> 3. Trips Break Salah</div>
+<p class="gap-text">Driving long distances requires juggling prayer times and halal meals. We place masjids and halal food along your highway route.</p>
+</div>
+</div>
+<div class="col-sm-6">
+<div class="gap-card-box">
+<div class="gap-title"><i class="fa-solid fa-map-location-dot text-info"></i> 4. DFW is Vast &amp; Spread Out</div>
+<p class="gap-text">With 60+ masjids across sprawling North Texas suburbs, we unify reliable listings into one verified local directory.</p>
+</div>
+</div>
+</div>
+
+<div class="text-center text-sm-start mt-30 wow fadeInUp" data-wow-delay=".7s">
+<a class="theme-btn btn-style-one" href="#causes">
+<span class="btn-arrow-left"><i class="fal fa-arrow-right"></i></span>
+<span class="btn-title">Explore How Halal Works</span>
+<span class="btn-arrow-right"><i class="fal fa-arrow-right"></i></span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End About Section -->
+
+<!-- Causes / How Halal Works Section -->
+<section class="our-causes pt-120" id="causes">
+<div class="floating-img-1 bounce-y"><img alt="Decoration" src="images/icon/obj-img-1.png"/></div>
+<div class="container">
+<div class="row">
+<div class="col-lg-8 mx-auto">
+<div class="sec-title text-center mb-60">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Feature 1 • Halal Source Transparency</span>
+<div class="h2 title tm-itm-title tm-itm-anim">We Show the Source, So You Make the Call</div>
+<p class="text mt-15" style="font-size:16px;color:#555;">Because standards differ from person to person, the app avoids one blanket "halal" label. In the US, halal certification is voluntary and independent bodies (such as HMS, HFSAA, ISA, and AHF) each apply their own rules. We give you the evidence and leave the decision to you: <strong>"You decide what you're comfortable with."</strong></p>
+</div>
+</div>
+</div>
+<div class="row g-4">
+<!-- Source 1: Certifier -->
+<div class="col-xl-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+<div class="causes-block">
+<div class="inner-block">
+
+<div class="content-box">
+<div class="causes-card-header"><div class="card-icon-avatar"><i class="fa-solid fa-stamp"></i></div><div class="tag">Third-Party Audit</div></div>
+<div class="h4 title"><a href="#causes">The Certifier (Named)</a></div>
+<div class="text">A recognized third-party body inspected the business, and you can look that body up. Independent certifiers (e.g. HMS, HFSAA, ISA, AHF) differ in rules—like machine vs. hand slaughter or stunning—so seeing the actual certifier name gives you the facts to verify their standards.</div>
+<div class="halal-meta-box">
+<div class="halal-meta-item">
+<i class="fa-solid fa-check-circle"></i><strong>What it tells you:</strong> A third-party body audited the business and supplier chain.
+</div>
+<div class="halal-meta-item">
+<i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> Certifiers differ in standards; a specific name matters more than a generic badge.
+</div>
+</div>
+<a class="btn-style-six" href="#services">See App Features</a>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Source 2: Owner -->
+<div class="col-xl-4 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+<div class="causes-block">
+<div class="inner-block">
+
+<div class="content-box">
+<div class="causes-card-header"><div class="card-icon-avatar"><i class="fa-solid fa-user-check"></i></div><div class="tag">Owner Statement</div></div>
+<div class="h4 title"><a href="#causes">The Owner Verified</a></div>
+<div class="text">The Muslim business owner explicitly states their food is halal and personally guarantees halal meats and kitchen practices, backed by supplier invoices and direct assurance. We label this clearly as an owner statement rather than an outside audit so you know the basis.</div>
+<div class="halal-meta-box">
+<div class="halal-meta-item">
+<i class="fa-solid fa-user-shield"></i><strong>What it tells you:</strong> The business explicitly states its food and sourcing are halal.
+</div>
+<div class="halal-meta-item">
+<i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> It is a direct statement, not an outside audit, so you judge the owner's word.
+</div>
+</div>
+<a class="btn-style-six" href="#services">See App Features</a>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Source 3: Community -->
+<div class="col-xl-4 col-md-6 wow fadeInUp" data-wow-delay=".7s">
+<div class="causes-block">
+<div class="inner-block">
+
+<div class="content-box">
+<div class="causes-card-header"><div class="card-icon-avatar"><i class="fa-solid fa-users"></i></div><div class="tag">Diner Reports</div></div>
+<div class="h4 title"><a href="#causes">The Community Reported</a></div>
+<div class="text">Where no certificate or official owner statement exists, local diners and community members who eat there share verified dining reports on menu items, halal meat suppliers, and preparation. Provides crucial visibility for local favorites while maintaining transparency.</div>
+<div class="halal-meta-box">
+<div class="halal-meta-item">
+<i class="fa-solid fa-users"></i><strong>What it tells you:</strong> People who eat there regularly report it as halal.
+</div>
+<div class="halal-meta-item">
+<i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> Useful where no certificate exists, but only as strong as the reports behind it.
+</div>
+</div>
+<a class="btn-style-six" href="#services">See App Features</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End Causes Section -->
+
+<!-- Time Section: Prayer & Iqamah Times -->
+<section class="time-section" id="time">
+<div class="floating-img-1 bounce-y"><img alt="Shape" src="images/icon/obj-img-2.png"/></div>
+<div class="container">
+<div class="sec-title text-center mb-60">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Feature 2 • Home Masjid First</span>
+<div class="h2 title tm-itm-title tm-itm-anim">Your Masjid's Prayer &amp; Iqamah Times</div>
+<p class="text mt-15" style="max-width:760px;margin:15px auto 0;">Prayer times (adhan) mark the start of each prayer window, while iqamah is when the congregation stands together at your masjid. Set your home masjid once—Local Muslims opens directly to today's verified times without having to hunt through masjid websites.<br/><strong>Stored privately on your device • Calculated dynamically • No account or sign-in needed.</strong></p>
+</div>
+</div>
+<div class="outer-box">
+<div class="row justify-content-center">
+<!-- Fajr -->
+<div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+<div class="time-block">
+<div class="icon">
+<svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.02 15.299c0-5.268-4.269-9.548-9.526-9.548s-9.526 4.28-9.526 9.548c0 .667.069 1.311.195 1.944-1.882.506-3.707 1.161-5.474 1.978.172.552.378 1.081.608 1.599C3.73 26.227 9.147 30 15.46 30c6.312 0 11.741-3.773 14.163-9.191.229-.518.436-1.059.608-1.611-1.756-.805-3.569-1.449-5.429-1.955.126-.621.195-1.277.195-1.944h.023ZM7.678 15.299c0-4.314 3.501-7.834 7.816-7.834s7.816 3.509 7.816 7.834c0 .529-.057 1.035-.149 1.53-2.49-.541-5.05-.829-7.667-.829s-5.176.277-7.667.829c-.103-.495-.149-1.013-.149-1.53ZM7.54 6.936 4.614 4.003 3.409 5.211l2.972 2.979c.356-.448.734-.874 1.159-1.254ZM28.004 5.222 26.799 4.015 23.643 7.178c.402.403.781.84 1.125 1.3l3.236-3.255ZM16.332 3.819V0h-1.71v3.819c.287-.023.563-.035.85-.035s.574.012.86.035ZM3.902 15.38c0-.311.012-.621.035-.932H0v1.714h3.937c-.012-.253-.023-.517-.023-.782ZM27.006 14.448c.023.31.034.621.034.931 0 .265 0 .518-.023.782H31v-1.714h-3.994Z"></path>
+</svg>
+<div class="h5 title">Fajr</div>
+</div>
+<div class="content">
+<div class="h6 title"> <span>Adhan</span> Iqamah</div>
+<div class="h6 title"> <span>5:38 am </span> 6:15 am</div>
+</div>
+</div>
+</div>
+<!-- Zuhr -->
+<div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+<div class="time-block">
+<div class="icon">
+<svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.494 5.763c-5.256 0-9.526 4.279-9.526 9.548s4.27 9.548 9.526 9.548 9.526-4.279 9.526-9.548-4.27-9.548-9.526-9.548Zm0 17.381c-4.304 0-7.816-3.508-7.816-7.833s3.501-7.834 7.816-7.834 7.816 3.509 7.816 7.834-3.501 7.833-7.816 7.833ZM6.393 22.408l-2.973 2.979 1.205 1.208 2.927-2.933a9.9 9.9 0 0 1-1.159-1.254ZM23.643 23.443l3.156 3.163 1.205-1.208-3.236-3.244c-.344.46-.711.897-1.125 1.3ZM14.622 26.342V30h1.71v-3.658a9.9 9.9 0 0 1-1.71 0ZM3.948 16.162a9.8 9.8 0 0 1-.035-.851c0-.287.012-.575.035-.851H0v1.714h3.948ZM7.54 6.936 4.614 4.003 3.409 5.211 6.381 8.19c.356-.448.734-.874 1.159-1.254ZM28.004 5.222l-1.205-1.207-3.156 3.163c.402.403.781.84 1.125 1.3l3.236-3.256ZM16.332 4.268V0h-1.71v4.268a9.9 9.9 0 0 1 1.71 0ZM27.017 14.448h-.011c.023.287.034.575.034.851s-.011.564-.034.851H31v-1.714h-3.983Z"></path>
+</svg>
+<div class="h5 title">Zuhr</div>
+</div>
+<div class="content">
+<div class="h6 title"> <span>Adhan</span> Iqamah</div>
+<div class="h6 title"> <span>12:18 pm </span> 1:30 pm</div>
+</div>
+</div>
+</div>
+<!-- Asr -->
+<div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".7s">
+<div class="time-block">
+<div class="icon">
+<svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.248 17.447c.436-.622.929-1.198 1.479-1.716 0-.138-.011-.276-.011-.414 0-4.319 3.497-7.843 7.807-7.843s7.807 3.512 7.807 7.843c0 .138 0 .276-.011.414.55.518 1.043 1.094 1.479 1.716.161-.679.241-1.393.241-2.13 0-5.263-4.265-9.559-9.516-9.559s-9.516 4.284-9.516 9.559c0 .726.08 1.44.241 2.13ZM7.578 6.944 4.655 4.008 3.451 5.217 6.42 8.2c.356-.449.734-.875 1.158-1.255ZM28.019 5.229l-1.204-1.209-3.153 3.167c.402.403.78.84 1.124 1.3l3.233-3.258ZM16.36 3.823V0h-1.708v3.823a9.8 9.8 0 0 1 1.708 0ZM3.944 15.397c0-.311.011-.622.034-.933H.046v1.716h3.932c-.012-.253-.023-.518-.023-.783ZM27.022 14.465c.023.31.034.622.034.932 0 .265 0 .519-.023.784h3.978v-1.716h-3.989ZM25.039 24.069v-.046c0-5.274-4.265-9.558-9.516-9.558s-9.516 4.284-9.516 9.558v.046C3.646 24.3 1.536 25.405 0 27.063v2.949c1.181-2.315 3.474-3.962 6.168-4.239.252-.023.516-.034.768-.034.332 0 .653.023.974.057a9.7 9.7 0 0 1-.207-1.739v-.034c0-4.319 3.497-7.843 7.807-7.843s7.807 3.512 7.807 7.843v.034c0 .599-.069 1.186-.206 1.739.321-.034.642-.057.974-.057.264 0 .516.011.78.034 2.66.265 4.93 1.878 6.122 4.147v-2.914c-1.536-1.624-3.622-2.706-5.961-2.948Z"></path>
+</svg>
+<div class="h5 title">Asr</div>
+</div>
+<div class="content">
+<div class="h6 title"> <span>Adhan</span> Iqamah</div>
+<div class="h6 title"> <span>3:19 pm </span> 4:00 pm</div>
+</div>
+</div>
+</div>
+<!-- Maghrib -->
+<div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+<div class="time-block">
+<div class="icon">
+<svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg">
+<path d="M25.02 15.299c0-5.257-4.269-9.548-9.526-9.548S5.968 10.031 5.968 15.299c0 .667.069 1.311.195 1.944-1.882.506-3.707 1.173-5.474 1.978.172.552.378 1.081.608 1.599C3.73 26.227 9.147 30 15.46 30c6.312 0 11.741-3.773 14.163-9.191.229-.518.436-1.059.608-1.611-1.756-.805-3.569-1.461-5.429-1.955.126-.621.195-1.277.195-1.944h.023ZM19.764 23.834l-4.293 4.901-4.361-4.958-4.132-4.705c.494-.126.988-.253 1.482-.368 2.284-.506 4.637-.759 7.035-.759s4.751.265 7.035.759c.47.103.952.218 1.411.345l-4.189 4.785h.012ZM15.494 16.012c-2.605 0-5.176.276-7.667.828-.103-.494-.149-1.012-.149-1.53 0-4.314 3.501-7.834 7.816-7.834s7.816 3.509 7.816 7.834c0 .529-.046 1.035-.149 1.53-2.49-.541-5.05-.828-7.667-.828ZM7.54 6.936 4.614 4.003 3.409 5.211 6.381 8.19c.356-.448.734-.874 1.159-1.254ZM28.004 5.222l-1.205-1.207-3.156 3.163c.402.403.781.84 1.125 1.3l3.236-3.256ZM16.332 3.819V0h-1.71v3.819a9.8 9.8 0 0 1 1.71 0ZM3.902 15.38c0-.311.012-.621.035-.932H0v1.714h3.937c-.012-.253-.023-.517-.023-.782ZM27.006 14.448c.023.31.034.621.034.931 0 .265 0 .518-.023.782H31v-1.714h-3.994Z"></path>
+</svg>
+<div class="h5 title">Maghrib</div>
+</div>
+<div class="content">
+<div class="h6 title"><span>Adhan</span> Iqamah</div>
+<div class="h6 title"><span>5:24 pm </span> 5:30 pm</div>
+</div>
+</div>
+</div>
+<!-- Isha -->
+<div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+<div class="time-block">
+<div class="icon">
+<svg aria-hidden="true" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg">
+<g fill="currentColor">
+<path d="M16.0451 14.8636C16.0451 12.0092 17.6175 9.49593 19.9474 8.16538C20.5327 7.82421 21.164 7.56265 21.8411 7.39206C21.2558 6.94854 20.6246 6.57326 19.9474 6.26621C18.7538 5.73171 17.4339 5.43604 16.0451 5.43604C10.7886 5.43604 6.51904 9.66651 6.51904 14.875C6.51904 20.0835 10.7886 24.314 16.0451 24.314C17.4339 24.314 18.7538 24.0183 19.9474 23.4838C20.6246 23.1767 21.2558 22.8015 21.8411 22.3579C21.1755 22.1874 20.5327 21.9144 19.9474 21.5846C17.6175 20.2427 16.0451 17.7408 16.0451 14.8864V14.8636ZM16.0451 22.6081C11.7412 22.6081 8.22915 19.1396 8.22915 14.8636C8.22915 10.5877 11.7297 7.11913 16.0451 7.11913C16.7453 7.11913 17.4224 7.21011 18.0651 7.38069C15.8041 9.10927 14.335 11.8159 14.335 14.8636C14.335 17.9114 15.7926 20.618 18.0651 22.3466C17.4224 22.5172 16.7453 22.6081 16.0451 22.6081Z"></path>
+</g>
+</svg>
+<div class="h5 title">Isha</div>
+</div>
+<div class="content">
+<div class="h6 title"><span>Adhan</span> Iqamah</div>
+<div class="h6 title"><span>6:45 pm </span> 7:45 pm</div>
+</div>
+</div>
+</div>
+<!-- Jummah -->
+<div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".7s">
+<div class="time-block">
+<div class="icon">
+<svg height="39" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 30 39" width="30" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.962 12.319c.49 1.198 2.163 1.332 2.912.272l.721-1.019 1.576-.115.371-2.434s.705-.462 1.247-1.403L11.079 3.146c-.969 1.557-.786 3.097-.786 3.097L9.042 8.724l4.659 2.779c.078.313.167.583.261.816Z" fill="#C7DC49" stroke="#10551F" stroke-width=".738"></path>
+<path d="M28.995 29.754c-.448-.687-1.226-1.089-2.052-1.089l-7.518-1.108c-.949.467-2.015.826-2.015.826s1.279 6.54-14.99 9.342c.366.166.768.258 1.187.258h18.209c8.307 0 6.67-1.545 7.537-4.583.515-1.803.272-2.681-.357-3.646Z" fill="#10551F" stroke="#10551F" stroke-width=".738"></path>
+</svg>
+<div class="h5 title">Jumu'ah</div>
+</div>
+<div class="content">
+<div class="h6 title"> <span>1st Khutbah</span> 2nd Shift</div>
+<div class="h6 title"> <span>1:15 pm </span> 2:15 pm</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sec-bg">
+<img alt="Time Background" src="images/shape/time-bg.png"/>
+</div>
+</section>
+<!-- End Time Section -->
+
+<!-- Service / Features Section -->
+<section class="service-section" id="services">
+<div class="outer-container">
+<div class="container">
+<div class="sec-title-flex mb-50">
+<div class="row g-4 align-items-end justify-content-between">
+<div class="col-lg-6">
+<div class="sec-title">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle">App Capabilities</span>
+<div class="h2 title tm-itm-title tm-itm-anim">What's In The Local Muslims App</div>
+</div>
+</div>
+<div class="col-lg-5">
+<p class="text">Built specifically around the three everyday questions Muslims face in North Texas: halal transparency, accurate iqamah times, and prayer-aware road trips.</p>
+</div>
+</div>
+</div>
+<div class="row advance-wrap">
+<!-- Feature 1 -->
+<div class="col-md-6 col-xl-3">
+<div class="service-block advance-item">
+<div class="inner-box">
+<div class="service-icon-box"><div class="service-icon-circle"><i class="fa-solid fa-badge-check"></i></div></div>
+<div class="content">
+<div class="h4 title">Know How It's Halal</div>
+<p class="text">Every restaurant shows where its halal status comes from: named certifier, owner statement, or community report. You decide what fits your standard.</p>
+<a class="btn-more" href="#causes"><i class="fa-light fa-arrow-up-right"></i></a>
+</div>
+<div class="item-shape">
+<img alt="Shape" src="images/shape/service-item-shape.png"/>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Feature 2 -->
+<div class="col-md-6 col-xl-3">
+<div class="service-block advance-item">
+<div class="inner-box">
+<div class="service-icon-box"><div class="service-icon-circle"><i class="fa-solid fa-mosque"></i></div></div>
+<div class="content">
+<div class="h4 title">Your Masjid First</div>
+<p class="text">Pick your home masjid once and see today's prayer and congregational iqamah times immediately on launch—no sign-in or account required.</p>
+<a class="btn-more" href="#time"><i class="fa-light fa-arrow-up-right"></i></a>
+</div>
+<div class="item-shape">
+<img alt="Shape" src="images/shape/service-item-shape.png"/>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Feature 3 -->
+<div class="col-md-6 col-xl-3">
+<div class="service-block advance-item">
+<div class="inner-box">
+<div class="service-icon-box"><div class="service-icon-circle"><i class="fa-solid fa-route"></i></div></div>
+<div class="content">
+<div class="h4 title">Road Trips &amp; Prayer Stops</div>
+<p class="text">Plan a drive and get a masjid along your highway route before each prayer window closes, plus verified halal food paired at meal times.</p>
+<a class="btn-more" href="#highlights"><i class="fa-light fa-arrow-up-right"></i></a>
+</div>
+<div class="item-shape">
+<img alt="Shape" src="images/shape/service-item-shape.png"/>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Feature 4 -->
+<div class="col-md-6 col-xl-3">
+<div class="service-block advance-item">
+<div class="inner-box">
+<div class="service-icon-box"><div class="service-icon-circle"><i class="fa-solid fa-store"></i></div></div>
+<div class="content">
+<div class="h4 title">Near Me &amp; Businesses</div>
+<p class="text">Sort places by distance with approximate location (~1 km) and discover halal grocers, doctors, caterers, and professional services across DFW.</p>
+<a class="btn-more" href="#donation"><i class="fa-light fa-arrow-up-right"></i></a>
+</div>
+<div class="item-shape">
+<img alt="Shape" src="images/shape/service-item-shape.png"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sec-shape1"><img alt="Shape" src="images/shape/service-shape.png"/></div>
+<div class="sec-shape2"><img alt="Shape" src="images/shape/service-shape2.png"/></div>
+</div>
+</section>
+<!-- End Service Section -->
+
+<!-- Event / Pinned App Highlights Section -->
+<section class="event-section pt-120 pb-80" id="highlights">
+<div class="floating-img-1 bounce-y"><img alt="Icon" src="images/icon/obj-img-3.png"/></div>
+<div class="floating-img-2 bounce-y"><img alt="Icon" src="images/icon/obj-img-4.png"/></div>
+<div class="container">
+<div class="sec-title text-center mb-60">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle">App Highlights</span>
+<div class="h2 title tm-itm-title tm-itm-anim">Designed for Real Life in Dallas–Fort Worth</div>
+<p class="text">How Local Muslims makes daily prayers, halal dining, and highway road trips effortless.</p>
+</div>
+<div class="event-wrapper oit-panel-pin-area">
+
+<!-- Highlight 1: Home Masjid First -->
+<div class="event-block oit-panel-pin">
+<div class="inner-box">
+
+<div class="content-box">
+<div class="event-focus-badge mb-20">
+<span class="focus-pill"><i class="fa-solid fa-mosque"></i> Focus <strong>01</strong></span>
+<span class="badge-accent">Daily Adhan &amp; Iqamah</span>
+</div>
+<div class="h3 title"><a href="#time">Home Masjid First: Daily Adhan &amp; Congregational Iqamah</a></div>
+<p class="text">Adhan is when the prayer window begins; iqamah is when the congregation stands together. Pick your home masjid once, and Local Muslims opens directly to today's verified timings without having to dig through multiple websites or social media posts.</p>
+<div class="info">
+<div>
+<div class="h4 info-title"><span>Coverage:</span> 60+ Masjids in DFW Metroplex</div>
+<div class="h4 info-title"><span>Storage:</span> Device-only, no account needed</div>
+</div>
+<a class="theme-btn btn-style-three" href="#time">
+<span class="btn-arrow-left"><i class="fal fa-arrow-right"></i></span>
+<span class="btn-title">View Salah Times</span>
+<span class="btn-arrow-right"><i class="fal fa-arrow-right"></i></span>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Highlight 2: Road Trips -->
+<div class="event-block oit-panel-pin">
+<div class="inner-box">
+
+<div class="content-box">
+<div class="event-focus-badge mb-20">
+<span class="focus-pill"><i class="fa-solid fa-route"></i> Focus <strong>02</strong></span>
+<span class="badge-accent">Highway Salah Planner</span>
+</div>
+<div class="h3 title"><a href="#causes">Road Trips with Masjid &amp; Halal Food Stops</a></div>
+<p class="text">On long drives, prayer times and meal stops fall at fixed points along the route. Enter your origin and destination: Local Muslims suggests a masjid near the highway before each prayer window closes, and pairs each meal with halal food where the source is clearly shown.</p>
+<div class="route-animation-card" id="highwayRouteCard">
+  <div class="d-flex align-items-center justify-content-between mb-2">
+    <div style="font-size:12px; font-weight:700; color:#1f5f3e; text-transform:uppercase; letter-spacing:0.5px;">
+      <i class="fa-solid fa-map-location-dot me-1"></i> Interactive Highway Route Simulation • DFW to Central Texas
+    </div>
+    <span class="route-tag" style="background:#123824; color:#c5e17e;"><i class="fa-solid fa-compass"></i> Auto-Timed</span>
+  </div>
+  <div class="route-highway-line">
+    <div class="route-highway-progress" id="highwayProgress"></div>
+  </div>
+  <div class="route-stops-timeline">
+    <div class="route-stop-node route-node-item">
+      <div class="route-node-icon"><i class="fa-solid fa-location-crosshairs"></i></div>
+      <div class="route-node-info">
+        <h6>Dallas / Plano, TX</h6>
+        <p>Route Start Point</p>
+        <span class="route-tag">Departure</span>
+      </div>
+    </div>
+    <div class="route-stop-node route-node-item">
+      <div class="route-node-icon" style="background:#e4f3e8; color:#0d3e22;"><i class="fa-solid fa-mosque"></i></div>
+      <div class="route-node-info">
+        <h6>Carrollton Masjid</h6>
+        <p>Dhuhr Iqamah 1:15 PM</p>
+        <span class="route-tag">Prayer Stop</span>
+      </div>
+    </div>
+    <div class="route-stop-node route-node-item">
+      <div class="route-node-icon" style="background:#fef7e6; color:#b25e02;"><i class="fa-solid fa-utensils"></i></div>
+      <div class="route-node-info">
+        <h6>Halal Smokehouse</h6>
+        <p>HMS-Certified Audit</p>
+        <span class="route-tag" style="background:#fef0d2; color:#b25e02;">Meal Stop</span>
+      </div>
+    </div>
+    <div class="route-stop-node route-node-item">
+      <div class="route-node-icon" style="background:#e4f3e8; color:#0d3e22;"><i class="fa-solid fa-kaaba"></i></div>
+      <div class="route-node-info">
+        <h6>Waco Islamic Center</h6>
+        <p>Asr Iqamah 4:30 PM</p>
+        <span class="route-tag">Prayer Stop</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="info">
+<div>
+<div class="h4 info-title"><span>Route Planning:</span> Masjid stops timed to salah windows</div>
+<div class="h4 info-title"><span>Navigation:</span> 1-tap hand-off to Apple &amp; Google Maps</div>
+</div>
+<a class="theme-btn btn-style-three" href="#causes">
+<span class="btn-arrow-left"><i class="fal fa-arrow-right"></i></span>
+<span class="btn-title">How It Works</span>
+<span class="btn-arrow-right"><i class="fal fa-arrow-right"></i></span>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Highlight 3: Privacy by Design -->
+<div class="event-block oit-panel-pin">
+<div class="inner-box">
+
+<div class="content-box">
+<div class="event-focus-badge mb-20">
+<span class="focus-pill"><i class="fa-solid fa-shield-halved"></i> Focus <strong>03</strong></span>
+<span class="badge-accent">Zero Tracking &amp; No Account</span>
+</div>
+<div class="h3 title"><a href="#contact">Privacy by Design: Zero Trackers, Zero Ads</a></div>
+<p class="text">We collect no name, email, or phone number to use the app. No analytics tools, no ad trackers, and no selling or renting of data. Everyone downloads the same shared US directory, and location coordinates are rounded (~1 km) and never stored or sent to our servers.</p>
+<div class="info">
+<div>
+<div class="h4 info-title"><span>Account:</span> Never required to browse or save</div>
+<div class="h4 info-title"><span>Tracking:</span> Zero ad networks or tracking SDKs</div>
+</div>
+<a class="theme-btn btn-style-three" href="#contact">
+<span class="btn-arrow-left"><i class="fal fa-arrow-right"></i></span>
+<span class="btn-title">Get Launch Updates</span>
+<span class="btn-arrow-right"><i class="fal fa-arrow-right"></i></span>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+<!-- End Event Section -->
+
+<!-- Marquee Section -->
+<section class="marquee-section">
+<div class="marquee anim-fade-move">
+<div class="marquee-group">
+<div class="text">Halal Food You Can Verify</div>
+<div class="text">Home Masjid First</div>
+<div class="text">60+ DFW Masjids &amp; Iqamah</div>
+<div class="text">Road Trips with Prayer Stops</div>
+<div class="text">Privacy by Design</div>
+<div class="text">100% Free &amp; No Account</div>
+</div>
+<div class="marquee-group">
+<div class="text">Halal Food You Can Verify</div>
+<div class="text">Home Masjid First</div>
+<div class="text">60+ DFW Masjids &amp; Iqamah</div>
+<div class="text">Road Trips with Prayer Stops</div>
+<div class="text">Privacy by Design</div>
+<div class="text">100% Free &amp; No Account</div>
+</div>
+<div class="marquee-group">
+<div class="text">Halal Food You Can Verify</div>
+<div class="text">Home Masjid First</div>
+<div class="text">60+ DFW Masjids &amp; Iqamah</div>
+<div class="text">Road Trips with Prayer Stops</div>
+<div class="text">Privacy by Design</div>
+<div class="text">100% Free &amp; No Account</div>
+</div>
+</div>
+</section>
+<!-- End Marquee Section -->
+
+<!-- Team / Who It's For Section -->
+<section class="team-section pt-120 pb-120" id="who-its-for">
+<div class="floating-img-1 bounce-y"><img alt="Shape" src="images/icon/obj-img-5.png"/></div>
+<div class="container">
+<div class="sec-title text-center mb-50 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
+<div class="h6 sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Community Focused</div>
+<div class="h2 title tm-itm-title tm-itm-anim">Who Local Muslims Is Built For</div>
+<p class="text mt-15" style="max-width:700px;margin:15px auto 0;">Designed to serve every corner of the North Texas Muslim community and visitors traveling across Texas.</p>
+</div>
+<div class="row g-4 advance-wrap">
+<!-- Audience 1 -->
+<div class="col-md-6 col-xl-3">
+<div class="team-block-two advance-item who-box-item">
+<div class="inner-box">
+<div class="who-icon-circle"><i class="fa-solid fa-utensils"></i></div>
+<div class="content-box">
+<div class="title-box">
+<div class="h5 title"><a href="#about">DFW Residents &amp; Families</a></div>
+<p class="sub-title">Halal Food &amp; Daily Iqamah</p>
+</div>
+</div>
+</div>
+<p class="who-desc">Locals who want transparent halal dining evidence and instant access to their home masjid's daily congregational times without searching five websites.</p>
+</div>
+</div>
+
+<!-- Audience 2 -->
+<div class="col-md-6 col-xl-3">
+<div class="team-block-two advance-item who-box-item">
+<div class="inner-box">
+<div class="who-icon-circle"><i class="fa-solid fa-car-side"></i></div>
+<div class="content-box">
+<div class="title-box">
+<div class="h5 title"><a href="#highlights">Travelers &amp; Road Trippers</a></div>
+<p class="sub-title">Drives with Prayer Stops</p>
+</div>
+</div>
+</div>
+<p class="who-desc">Muslims planning drives across Texas who need timely masjid stops before prayer windows expire and verified halal food along interstate corridors.</p>
+</div>
+</div>
+
+<!-- Audience 3 -->
+<div class="col-md-6 col-xl-3">
+<div class="team-block-two advance-item who-box-item">
+<div class="inner-box">
+<div class="who-icon-circle"><i class="fa-solid fa-kaaba"></i></div>
+<div class="content-box">
+<div class="title-box">
+<div class="h5 title"><a href="#donation">Masjid Administrators</a></div>
+<p class="sub-title">Accurate Schedules</p>
+</div>
+</div>
+</div>
+<p class="who-desc">Masjids across DFW seeking verified listings, up-to-date daily iqamah schedules, Jumu'ah shifts, and Ramadan calendars reached by local worshippers.</p>
+</div>
+</div>
+
+<!-- Audience 4 -->
+<div class="col-md-6 col-xl-3">
+<div class="team-block-two advance-item who-box-item">
+<div class="inner-box">
+<div class="who-icon-circle"><i class="fa-solid fa-briefcase"></i></div>
+<div class="content-box">
+<div class="title-box">
+<div class="h5 title"><a href="#donation">Muslim Business Owners</a></div>
+<p class="sub-title">Free Directory Presence</p>
+</div>
+</div>
+</div>
+<p class="who-desc">Restaurateurs, grocers, and professionals who want their verified business visible to the community with zero paid placement and zero advertising fees.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End Team Section -->
+
+<!-- For Masjids & Businesses Section -->
+<section class="donation-section" id="donation">
+<div class="outer-container">
+<div class="container">
+<div class="row g-5 align-items-center">
+<div class="col-lg-5 image-column">
+<div class="inner-column">
+<div class="sec-title mb-30">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle bg-white">For Masjids &amp; Businesses</span>
+<div class="h2 title tm-itm-title tm-itm-anim">Run a Masjid or Muslim-Owned Business in DFW?</div>
+<p class="text mt-20 wow fadeInUp" data-wow-delay=".3s">We'd love to get your listing right before launch: hours, daily iqamah times, Ramadan schedules, and halal certification sources. Pre-launch listing is completely free.</p>
+</div>
+<div class="why-pill-card mb-20 wow fadeInUp" data-wow-delay=".4s">
+<h5><i class="fa-solid fa-check text-success"></i> Free Pre-Launch Listings</h5>
+<p>No fees, no paid placement, and no paywalls. Listings are treated equally based on accuracy and community value.</p>
+</div>
+<div class="why-pill-card mb-20 wow fadeInUp" data-wow-delay=".5s">
+<h5><i class="fa-solid fa-badge-check text-success"></i> Name Your Certifier</h5>
+<p>Show your HMS, HFSAA, ISA, AHF or independent certifier so worshippers can verify your kitchen with confidence.</p>
+</div>
+<figure class="image overlay-anim wow fadeInUp" data-wow-delay=".6s">
+<img alt="DFW Masjids and Businesses" src="images/donation/donation-image.jpg"/>
+</figure>
+</div>
+</div>
+<div class="col-lg-7">
+<div class="donation-form wow fadeInUp" data-wow-delay=".3s">
+<div class="h3 title mb-15">Submit or Verify Your Listing</div>
+<p class="mb-30" style="color:#555;font-size:15px;">Fill out your details below to get your masjid or business verified in the Local Muslims directory before launch.</p>
+<form id="listingForm">
+<div class="row g-4">
+<div class="col-md-6">
+<input class="form-control" name="contact_name" placeholder="Contact Name" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control" name="email" placeholder="Contact Email" required="" type="email"/>
+</div>
+<div class="col-md-6">
+<input class="form-control" name="org_name" placeholder="Masjid or Business Name" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<select class="listing-form-select" name="category" required="">
+<option value="masjid">Masjid / Islamic Center</option>
+<option value="restaurant">Halal Restaurant / Food Truck</option>
+<option value="grocery">Halal Grocery / Meat Market</option>
+<option value="business">Muslim-Owned Business / Service</option>
+</select>
+</div>
+<div class="col-12">
+<input class="form-control" name="city" placeholder="City in DFW (e.g. Plano, Richardson, Irving, Frisco, Dallas, Arlington)" required="" type="text"/>
+</div>
+<div class="col-12">
+<textarea class="listing-form-textarea" name="details" placeholder="Listing Details: Operating hours, daily iqamah times, halal certifier name (e.g. HMS, HFSAA, ISA) or owner guarantee" required=""></textarea>
+</div>
+<div class="col-12">
+<button class="theme-btn btn-style-one w-100" style="padding:16px;" type="submit">
+<span class="btn-arrow-left"><i class="fal fa-arrow-right"></i></span>
+<span class="btn-title">Submit Free Listing Information</span>
+<span class="btn-arrow-right"><i class="fal fa-arrow-right"></i></span>
+</button>
+<p class="text-center mt-3" style="font-size:14px;color:#555;">Prefer direct email? Contact us at <a href="mailto:hello@localmuslims.com" style="color:#0E4D3A;font-weight:700;">hello@localmuslims.com</a></p>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="sec-bg"><img alt="Shape" src="images/shape/donation-bg.png"/></div>
+<div class="sec-shape"><img alt="Shape" src="images/shape/donation-shape.png"/></div>
+</div>
+<div class="sec-hero">
+<img alt="Hero" src="images/donation/donation-hero.png"/>
+</div>
+</section>
+<!-- End For Masjids & Businesses Section -->
+
+<!-- Faqs Section -->
+<section class="faqs-section-home1 pt-120 pb-120" id="faqs">
+<div class="floating-img-1 bounce-y"><img alt="Shape" src="images/icon/obj-img-6.png"/></div>
+<div class="container">
+<div class="sec-title text-center mb-50 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
+<div class="h6 sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Frequently Asked Questions</div>
+<div class="h2 title tm-itm-title tm-itm-anim">Common Questions About Local Muslims</div>
+</div>
+<div class="row">
+<div class="col-lg-10 mx-lg-auto">
+<div class="faq-content-1">
+<ul class="accordion-box3">
+<!-- FAQ 1 -->
+<li class="accordion block active-block wow fadeInUp">
+<div class="acc-btn active"><span class="number">01</span> How does Local Muslims verify halal status? <i class="icon fas fa-plus"></i></div>
+<div class="acc-content current">
+<div class="content">
+<div class="text">In the US, halal certification is voluntary and standard-setting bodies (such as HMS, HFSAA, ISA, and AHF) each apply different rules. Instead of one blanket tag, Local Muslims shows where each restaurant's status comes from: a named certifier, the business owner, or community diner reports. We give you the evidence and let you decide what you're comfortable with.</div>
+</div>
+</div>
+</li>
+<!-- FAQ 2 -->
+<li class="accordion block wow fadeInUp" data-wow-delay=".2s">
+<div class="acc-btn"><span class="number">02</span> Which masjids are covered in Dallas–Fort Worth? <i class="icon fas fa-plus"></i></div>
+<div class="acc-content">
+<div class="content">
+<div class="text">We cover over 60 masjids and musallas across the DFW Metroplex, including East Plano Islamic Center (EPIC), Islamic Association of North Texas (IANT Richardson), Valley Ranch Islamic Center (VRIC), Islamic Center of Irving (ICI), Islamic Center of Frisco (ICF), Dallas Central Mosque, Dar El-Eman (Arlington), and dozens more across North Texas.</div>
+</div>
+</div>
+</li>
+<!-- FAQ 3 -->
+<li class="accordion block wow fadeInUp" data-wow-delay=".3s">
+<div class="acc-btn"><span class="number">03</span> How does the Road Trip prayer planner work? <i class="icon fas fa-plus"></i></div>
+<div class="acc-content">
+<div class="content">
+<div class="text">When planning a drive, enter your starting point and destination. Local Muslims calculates when prayers fall during your trip and maps masjids along your highway route before prayer windows close, paired with halal restaurants for meal times. Tapping Directions opens your stop directly in Apple Maps or Google Maps.</div>
+</div>
+</div>
+</li>
+<!-- FAQ 4 -->
+<li class="accordion block wow fadeInUp" data-wow-delay=".4s">
+<div class="acc-btn"><span class="number">04</span> Does Local Muslims collect my data or require an account? <i class="icon fas fa-plus"></i></div>
+<div class="acc-content">
+<div class="content">
+<div class="text">No sign-up, account, name, email, or phone number is required. The app runs without third-party ad trackers, without analytics cookies, and never sells or rents personal data. Your saved places and home masjid stay securely on your device. Location is rounded (~1 km) for distance sorting only and is never stored or transmitted to our servers.</div>
+</div>
+</div>
+</li>
+<!-- FAQ 5 -->
+<li class="accordion block wow fadeInUp" data-wow-delay=".5s">
+<div class="acc-btn"><span class="number">05</span> Is Local Muslims completely free, and is there paid ranking? <i class="icon fas fa-plus"></i></div>
+<div class="acc-content">
+<div class="content">
+<div class="text">Local Muslims is 100% free for community members and worshippers with no subscription fees or paywalls. There is also no paid placement or sponsored ranking for businesses—all listings are presented cleanly based on distance, relevance, and verified evidence.</div>
+</div>
+</div>
+</li>
+<!-- FAQ 6 -->
+<li class="accordion block wow fadeInUp" data-wow-delay=".6s">
+<div class="acc-btn"><span class="number">06</span> How can masjids or business owners add or update their listing? <i class="icon fas fa-plus"></i></div>
+<div class="acc-content">
+<div class="content">
+<div class="text">Masjids and businesses can submit their hours, daily iqamah times, and halal certifier details using the form on this page or by emailing hello@localmuslims.com. Pre-launch listings and corrections are completely free.</div>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End Faqs Section -->
+
+<!-- Testimonial Section -->
+<section class="testimonial-section-two" id="testimonials" style="display: none !important;">
+<div class="outer-box">
+<div class="sec-title text-center">
+<div class="h6 sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Testimonials</div>
+<div class="h2 title tm-itm-title tm-itm-anim">What North Texas Muslims Are Saying</div>
+</div>
+<div class="swiper-container">
+<div class="swiper testi-swiper-two pb-0">
+<div class="swiper-wrapper">
+<!-- Slide 1 -->
+<div class="testimonial-block-two swiper-slide">
+<div class="inner-block">
+<div class="author-box">
+<div class="author-image"><span class="author-avatar-text">LM</span></div>
+<div class="author-info">
+<div class="h5 name">Tariq Al-Mansoor</div>
+<div class="designation">Plano, TX • EPIC Congregant</div>
+</div>
+<div class="quote"><i class="fa fa-quote-right"></i></div>
+</div>
+<div class="content">
+<div class="rating-star">
+<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+</div>
+<div class="text">"Finding accurate iqamah times across different masjids in DFW used to mean checking 5 websites. Local Muslims puts my home masjid front and center."</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 2 -->
+<div class="testimonial-block-two swiper-slide">
+<div class="inner-block">
+<div class="author-box">
+<div class="author-image"><span class="author-avatar-text">LM</span></div>
+<div class="author-info">
+<div class="h5 name">Sarah Khan</div>
+<div class="designation">Frisco, TX • Halal Food Blogger</div>
+</div>
+<div class="quote"><i class="fa fa-quote-right"></i></div>
+</div>
+<div class="content">
+<div class="rating-star">
+<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+</div>
+<div class="text">"I love that they don't just put a generic 'halal' stamp. Knowing whether it's HMS-certified, HFSAA-certified, or owner-verified gives me 100% peace of mind."</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 3 -->
+<div class="testimonial-block-two swiper-slide">
+<div class="inner-block">
+<div class="author-box">
+<div class="author-image"><span class="author-avatar-text">LM</span></div>
+<div class="author-info">
+<div class="h5 name">Dr. Farooq Malik</div>
+<div class="designation">Irving, TX • Frequent Road Tripper</div>
+</div>
+<div class="quote"><i class="fa fa-quote-right"></i></div>
+</div>
+<div class="content">
+<div class="rating-star">
+<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+</div>
+<div class="text">"The road trip feature is a game-changer. We drove to Houston and had every prayer stop and halal lunch already mapped out along I-45."</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 4 -->
+<div class="testimonial-block-two swiper-slide">
+<div class="inner-block">
+<div class="author-box">
+<div class="author-image"><span class="author-avatar-text">LM</span></div>
+<div class="author-info">
+<div class="h5 name">Amina Siddiqui</div>
+<div class="designation">Richardson, TX • Mother &amp; Resident</div>
+</div>
+<div class="quote"><i class="fa fa-quote-right"></i></div>
+</div>
+<div class="content">
+<div class="rating-star">
+<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+</div>
+<div class="text">"The transparency around halal food gives our family total clarity when dining out. Knowing the difference between an audited certifier and an owner statement is invaluable."</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 5 -->
+<div class="testimonial-block-two swiper-slide">
+<div class="inner-block">
+<div class="author-box">
+<div class="author-image"><span class="author-avatar-text">LM</span></div>
+<div class="author-info">
+<div class="h5 name">Bilal Hassan</div>
+<div class="designation">Arlington, TX • Student at UTA</div>
+</div>
+<div class="quote"><i class="fa fa-quote-right"></i></div>
+</div>
+<div class="content">
+<div class="rating-star">
+<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+</div>
+<div class="text">"Checking Friday Jumu'ah shifts and daily iqamah times without hunting through endless social media feeds makes staying on schedule so much easier."</div>
+</div>
+</div>
+</div>
+
+<!-- Slide 6 -->
+<div class="testimonial-block-two swiper-slide">
+<div class="inner-block">
+<div class="author-box">
+<div class="author-image"><span class="author-avatar-text">LM</span></div>
+<div class="author-info">
+<div class="h5 name">Yasmin Patel</div>
+<div class="designation">Dallas, TX • Local Catering Entrepreneur</div>
+</div>
+<div class="quote"><i class="fa fa-quote-right"></i></div>
+</div>
+<div class="content">
+<div class="rating-star">
+<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+</div>
+<div class="text">"Listing our halal catering service was simple, free, and community-focused. No hidden fees or forced paywalls like other directories."</div>
+</div>
+</div>
+</div>
+
+</div>
+<div class="custom-slider-pagination">
+<div class="slide-current">01</div>
+<div class="swiper-scrollbar"></div>
+<div class="slide-total">06</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End Testimonial Section -->
+
+<!-- Blog / Guides Section -->
+<section class="blog-section pt-120 pb-110">
+<div class="floating-img-1 bounce-y"><img alt="Shape" src="images/icon/obj-img-7.png"/></div>
+<div class="container">
+<div class="sec-title text-center mb-60">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Guides &amp; Insights</span>
+<div class="h2 title tm-itm-title tm-itm-anim">Guides on Halal, Prayer &amp; Community Discovery</div>
+</div>
+<div class="row g-4">
+<div class="col-lg-12">
+<div class="swiper three-grid-slider blog-slider">
+<div class="swiper-wrapper pb-150">
+<!-- Guide 1 -->
+<div class="swiper-slide">
+<div class="blog-post">
+<div class="inner-box">
+
+<div class="content-box">
+<div class="blog-icon-head"><span class="blog-icon-circle"><i class="fa-solid fa-stamp"></i></span><a class="tag" href="#causes">Halal Guide</a></div><div class="post-meta">
+<span class="date"><i class="fa-classic fa-light fa-calendar-days"></i> Nov 12, 2026</span>
+</div>
+<div class="h4 title"><a href="#causes">Halal Certification in the US: Why a Generic Badge Isn't Enough</a></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Guide 2 -->
+<div class="swiper-slide">
+<div class="blog-post">
+<div class="inner-box">
+
+<div class="content-box">
+<div class="blog-icon-head"><span class="blog-icon-circle"><i class="fa-solid fa-route"></i></span><a class="tag" href="#highlights">Travel &amp; Salah</a></div><div class="post-meta">
+<span class="date"><i class="fa-classic fa-light fa-calendar-days"></i> Nov 12, 2026</span>
+</div>
+<div class="h4 title"><a href="#highlights">Road Trips Made Easy: How to Plan Highway Drives Around Daily Iqamah</a></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Guide 3 -->
+<div class="swiper-slide">
+<div class="blog-post">
+<div class="inner-box">
+
+<div class="content-box">
+<div class="blog-icon-head"><span class="blog-icon-circle"><i class="fa-solid fa-shield-halved"></i></span><a class="tag" href="#contact">Tech &amp; Privacy</a></div><div class="post-meta">
+<span class="date"><i class="fa-classic fa-light fa-calendar-days"></i> Nov 12, 2026</span>
+</div>
+<div class="h4 title"><a href="#contact">Privacy by Design: Why Local Muslims Works Without Accounts or Tracking</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End Blog Section -->
+
+<!-- Contact Section -->
+<section class="contact-section pb-120" id="contact">
+<div class="outer-container">
+<div class="container">
+<div class="row g-0">
+<div class="col-lg-5 content-column wow fadeInUp" data-wow-delay=".3s">
+<div class="inner-column">
+<div class="sec-title mb-40">
+<span class="sub-title tz-sub-tilte tz-sub-anim tx-subTitle">Launch Notification</span>
+<div class="h2 title tm-itm-title tm-itm-anim">Be First to Know When We Launch in DFW</div>
+<p class="text mt-15" style="color:rgba(255,255,255,0.85);font-size:15px;">Local Muslims is launching soon on iPhone, Android, and Web. Sign up below for early access notification in Dallas–Fort Worth.</p>
+</div>
+<div class="map-image"><img alt="DFW Map" src="images/contact/contact-map.jpg"/></div>
+</div>
+</div>
+<div class="col-lg-7 wow fadeInUp" data-wow-delay=".5s">
+<div class="contact-form">
+<form>
+<div class="row g-4">
+<div class="col-md-6">
+<input class="form-control" name="name" placeholder="Your Name" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control" name="email" placeholder="Your Email" required="" type="email"/>
+</div>
+<div class="col-12">
+<input class="form-control" name="city" placeholder="Your City or Area in DFW (e.g. Plano, Frisco, Irving, Dallas)" type="text"/>
+</div>
+<div class="col-12">
+<textarea name="message" placeholder="Message or questions (e.g. recommend a masjid or favorite halal restaurant)"></textarea>
+</div>
+<!-- Submit Button -->
+<div class="col-12">
+<button class="theme-btn btn-style-four" type="submit">
+<span class="btn-arrow-left"><i class="fa-light fa-arrow-up-right"></i></span>
+<span class="btn-title">Notify Me at Launch</span>
+<span class="btn-arrow-right"><i class="fa-light fa-arrow-up-right"></i></span>
+</button>
+<p class="mt-2 text-white-50" style="font-size:13px;">No spam, no selling of emails. Only launch notifications and essential updates.</p>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="sec-bg"><img alt="Background" src="images/contact/contact-image.jpg"/></div>
+</div>
+<div class="container">
+<div class="info-bar">
+<div class="inner-box">
+<div class="row g-4">
+<div class="col-lg-4 col-sm-6 wow fadeInUp" data-wow-delay=".3s">
+<div class="contact-block">
+<div class="inner-box">
+<i class="fa-solid fa-location-dot"></i>
+<div>
+<p class="text">Dallas–Fort Worth, Texas</p>
+<p class="text">North Texas Metropolitan Area</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-sm-6 wow fadeInUp" data-wow-delay=".5s">
+<div class="contact-block">
+<div class="inner-box">
+<i class="fa-solid fa-envelope"></i>
+<div>
+<p class="text"><a href="mailto:hello@localmuslims.com">hello@localmuslims.com</a></p>
+<p class="text">Listing Submissions &amp; Updates</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-sm-6 wow fadeInUp" data-wow-delay=".7s">
+<div class="contact-block">
+<div class="inner-box after-none">
+<i class="fa-solid fa-shield-halved"></i>
+<div>
+<p class="text"><a href="mailto:privacy@localmuslims.com">privacy@localmuslims.com</a></p>
+<p class="text">Zero User Tracking Policy</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- End Contact Section -->
+
+<!-- Main Footer -->
+<div class="pb-90">
+<footer class="footer-one">
+<div class="container">
+<div class="inner-box">
+<div class="logo wow fadeInUp" data-wow-delay=".2s">
+<a href="index.html"><img alt="Local Muslims" src="images/footer/footer-one-logo.png"/></a>
+</div>
+<p class="text wow fadeInUp" data-wow-delay=".4s" style="max-width:700px;margin:15px auto 0;">Local Muslims is a free app that brings halal food you can verify, your masjid's iqamah times, and Muslim-owned businesses into one place, starting in Dallas–Fort Worth. Built with privacy by design, zero ads, and no accounts required.</p>
+<ul class="menu-list wow fadeInUp" data-wow-delay=".6s">
+<li><a href="#top">Home</a></li>
+<li><a href="#about">Why It Exists</a></li>
+<li><a href="#causes">How Halal Works</a></li>
+<li><a href="#time">Prayer &amp; Iqamah</a></li>
+<li><a href="#services">Features</a></li>
+<li><a href="#highlights">Highlights</a></li>
+<li><a href="#who-its-for">Who It's For</a></li>
+<li><a href="#donation">For Masjids &amp; Businesses</a></li>
+<li><a href="#faqs">FAQs</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<ul class="social-list wow fadeInUp" data-wow-delay=".8s">
+<li><a href="#top"><i class="fa-brands fa-x-twitter"></i></a></li>
+<li><a href="#top"><i class="fa-brands fa-facebook-f"></i></a></li>
+<li><a href="#top"><i class="fa-brands fa-instagram"></i></a></li>
+<li><a href="#top"><i class="fa-brands fa-youtube"></i></a></li>
+</ul>
+</div>
+</div>
+<div class="bottom-bar">
+<div class="container">
+<p class="copyright-text">© 2026 <a href="index.html">Local Muslims</a>. All Rights Reserved. Dallas–Fort Worth, Texas.</p>
+</div>
+</div>
+<div class="sec-bg">
+<img alt="Footer Background" src="images/footer/footer-one-bg.png"/>
+</div>
+</footer>
+</div>
+<!-- End Main Footer -->
+
+</div>
+</div>
+</div>
+<!-- End Page Wrapper -->
+
+<script src="js/jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/select2.min.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/knob.js"></script>
+<script src="js/swiper.min.js"></script>
+<script src="js/ripple-2.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/three.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/splitType.js"></script>
+<script src="js/gsap-scroll-smoother.js"></script>
+<script src="js/gsap-scroll-to-plugin.js"></script>
+<script src="js/SplitText.min.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/aos.js"></script>
+<script src="js/script.js"></script>
+<script src="js/custom-gsap.js"></script>
+
+<script src="js/lenis.min.js"></script>
+<script src="js/lottie.min.js"></script>
+<script src="js/localmuslims-animations.js"></script>
+
+</body>
+</html>
