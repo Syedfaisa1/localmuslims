@@ -4770,6 +4770,76 @@ html, body {
 <script src="js/lm-prayer-calc.js"></script>
 
 <script>
+if (!window.LMPrayerCalc) {
+  (function (global) {
+    "use strict";
+    var DTR = Math.PI / 180, RTD = 180 / Math.PI;
+    function sin(d) { return Math.sin(d * DTR); }
+    function cos(d) { return Math.cos(d * DTR); }
+    function tan(d) { return Math.tan(d * DTR); }
+    function arcsin(x) { return Math.asin(x) * RTD; }
+    function arccos(x) { return Math.acos(Math.min(1, Math.max(-1, x))) * RTD; }
+    function arctan2(y, x) { return Math.atan2(y, x) * RTD; }
+    function arccot(x) { return Math.atan(1 / x) * RTD; }
+    function fix(a, b) { a = a - b * Math.floor(a / b); return a < 0 ? a + b : a; }
+    function fixAngle(a) { return fix(a, 360); }
+    function fixHour(a) { return fix(a, 24); }
+    var METHODS = {
+      ISNA: { label: "ISNA (North America)", fajr: 15, isha: 15, asrFactor: 1 },
+      MWL: { label: "Muslim World League", fajr: 18, isha: 17, asrFactor: 1 },
+      KARACHI: { label: "Karachi (South Asia • Hanafi)", fajr: 18, isha: 18, asrFactor: 2 },
+      HANAFI_NA: { label: "ISNA • Hanafi Asr", fajr: 15, isha: 15, asrFactor: 2 },
+      MAKKAH: { label: "Umm Al-Qura", fajr: 18.5, ishaMin: 90, asrFactor: 1 }
+    };
+    function julianDate(y, m, d) {
+      if (m <= 2) { y -= 1; m += 12; }
+      var A = Math.floor(y / 100), B = 2 - A + Math.floor(A / 4);
+      return Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + d + B - 1524.5;
+    }
+    function sunPosition(jd) {
+      var D = jd - 2451545.0, g = fixAngle(357.529 + 0.98560028 * D), q = fixAngle(280.459 + 0.98564736 * D);
+      var L = fixAngle(q + 1.915 * sin(g) + 0.020 * sin(2 * g)), e = 23.439 - 0.00000036 * D;
+      var RA = arctan2(cos(e) * sin(L), cos(L)) / 15;
+      return { declination: arcsin(sin(e) * sin(L)), equation: q / 15 - fixHour(RA) };
+    }
+    function sunAngleTime(jd, angle, lat, dir) {
+      var sun = sunPosition(jd), decl = sun.declination, noon = fixHour(12 - sun.equation);
+      var cosVal = (-sin(angle) - sin(decl) * sin(lat)) / (cos(decl) * cos(lat));
+      if (cosVal > 1 || cosVal < -1) return NaN;
+      var t = (1 / 15) * arccos(cosVal);
+      return noon + (dir === "ccw" ? -t : t);
+    }
+    function computeDayTimes(date, lat, lng, tzHours, methodKey) {
+      var method = METHODS[methodKey] || METHODS.ISNA;
+      var baseJd = julianDate(date.getFullYear(), date.getMonth() + 1, date.getDate()) - lng / (15 * 24);
+      var tFajr = sunAngleTime(baseJd + 5 / 24, method.fajr, lat, "ccw");
+      var tSunrise = sunAngleTime(baseJd + 6 / 24, 0.833, lat, "ccw");
+      var tDhuhr = fixHour(12 - sunPosition(baseJd + 0.5).equation);
+      var asrSun = sunPosition(baseJd + 15 / 24);
+      var tAsr = sunAngleTime(baseJd + 15 / 24, -arccot((method.asrFactor || 1) + tan(Math.abs(lat - asrSun.declination))), lat, "cw");
+      var tMaghrib = sunAngleTime(baseJd + 18 / 24, 0.833, lat, "cw");
+      var tIsha = method.ishaMin ? tMaghrib + method.ishaMin / 60 : sunAngleTime(baseJd + 19 / 24, method.isha, lat, "cw");
+      var offset = tzHours - lng / 15;
+      function toMins(hr) { return isNaN(hr) ? 0 : Math.round(fixHour(hr + offset) * 60) % 1440; }
+      var fajr = toMins(tFajr), sunrise = toMins(tSunrise), dhuhr = toMins(tDhuhr) + 1;
+      var asr = toMins(tAsr), maghrib = toMins(tMaghrib) + 1, isha = toMins(tIsha);
+      var midnight = (maghrib + Math.round(((fajr < maghrib ? fajr + 1440 : fajr) - maghrib) / 2)) % 1440;
+      return { fajr: fajr, sunrise: sunrise, dhuhr: dhuhr, asr: asr, maghrib: maghrib, isha: isha, midnight: midnight, method: methodKey };
+    }
+    function formatMins(totalMins, upper) {
+      var m = ((Math.round(totalMins) % 1440) + 1440) % 1440, h24 = Math.floor(m / 60), min = m % 60;
+      var suffix = h24 >= 12 ? (upper ? "PM" : "pm") : (upper ? "AM" : "am"), h12 = h24 % 12 || 12;
+      return h12 + ":" + (min < 10 ? "0" + min : min) + " " + suffix;
+    }
+    function suggestMethod(lat, lng) {
+      if (lng >= 60 && lng <= 98 && lat >= 5 && lat <= 38) return "KARACHI";
+      return lng < -30 ? "ISNA" : "MWL";
+    }
+    global.LMPrayerCalc = { METHODS: METHODS, computeDayTimes: computeDayTimes, formatMins: formatMins, suggestMethod: suggestMethod };
+  })(window);
+}
+</script>
+<script>
 (function () {
   "use strict";
 
@@ -5135,26 +5205,49 @@ html, body {
   updateLivePrayer();
   setInterval(updateLivePrayer, 30000);
 
-  // Silent optional precision boost if OS GPS succeeds (never resets or shows error toast)
-  if (navigator.geolocation && navigator.permissions && navigator.permissions.query) {
-    try {
-      navigator.permissions.query({ name: "geolocation" }).then(function (perm) {
-        if (perm.state === "granted") {
-          navigator.geolocation.getCurrentPosition(
-            function (pos) {
-              var lat = Math.round(pos.coords.latitude * 100) / 100;
-              var lng = Math.round(pos.coords.longitude * 100) / 100;
-              prayerState.lat = lat;
-              prayerState.lng = lng;
-              prayerState.isDFW = (Math.abs(lat - 32.78) < 1.2 && Math.abs(lng + 96.8) < 1.2);
-              updateLivePrayer();
-            },
-            function () {},
-            { enableHighAccuracy: false, timeout: 4000, maximumAge: 600000 }
-          );
-        }
-      }).catch(function () {});
-    } catch (e) {}
+  // Automatic User GPS Location (falls back silently to local system timezone if denied/unavailable)
+  function requestExactLocation() {
+    if (!navigator.geolocation) return;
+    navigator.geolocation.getCurrentPosition(
+      function (pos) {
+        var lat = Math.round(pos.coords.latitude * 100) / 100;
+        var lng = Math.round(pos.coords.longitude * 100) / 100;
+        prayerState.lat = lat;
+        prayerState.lng = lng;
+        prayerState.isDFW = (Math.abs(lat - 32.78) < 1.2 && Math.abs(lng + 96.8) < 1.2);
+        prayerState.sourceLabel = prayerState.isDFW ? "DFW (GPS)" : "Your Location";
+        try {
+          if (!localStorage.getItem(METHOD_STORAGE_KEY) && window.LMPrayerCalc) {
+            prayerState.method = window.LMPrayerCalc.suggestMethod(lat, lng);
+            if (methodSelect) methodSelect.value = prayerState.method;
+          }
+        } catch (e) {}
+        updateLivePrayer();
+      },
+      function () {},
+      { enableHighAccuracy: false, timeout: 6000, maximumAge: 600000 }
+    );
+  }
+
+  if (navigator.geolocation) {
+    if (navigator.permissions && navigator.permissions.query) {
+      try {
+        navigator.permissions.query({ name: "geolocation" }).then(function (perm) {
+          if (perm.state !== "denied") {
+            requestExactLocation();
+          }
+          perm.onchange = function () {
+            if (perm.state === "granted") requestExactLocation();
+          };
+        }).catch(function () {
+          requestExactLocation();
+        });
+      } catch (e) {
+        requestExactLocation();
+      }
+    } else {
+      requestExactLocation();
+    }
   }
 
   // 5. Launch Notification Modal + Friendly Form Submission Feedback
