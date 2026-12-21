@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>Privacy Policy — Local Muslims | Privacy by Design</title>
+<title>Privacy Policy - Local Muslims | Privacy by Design</title>
 <meta name="description" content="Read the Local Muslims privacy policy: no account required, device-only saved places & home masjid, ~1 km local location rounding, zero ads, and zero trackers."/>
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet"/>
@@ -10,7 +10,7 @@
 <link href="images/favicon.svg" rel="icon" type="image/svg+xml"/>
 <!-- Responsive -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -40,6 +40,32 @@ body {
   color: var(--lm-ink);
   background: var(--lm-cream);
   overflow-x: hidden;
+}
+
+/* Brand-Matched Scrollbar (Deep Emerald Track + Emerald-to-Lime Pill Thumb) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--lm-emerald-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--lm-forest) 0%, #6ea858 58%, var(--lm-lime) 100%);
+  border-radius: 999px;
+  border: 2px solid var(--lm-emerald-deep);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--lm-lime) 0%, var(--lm-gold-light) 100%);
+}
+::-webkit-scrollbar-corner {
+  background: var(--lm-emerald-deep);
+}
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--lm-forest) var(--lm-emerald-deep);
+  }
 }
 
 h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
@@ -388,7 +414,7 @@ h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
 }
 
 /* ==========================================================================
-   FOOTER (.footer-one — Exact Match to index.html, No Pattern)
+   FOOTER (.footer-one - Exact Match to index.html, No Pattern)
    ========================================================================== */
 .pb-90 {
   padding-bottom: 0 !important;
@@ -839,6 +865,39 @@ h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
   gap: 12px;
   max-width: 380px;
 }
+@media (max-width: 767px) {
+  .lm-header-inner { padding: 0 16px; }
+  .lm-privacy-hero { padding-top: 108px; padding-bottom: 48px; }
+  .lm-privacy-details { padding: 52px 0 68px; }
+  .lm-policy-card { padding: 22px 20px; border-radius: 20px; }
+  .lm-policy-contact-bar { padding: 22px 20px; border-radius: 20px; }
+  .lm-notify-input,
+  .lm-notify-select,
+  .lm-notify-textarea { font-size: 16px !important; }
+}
+@media (max-width: 575px) {
+  .lm-notify-head { padding: 22px 20px 18px; }
+  .lm-notify-body { padding: 20px 20px 24px; }
+  .lm-notify-title { font-size: 26px; }
+  #lm-toast { left: 16px; right: 16px; bottom: 16px; max-width: none; }
+}
+.lm-anim-ready [data-lm-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--lm-delay, 0ms);
+}
+.lm-anim-ready [data-lm-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .lm-anim-ready [data-lm-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
 </style>
 </head>
 <body id="top">
@@ -936,7 +995,7 @@ h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
               <h2>What Stays on Your Phone</h2>
               <p>Your personal preferences are kept strictly on your own device rather than synced to external Local Muslims servers:</p>
               <ul class="lm-policy-list">
-                <li><strong>Saved Places &amp; Home Masjid:</strong> Masjids, halal eateries, and Muslim-owned businesses you bookmark—along with your selected home masjid—remain in your app or browser storage.</li>
+                <li><strong>Saved Places &amp; Home Masjid:</strong> Masjids, halal eateries, and Muslim-owned businesses you bookmark (along with your selected home masjid) remain in your app or browser storage.</li>
                 <li><strong>Device Backups:</strong> Standard operating-system backups (such as iCloud or Google Backup) may back up app data to your personal cloud account, which Local Muslims cannot access or control.</li>
                 <li><strong>Easy Deletion:</strong> Clearing your browser data or removing the app immediately clears those locally saved preferences.</li>
               </ul>
@@ -954,7 +1013,7 @@ h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
                 <li><strong>Live Map Screen:</strong> Precise GPS is only accessed while you actively view the live map to follow your position. It never runs in the background and coordinates are never stored.</li>
               </ul>
               <div class="lm-policy-note">
-                Everyone downloads the same shared directory—your browsing never leaves a personal profile behind.
+                Everyone downloads the same shared directory, so your browsing never leaves a personal profile behind.
               </div>
             </article>
           </div>
@@ -1014,7 +1073,7 @@ h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
             <span class="footer-brand-text"><span class="lm-local">Local</span> <span class="lm-muslims">Muslims</span></span>
           </a>
           <p class="footer-tagline">
-            Halal food you can verify, live masjid iqamah times, and Muslim-owned businesses — starting in Dallas–Fort Worth.
+            Halal food you can verify, live masjid iqamah times, and Muslim-owned businesses, starting in Dallas–Fort Worth.
           </p>
           <span class="footer-social-label">Connect</span>
           <div class="footer-social-row">
@@ -1079,7 +1138,7 @@ h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
       <!-- Divider & Meta Bar -->
       <div class="footer-meta-bar">
         <p class="footer-meta-left">
-          <strong>Local Muslims</strong> — Dallas–Fort Worth, Texas.
+          <strong>Local Muslims</strong>, Dallas–Fort Worth, Texas.
         </p>
         <div class="footer-meta-right">
           <a href="privacy.html">Privacy</a>
@@ -1259,6 +1318,27 @@ h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
   }
   window.addEventListener("scroll", updateProgress, { passive: true });
   updateProgress();
+
+  // Scroll Reveal Animations across Privacy Sections & Footer
+  var revealTargets = document.querySelectorAll(".lm-privacy-hero .sec-title, .lm-privacy-summary-card, .lm-policy-card, .lm-policy-contact-bar, .footer-top-grid > div, .footer-giant-wordmark");
+  if ("IntersectionObserver" in window && revealTargets.length && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+    document.documentElement.classList.add("lm-anim-ready");
+    revealTargets.forEach(function (el, idx) {
+      el.setAttribute("data-lm-reveal", "");
+      if (el.classList.contains("lm-privacy-summary-card") || el.classList.contains("lm-policy-card") || el.parentElement.classList.contains("footer-top-grid")) {
+        el.style.setProperty("--lm-delay", ((idx % 4) * 80) + "ms");
+      }
+    });
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-revealed");
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: "0px 0px -30px 0px" });
+    revealTargets.forEach(function (el) { obs.observe(el); });
+  }
 })();
 </script>
 </body>

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>Local Muslims — Halal Food You Can Verify, Masjids &amp; Iqamah Times | Dallas–Fort Worth</title>
+<title>Local Muslims - Halal Food You Can Verify, Masjids &amp; Iqamah Times | Dallas–Fort Worth</title>
 <meta name="description" content="Local Muslims brings halal food you can verify, your masjid's iqamah times, and Muslim-owned businesses into one place, starting in Dallas–Fort Worth. Free, no tracking, and no account needed."/>
 <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
@@ -18,7 +18,7 @@
 
 <style>
 /* ==========================================================================
-   LOCAL MUSLIMS — COHESIVE ISLAMIC EDITION STYLESHEET
+   LOCAL MUSLIMS - COHESIVE ISLAMIC EDITION STYLESHEET
    ========================================================================== */
 :root {
   --lm-emerald-deep: #072416;
@@ -47,6 +47,32 @@ html, body {
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
+}
+
+/* Brand-Matched Scrollbar (Deep Emerald Track + Emerald-to-Lime Pill Thumb) */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--lm-emerald-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--lm-forest) 0%, #6ea858 58%, var(--lm-lime) 100%);
+  border-radius: 999px;
+  border: 2px solid var(--lm-emerald-deep);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--lm-lime) 0%, var(--lm-gold-light) 100%);
+}
+::-webkit-scrollbar-corner {
+  background: var(--lm-emerald-deep);
+}
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--lm-forest) var(--lm-emerald-deep);
+  }
 }
 
 /* Keep old template preloader hidden while using our custom #lm-loader */
@@ -386,6 +412,11 @@ html, body {
     color: #10281c;
     border-radius: 12px;
   }
+  .lm-site-nav.open a:hover,
+  .lm-site-nav.open a:focus-visible {
+    background: rgba(197, 225, 126, 0.34);
+    color: #072416 !important;
+  }
   .lm-site-nav a.lm-nav-cta,
   .lm-site-header.solid .lm-site-nav a.lm-nav-cta {
     margin: 6px 0 0;
@@ -397,7 +428,7 @@ html, body {
 }
 
 /* ==========================================================================
-   3. HERO SECTION — LVLUPKIDS MULTI-VIDEO SCROLL JOURNEY + PHONE PROP
+   3. HERO SECTION - LVLUPKIDS MULTI-VIDEO SCROLL JOURNEY + PHONE PROP
    ========================================================================== */
 .lm-journey {
   position: relative;
@@ -1284,7 +1315,7 @@ html, body {
 .causes-block .btn-style-six { margin-top: auto; }
 
 /* ==========================================================================
-   7. PRAYER & IQAMAH TIMES (#time) — SEAMLESS ZELLIGE BG & SCALLOPED LIME CARDS
+   7. PRAYER & IQAMAH TIMES (#time) - SEAMLESS ZELLIGE BG & SCALLOPED LIME CARDS
    ========================================================================== */
 .time-section {
   position: relative;
@@ -1339,7 +1370,53 @@ html, body {
   font-weight: 700;
   letter-spacing: 0.4px;
   text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.lm-prayer-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
   margin-bottom: 16px;
+}
+.lm-loc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffff;
+  border: 1px solid rgba(31, 95, 62, 0.25);
+  color: var(--lm-emerald-deep);
+  border-radius: 999px;
+  padding: 7px 15px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(7, 36, 22, 0.06);
+  transition: all 200ms ease;
+}
+.lm-loc-btn:hover {
+  background: #eef7f0;
+  border-color: var(--lm-forest);
+  transform: translateY(-1px);
+}
+.lm-loc-btn.is-active {
+  background: var(--lm-lime);
+  border-color: var(--lm-lime);
+  color: #072416;
+}
+.lm-method-select {
+  appearance: auto;
+  background: #ffffff;
+  border: 1px solid rgba(31, 95, 62, 0.22);
+  color: var(--lm-ink);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
 }
 #dfwLiveStatusText strong {
   color: #ffffff !important;
@@ -1382,9 +1459,13 @@ html, body {
   box-shadow: none !important;
   transition: background-color 350ms ease, transform 300ms ease !important;
 }
-.time-section .time-block:hover {
+.time-section .time-block:hover,
+.time-section .time-block.is-current {
   transform: translateY(-4px);
   background-color: #0d3e22 !important;
+}
+.time-section .time-block.is-current {
+  filter: drop-shadow(0 12px 24px rgba(13, 62, 34, 0.24));
 }
 .time-section .time-block .icon {
   color: #0d3e22 !important;
@@ -1428,7 +1509,8 @@ html, body {
   opacity: 1 !important;
   transition: color 350ms ease;
 }
-.time-section .time-block .content .title span {
+.time-section .time-block .content .title span,
+.time-section .time-block .content .title b {
   display: inline-block;
   width: auto !important;
   min-width: 60px;
@@ -1440,25 +1522,34 @@ html, body {
   padding-bottom: 8px;
   font-weight: 500 !important;
 }
-.time-section .time-block:hover .icon {
+.time-section .time-block:hover .icon,
+.time-section .time-block.is-current .icon {
   color: var(--lm-lime) !important;
 }
-.time-section .time-block:hover .icon svg {
+.time-section .time-block:hover .icon svg,
+.time-section .time-block.is-current .icon svg {
   transform: rotateY(180deg);
 }
-.time-section .time-block:hover .icon svg path {
+.time-section .time-block:hover .icon svg path,
+.time-section .time-block.is-current .icon svg path {
   fill: var(--lm-lime);
 }
-.time-section .time-block:hover .icon .title {
+.time-section .time-block:hover .icon .title,
+.time-section .time-block.is-current .icon .title {
   color: var(--lm-lime) !important;
 }
-.time-section .time-block:hover .content {
+.time-section .time-block:hover .content,
+.time-section .time-block.is-current .content {
   border-left-color: rgba(255, 255, 255, 0.2);
 }
-.time-section .time-block:hover .content .title {
+.time-section .time-block:hover .content .title,
+.time-section .time-block.is-current .content .title,
+.time-section .time-block:hover .content .title *,
+.time-section .time-block.is-current .content .title * {
   color: #ffffff !important;
 }
-.time-section .time-block:hover .content .title:first-child {
+.time-section .time-block:hover .content .title:first-child,
+.time-section .time-block.is-current .content .title:first-child {
   border-bottom-color: rgba(255, 255, 255, 0.2);
 }
 @media (max-width: 991px) {
@@ -1519,7 +1610,7 @@ html, body {
 }
 
 /* ==========================================================================
-   8. APP CAPABILITIES / SERVICES (#services) — MASJID ARCH CARDS
+   8. APP CAPABILITIES / SERVICES (#services) - MASJID ARCH CARDS
    ========================================================================== */
 .service-section {
   position: relative;
@@ -1751,13 +1842,15 @@ html, body {
 }
 
 /* ==========================================================================
-   9. HIGHLIGHTS SECTION (#highlights) — STACK DECK CARDS
+   9. HIGHLIGHTS SECTION (#highlights) - STACK DECK CARDS
    ========================================================================== */
 .event-section {
   padding: 88px 0 96px !important;
   overflow: visible !important;
 }
 .event-wrapper.oit-panel-pin-area {
+  display: block !important;
+  width: 100%;
   position: relative;
   max-width: 1080px;
   margin: 0 auto;
@@ -1906,17 +1999,97 @@ html, body {
 }
 @media (max-width: 1199px) {
   .event-section .event-block .inner-box {
-    grid-template-columns: 1fr !important;
+    grid-template-columns: 240px 1fr !important;
     gap: 20px !important;
-    padding: 18px !important;
+    padding: 14px !important;
   }
   .event-section .event-block .inner-box .image-box .image {
-    height: 250px !important;
-    min-height: 230px !important;
-    max-height: 270px !important;
+    height: 300px !important;
+    min-height: 270px !important;
+    max-height: 330px !important;
   }
   .event-section .event-block .inner-box .content-box {
-    padding: 0 4px 6px !important;
+    padding: 6px 10px 6px 0 !important;
+  }
+}
+@media (max-width: 767px) {
+  .event-wrapper.oit-panel-pin-area {
+    padding-bottom: 36px;
+  }
+  .event-section .event-block .inner-box {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+    padding: 12px !important;
+    border-radius: 22px !important;
+    margin-bottom: 16px !important;
+  }
+  .event-section .event-block .inner-box .image-box .image {
+    height: 155px !important;
+    min-height: 145px !important;
+    max-height: 165px !important;
+    border-radius: 16px !important;
+  }
+  .event-section .event-block .inner-box .image-box .image .tag {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    right: 10px;
+    bottom: 10px;
+    font-size: 9px;
+  }
+  .event-section .event-block .inner-box .image-box .image .tag span {
+    font-size: 21px;
+  }
+  .event-section .event-block .inner-box .content-box .event-focus-badge {
+    margin-bottom: 6px !important;
+    gap: 8px;
+  }
+  .event-section .event-block .inner-box .content-box .title {
+    font-size: 20px !important;
+    line-height: 1.18 !important;
+    margin-bottom: 6px !important;
+  }
+  .event-section .event-block .inner-box .content-box .text {
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+    margin-bottom: 8px !important;
+  }
+  .event-section .event-block .inner-box .content-box .info {
+    padding: 10px 12px !important;
+    margin-top: 8px !important;
+    gap: 8px;
+  }
+  .event-section .event-block .inner-box .content-box .info-title {
+    font-size: 12.5px !important;
+  }
+  .route-animation-card {
+    padding: 9px 10px !important;
+    margin: 6px 0 !important;
+    border-radius: 12px !important;
+  }
+  .route-highway-line {
+    margin: 6px 0 8px !important;
+  }
+  .route-stop-node {
+    padding: 6px 7px !important;
+    gap: 5px !important;
+  }
+  .route-node-icon {
+    width: 22px !important;
+    height: 22px !important;
+    font-size: 10.5px !important;
+    border-radius: 6px !important;
+  }
+  .route-node-info h6 {
+    font-size: 11px !important;
+  }
+  .route-node-info p {
+    font-size: 9.5px !important;
+    line-height: 1.2 !important;
+  }
+  .route-tag {
+    font-size: 9px !important;
+    padding: 2px 6px !important;
   }
 }
 .event-focus-badge {
@@ -2029,7 +2202,7 @@ html, body {
 }
 
 /* ==========================================================================
-   10. WHO IT'S FOR (#who-its-for — EXPANDING HORIZONTAL ACCORDION CARDS)
+   10. WHO IT'S FOR (#who-its-for - EXPANDING HORIZONTAL ACCORDION CARDS)
    ========================================================================== */
 .lm-who-deck {
   display: flex;
@@ -2316,40 +2489,69 @@ html, body {
   position: relative;
   z-index: 2;
 }
+.lm-donation-left {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.lm-donation-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
 .lm-donation-arch {
-  border-radius: 24px;
+  position: relative;
+  border-radius: 22px;
   overflow: hidden;
   border: 2px solid rgba(31, 95, 62, 0.16);
   box-shadow: 0 18px 40px rgba(10, 40, 24, 0.12);
-  max-height: 290px;
+  flex: 1 1 190px;
+  min-height: 190px;
 }
 .lm-donation-arch img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: 290px;
+  height: 100%;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center 32%;
+  display: block;
 }
 .why-pill-card {
   background: #ffffff;
   border: 1px solid rgba(31, 95, 62, 0.12);
   border-radius: 16px;
-  padding: 18px 20px;
+  padding: 15px 16px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.03);
+  height: 100%;
 }
 .why-pill-card h5 {
-  font-size: 16px;
+  font-family: 'Manrope', sans-serif !important;
+  font-size: 14.5px;
   font-weight: 700;
   color: var(--lm-ink);
-  margin-bottom: 6px;
+  margin-bottom: 5px;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
 }
 .why-pill-card p {
-  font-size: 14px;
+  font-size: 13px;
   color: var(--lm-muted);
   margin: 0;
-  line-height: 1.55;
+  line-height: 1.5;
+}
+@media (max-width: 991px) {
+  .lm-donation-arch {
+    flex: none;
+    height: 230px;
+  }
+}
+@media (max-width: 575px) {
+  .lm-donation-pillars {
+    grid-template-columns: 1fr;
+  }
 }
 .listing-form-select {
   width: 100%;
@@ -2387,7 +2589,7 @@ html, body {
   opacity: 1 !important;
 }
 
-/* FAQs Section (#faqs) — Always Visible, Never Trapped Hidden */
+/* FAQs Section (#faqs) - Always Visible, Never Trapped Hidden */
 .faqs-section-home1 .accordion-box3 .block {
   opacity: 1 !important;
   visibility: visible !important;
@@ -2398,7 +2600,7 @@ html, body {
   box-shadow: 0 8px 24px rgba(10, 40, 24, 0.04) !important;
 }
 
-/* Guides Cards — Reference Framed Color Bento with Slanted Photo Cutouts */
+/* Guides Cards - Reference Framed Color Bento with Slanted Photo Cutouts */
 .lm-guide-card {
   position: relative;
   height: 100%;
@@ -2545,6 +2747,33 @@ html, body {
 .lm-guide-copy-full {
   width: 100%;
   margin-top: 12px;
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .lm-guide-card--wide {
+    min-height: 210px;
+  }
+  .lm-guide-card--wide .lm-guide-surface {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px 26px;
+  }
+  .lm-guide-card--wide .lm-guide-top-row {
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+  }
+  .lm-guide-card--wide .lm-guide-photo {
+    width: 240px;
+    height: 165px;
+    margin-left: 0;
+  }
+  .lm-guide-card--wide .lm-guide-copy-full {
+    margin-top: 0;
+    flex: 1;
+  }
 }
 @media (max-width: 575px) {
   .lm-guide-card { min-height: auto; }
@@ -3117,6 +3346,164 @@ html, body {
   gap: 12px;
   max-width: 380px;
 }
+
+/* ==========================================================================
+   13. MOBILE FRIENDLY RESPONSIVE POLISH (<= 767px / <= 575px)
+   ========================================================================== */
+@media (max-width: 767px) {
+  .lm-header-inner {
+    padding: 0 16px;
+  }
+  .lm-journey {
+    height: 270vh;
+  }
+  .lm-hero-clock {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+  }
+  .lm-story.l,
+  .lm-story.r {
+    left: 18px;
+    right: 34px;
+    bottom: 72px;
+  }
+  .lm-story h1 {
+    font-size: clamp(2rem, 8vw, 2.7rem) !important;
+    margin-bottom: 12px !important;
+  }
+  .lm-story h2 {
+    font-size: clamp(1.75rem, 7vw, 2.3rem) !important;
+    margin-bottom: 10px !important;
+  }
+  .lm-story p {
+    font-size: 0.95rem !important;
+    line-height: 1.55 !important;
+  }
+  .lm-hero-actions {
+    margin-top: 18px;
+    gap: 10px;
+  }
+  .lm-hero-btn-primary,
+  .lm-hero-btn-glass {
+    padding: 11px 18px;
+    font-size: 13.5px;
+  }
+  .lm-hero-trust {
+    font-size: 12.5px;
+    gap: 6px 14px;
+    margin-top: 14px;
+  }
+  .lm-scroll-hint {
+    bottom: 14px;
+  }
+  .lm-dots {
+    right: 10px;
+    gap: 10px;
+  }
+  .time-section,
+  .service-section .outer-container,
+  .event-section,
+  .team-section,
+  .donation-section .outer-container,
+  .faqs-section-home1,
+  .blog-section {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+  }
+  .sec-title .title,
+  .sec-title .h2 {
+    font-size: clamp(1.85rem, 7vw, 2.4rem) !important;
+  }
+  .donation-form {
+    padding: 24px 18px !important;
+    border-radius: 22px !important;
+  }
+  .donation-form .form-control,
+  .donation-form .listing-form-select,
+  .donation-form .listing-form-textarea,
+  .lm-notify-input,
+  .lm-notify-select,
+  .lm-notify-textarea {
+    font-size: 16px !important;
+  }
+}
+@media (max-width: 575px) {
+  .prayer-live-badge {
+    max-width: 100%;
+    border-radius: 18px;
+    padding: 9px 14px;
+    font-size: 11.5px;
+    line-height: 1.45;
+    white-space: normal;
+    text-align: center;
+    justify-content: center;
+  }
+  .lm-method-select {
+    max-width: 100%;
+    font-size: 13px;
+  }
+  .time-section .time-block {
+    max-width: 304px !important;
+    min-height: 104px !important;
+    margin-bottom: 14px !important;
+  }
+  .time-section .time-block .icon {
+    width: 64px;
+    margin-left: 24px;
+    margin-right: 8px;
+  }
+  .time-section .time-block .icon .title {
+    font-size: 14.5px !important;
+  }
+  .time-section .time-block .content {
+    padding: 13px 24px 13px 0;
+  }
+  .time-section .time-block .content .title {
+    font-size: 12.5px !important;
+    padding-left: 10px !important;
+  }
+  .time-section .time-block .content .title span,
+  .time-section .time-block .content .title b {
+    min-width: 52px;
+  }
+  .lm-salah-postures-labels {
+    padding: 8px 6% 9px;
+  }
+  .lm-salah-postures-labels span {
+    font-size: 9.5px;
+    letter-spacing: 0.1px;
+  }
+  .service-section .service-block .inner-box {
+    min-height: 365px !important;
+    padding: 46px 20px 26px !important;
+  }
+  .service-section .service-block .inner-box .image-box .image {
+    width: 128px;
+    height: 128px;
+  }
+  .service-section .service-block .inner-box .image-box .image-bg {
+    width: 142px;
+    height: 142px;
+  }
+  .route-stops-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .lm-guide-card {
+    min-height: auto;
+  }
+  .lm-guide-photo {
+    width: 60%;
+    height: 126px;
+  }
+  #lm-toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}
 </style>
 </head>
 <body>
@@ -3173,7 +3560,7 @@ html, body {
 <!-- End Main Header -->
 
 <!-- ==========================================================================
-     HERO SECTION — LVLUPKIDS MULTI-VIDEO & IMAGE SCROLL JOURNEY
+     HERO SECTION - LVLUPKIDS MULTI-VIDEO & IMAGE SCROLL JOURNEY
      ========================================================================== -->
 <section class="lm-journey" id="top" aria-label="Local Muslims story">
   <div class="lm-journey-stage">
@@ -3212,9 +3599,9 @@ html, body {
     <div class="lm-overlay">
       <!-- Scene 0 -->
       <div class="lm-story l on" data-scene="0">
-        <span class="lm-hero-clock">Dallas–Fort Worth · Halal Food · Masjids · Iqamah</span>
+        <span class="lm-hero-clock">DFW · Halal Food · Masjids · Iqamah</span>
         <h1>Halal food, masjids and <em>Muslim businesses</em> near you.</h1>
-        <p>Built around three everyday questions: where can I eat that is halal and why is it called halal, what time is iqamah at my masjid today, and where can I pray and eat on a road trip.</p>
+        <p>Verified halal evidence, live masjid iqamah times, and prayer-aware road trips in one place.</p>
         <div class="lm-hero-actions">
           <a class="lm-hero-btn-primary" href="#notify-modal" data-lm-open-notify>
             <i class="fa-solid fa-bell"></i>
@@ -3235,23 +3622,23 @@ html, body {
 
       <!-- Scene 1 -->
       <div class="lm-story r" data-scene="1">
-        <span class="lm-hero-clock">Feature 01 · Halal Source Transparency</span>
+        <span class="lm-hero-clock">Feature 01 · Halal Proof</span>
         <h2>One “Halal” sign says little. <em>See the proof.</em></h2>
-        <p>US certification is voluntary and certifiers differ. We show whether a restaurant has a named certifier (HMS, HFSAA, ISA, AHF), an owner statement, or community reports—so you make the call.</p>
+        <p>Named certifiers (HMS, HFSAA, ISA, AHF), owner statements, or community reports, so you decide.</p>
       </div>
 
       <!-- Scene 2 -->
       <div class="lm-story l" data-scene="2">
-        <span class="lm-hero-clock">Feature 02 · Home Masjid First</span>
+        <span class="lm-hero-clock">Feature 02 · Home Masjid</span>
         <h2>Your masjid’s iqamah times. <em>Straight to today.</em></h2>
-        <p>Pick your home masjid once across 60+ Sunni and Shia masjids in DFW. Opens directly to today’s verified adhan and congregational iqamah—stored privately on your device.</p>
+        <p>Pick your home masjid across 60+ DFW masjids for today’s verified adhan and iqamah.</p>
       </div>
 
       <!-- Scene 3 -->
       <div class="lm-story l" data-scene="3">
-        <span class="lm-hero-clock">Feature 03 · Highway Salah Planner</span>
+        <span class="lm-hero-clock">Feature 03 · Highway Salah</span>
         <h2>Road trips with prayer stops. <em>And halal meals.</em></h2>
-        <p>Enter your route and Local Muslims maps masjids near highway exits before each prayer window closes, paired with verified halal dining and 1-tap Apple or Google Maps.</p>
+        <p>Maps highway masjids before prayer closes, paired with halal food and 1-tap GPS.</p>
         <div class="lm-hero-actions">
           <a class="lm-hero-btn-primary" href="#notify-modal" data-lm-open-notify>
             <i class="fa-solid fa-bell"></i>
@@ -3324,7 +3711,7 @@ html, body {
               <div class="lm-app-card highlight">
                 <div class="lm-app-eyebrow">Home Masjid • Today</div>
                 <div class="lm-app-h">Next Iqamah: Asr at 4:00 PM</div>
-                <p class="lm-app-p">Opens directly to your masjid's schedule—no sign-in required.</p>
+                <p class="lm-app-p">Opens directly to your masjid's schedule with no sign-in required.</p>
               </div>
               <div class="lm-app-card">
                 <div class="lm-app-prayer-list">
@@ -3391,25 +3778,34 @@ html, body {
       <div class="sec-title text-center mb-40">
         <div class="prayer-live-badge" id="dfwLivePrayerBadge">
           <span class="live-pulse-dot"></span>
-          <span id="dfwLiveStatusText">Live in DFW • Next Iqamah Calculated Automatically</span>
+          <span id="dfwLiveStatusText">Calculating Live Local Prayer Windows…</span>
+        </div>
+        <div class="lm-prayer-controls">
+          <select class="lm-method-select" id="lmPrayerMethodSelect" aria-label="Prayer calculation method">
+            <option value="ISNA">ISNA (North America)</option>
+            <option value="KARACHI">Karachi (South Asia • Hanafi)</option>
+            <option value="MWL">Muslim World League</option>
+            <option value="HANAFI_NA">ISNA • Hanafi Asr</option>
+            <option value="MAKKAH">Umm Al-Qura</option>
+          </select>
         </div>
         <div><span class="sub-title">Feature 2 • Home Masjid First</span></div>
         <h2 class="h2 title">Your Masjid's Prayer &amp; Iqamah Times</h2>
-        <p class="text mt-15" style="max-width:760px;margin:15px auto 0;color:var(--lm-muted);">Prayer times (adhan) mark the start of each prayer window, while iqamah is when the congregation stands together at your masjid. Set your home masjid once—Local Muslims opens directly to today's verified times without having to hunt through masjid websites.<br/><strong style="color:var(--lm-emerald);">Stored privately on your device • Calculated dynamically • No account or sign-in needed.</strong></p>
+        <p class="text mt-15" style="max-width:760px;margin:15px auto 0;color:var(--lm-muted);">Prayer times (adhan) mark the start of each prayer window, while iqamah is when the congregation stands together at your masjid. Set your home masjid once, and Local Muslims opens directly to today's verified times without having to hunt through masjid websites.<br/><strong style="color:var(--lm-emerald);">Stored privately on your device • Calculated dynamically • No account or sign-in needed.</strong></p>
       </div>
 
       <div class="outer-box">
         <div class="row g-3 justify-content-center">
           <!-- Fajr (Row 1: 1 card) -->
           <div class="col-lg-4 col-md-6">
-            <div class="time-block">
+            <div class="time-block" data-prayer="fajr">
               <div class="icon">
                 <svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg"><path d="M25.02 15.299c0-5.268-4.269-9.548-9.526-9.548s-9.526 4.28-9.526 9.548c0 .667.069 1.311.195 1.944-1.882.506-3.707 1.161-5.474 1.978.172.552.378 1.081.608 1.599C3.73 26.227 9.147 30 15.46 30c6.312 0 11.741-3.773 14.163-9.191.229-.518.436-1.059.608-1.611-1.756-.805-3.569-1.449-5.429-1.955.126-.621.195-1.277.195-1.944h.023ZM7.678 15.299c0-4.314 3.501-7.834 7.816-7.834s7.816 3.509 7.816 7.834c0 .529-.057 1.035-.149 1.53-2.49-.541-5.05-.829-7.667-.829s-5.176.277-7.667.829c-.103-.495-.149-1.013-.149-1.53ZM7.54 6.936 4.614 4.003 3.409 5.211l2.972 2.979c.356-.448.734-.874 1.159-1.254ZM28.004 5.222 26.799 4.015 23.643 7.178c.402.403.781.84 1.125 1.3l3.236-3.255ZM16.332 3.819V0h-1.71v3.819c.287-.023.563-.035.85-.035s.574.012.86.035ZM3.902 15.38c0-.311.012-.621.035-.932H0v1.714h3.937c-.012-.253-.023-.517-.023-.782ZM27.006 14.448c.023.31.034.621.034.931 0 .265 0 .518-.023.782H31v-1.714h-3.994Z"></path></svg>
                 <div class="h5 title">Fajr</div>
               </div>
               <div class="content">
-                <div class="h6 title"><span>Adhan</span> Iqamah</div>
-                <div class="h6 title"><span>5:38 am</span> 6:15 am</div>
+                <div class="h6 title"><span>Adhan</span> <b class="lm-col-label" style="font-weight:inherit;">Iqamah</b></div>
+                <div class="h6 title"><span class="lm-adhan-val">5:38 am</span> <b class="lm-second-val" style="font-weight:inherit;">6:15 am</b></div>
               </div>
             </div>
           </div>
@@ -3418,28 +3814,28 @@ html, body {
 
           <!-- Zuhr (Row 2: 2 cards) -->
           <div class="col-lg-4 col-md-6">
-            <div class="time-block">
+            <div class="time-block" data-prayer="dhuhr">
               <div class="icon">
                 <svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg"><path d="M15.494 5.763c-5.256 0-9.526 4.279-9.526 9.548s4.27 9.548 9.526 9.548 9.526-4.279 9.526-9.548-4.27-9.548-9.526-9.548Zm0 17.381c-4.304 0-7.816-3.508-7.816-7.833s3.501-7.834 7.816-7.834 7.816 3.509 7.816 7.834-3.501 7.833-7.816 7.833ZM6.393 22.408l-2.973 2.979 1.205 1.208 2.927-2.933a9.9 9.9 0 0 1-1.159-1.254ZM23.643 23.443l3.156 3.163 1.205-1.208-3.236-3.244c-.344.46-.711.897-1.125 1.3ZM14.622 26.342V30h1.71v-3.658a9.9 9.9 0 0 1-1.71 0ZM3.948 16.162a9.8 9.8 0 0 1-.035-.851c0-.287.012-.575.035-.851H0v1.714h3.948ZM7.54 6.936 4.614 4.003 3.409 5.211 6.381 8.19c.356-.448.734-.874 1.159-1.254ZM28.004 5.222l-1.205-1.207-3.156 3.163c.402.403.781.84 1.125 1.3l3.236-3.256ZM16.332 4.268V0h-1.71v4.268a9.9 9.9 0 0 1 1.71 0ZM27.017 14.448h-.011c.023.287.034.575.034.851s-.011.564-.034.851H31v-1.714h-3.983Z"></path></svg>
                 <div class="h5 title">Zuhr</div>
               </div>
               <div class="content">
-                <div class="h6 title"><span>Adhan</span> Iqamah</div>
-                <div class="h6 title"><span>12:18 pm</span> 1:30 pm</div>
+                <div class="h6 title"><span>Adhan</span> <b class="lm-col-label" style="font-weight:inherit;">Iqamah</b></div>
+                <div class="h6 title"><span class="lm-adhan-val">12:18 pm</span> <b class="lm-second-val" style="font-weight:inherit;">1:30 pm</b></div>
               </div>
             </div>
           </div>
 
           <!-- Asr -->
           <div class="col-lg-4 col-md-6">
-            <div class="time-block">
+            <div class="time-block" data-prayer="asr">
               <div class="icon">
                 <svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg"><path d="M6.248 17.447c.436-.622.929-1.198 1.479-1.716 0-.138-.011-.276-.011-.414 0-4.319 3.497-7.843 7.807-7.843s7.807 3.512 7.807 7.843c0 .138 0 .276-.011.414.55.518 1.043 1.094 1.479 1.716.161-.679.241-1.393.241-2.13 0-5.263-4.265-9.559-9.516-9.559s-9.516 4.284-9.516 9.559c0 .726.08 1.44.241 2.13ZM7.578 6.944 4.655 4.008 3.451 5.217 6.42 8.2c.356-.449.734-.875 1.158-1.255ZM28.019 5.229l-1.204-1.209-3.153 3.167c.402.403.78.84 1.124 1.3l3.233-3.258ZM16.36 3.823V0h-1.708v3.823a9.8 9.8 0 0 1 1.708 0ZM3.944 15.397c0-.311.011-.622.034-.933H.046v1.716h3.932c-.012-.253-.023-.518-.023-.783ZM27.022 14.465c.023.31.034.622.034.932 0 .265 0 .519-.023.784h3.978v-1.716h-3.989ZM25.039 24.069v-.046c0-5.274-4.265-9.558-9.516-9.558s-9.516 4.284-9.516 9.558v.046C3.646 24.3 1.536 25.405 0 27.063v2.949c1.181-2.315 3.474-3.962 6.168-4.239.252-.023.516-.034.768-.034.332 0 .653.023.974.057a9.7 9.7 0 0 1-.207-1.739v-.034c0-4.319 3.497-7.843 7.807-7.843s7.807 3.512 7.807 7.843v.034c0 .599-.069 1.186-.206 1.739.321-.034.642-.057.974-.057.264 0 .516.011.78.034 2.66.265 4.93 1.878 6.122 4.147v-2.914c-1.536-1.624-3.622-2.706-5.961-2.948Z"></path></svg>
                 <div class="h5 title">Asr</div>
               </div>
               <div class="content">
-                <div class="h6 title"><span>Adhan</span> Iqamah</div>
-                <div class="h6 title"><span>3:19 pm</span> 4:00 pm</div>
+                <div class="h6 title"><span>Adhan</span> <b class="lm-col-label" style="font-weight:inherit;">Iqamah</b></div>
+                <div class="h6 title"><span class="lm-adhan-val">3:19 pm</span> <b class="lm-second-val" style="font-weight:inherit;">4:00 pm</b></div>
               </div>
             </div>
           </div>
@@ -3448,42 +3844,42 @@ html, body {
 
           <!-- Maghrib (Row 3: 3 cards) -->
           <div class="col-lg-4 col-md-6">
-            <div class="time-block">
+            <div class="time-block" data-prayer="maghrib">
               <div class="icon">
                 <svg fill="currentColor" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg"><path d="M25.02 15.299c0-5.257-4.269-9.548-9.526-9.548S5.968 10.031 5.968 15.299c0 .667.069 1.311.195 1.944-1.882.506-3.707 1.173-5.474 1.978.172.552.378 1.081.608 1.599C3.73 26.227 9.147 30 15.46 30c6.312 0 11.741-3.773 14.163-9.191.229-.518.436-1.059.608-1.611-1.756-.805-3.569-1.461-5.429-1.955.126-.621.195-1.277.195-1.944h.023ZM19.764 23.834l-4.293 4.901-4.361-4.958-4.132-4.705c.494-.126.988-.253 1.482-.368 2.284-.506 4.637-.759 7.035-.759s4.751.265 7.035.759c.47.103.952.218 1.411.345l-4.189 4.785h.012ZM15.494 16.012c-2.605 0-5.176.276-7.667.828-.103-.494-.149-1.012-.149-1.53 0-4.314 3.501-7.834 7.816-7.834s7.816 3.509 7.816 7.834c0 .529-.046 1.035-.149 1.53-2.49-.541-5.05-.828-7.667-.828ZM7.54 6.936 4.614 4.003 3.409 5.211 6.381 8.19c.356-.448.734-.874 1.159-1.254ZM28.004 5.222l-1.205-1.207-3.156 3.163c.402.403.781.84 1.125 1.3l3.236-3.256ZM16.332 3.819V0h-1.71v3.819a9.8 9.8 0 0 1 1.71 0ZM3.902 15.38c0-.311.012-.621.035-.932H0v1.714h3.937c-.012-.253-.023-.517-.023-.782ZM27.006 14.448c.023.31.034.621.034.931 0 .265 0 .518-.023.782H31v-1.714h-3.994Z"></path></svg>
                 <div class="h5 title">Maghrib</div>
               </div>
               <div class="content">
-                <div class="h6 title"><span>Adhan</span> Iqamah</div>
-                <div class="h6 title"><span>5:24 pm</span> 5:30 pm</div>
+                <div class="h6 title"><span>Adhan</span> <b class="lm-col-label" style="font-weight:inherit;">Iqamah</b></div>
+                <div class="h6 title"><span class="lm-adhan-val">5:24 pm</span> <b class="lm-second-val" style="font-weight:inherit;">5:30 pm</b></div>
               </div>
             </div>
           </div>
 
           <!-- Isha -->
           <div class="col-lg-4 col-md-6">
-            <div class="time-block">
+            <div class="time-block" data-prayer="isha">
               <div class="icon">
                 <svg aria-hidden="true" height="30" viewbox="0 0 31 30" width="31" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path d="M16.0451 14.8636C16.0451 12.0092 17.6175 9.49593 19.9474 8.16538C20.5327 7.82421 21.164 7.56265 21.8411 7.39206C21.2558 6.94854 20.6246 6.57326 19.9474 6.26621C18.7538 5.73171 17.4339 5.43604 16.0451 5.43604C10.7886 5.43604 6.51904 9.66651 6.51904 14.875C6.51904 20.0835 10.7886 24.314 16.0451 24.314C17.4339 24.314 18.7538 24.0183 19.9474 23.4838C20.6246 23.1767 21.2558 22.8015 21.8411 22.3579C21.1755 22.1874 20.5327 21.9144 19.9474 21.5846C17.6175 20.2427 16.0451 17.7408 16.0451 14.8864V14.8636ZM16.0451 22.6081C11.7412 22.6081 8.22915 19.1396 8.22915 14.8636C8.22915 10.5877 11.7297 7.11913 16.0451 7.11913C16.7453 7.11913 17.4224 7.21011 18.0651 7.38069C15.8041 9.10927 14.335 11.8159 14.335 14.8636C14.335 17.9114 15.7926 20.618 18.0651 22.3466C17.4224 22.5172 16.7453 22.6081 16.0451 22.6081Z"></path></g></svg>
                 <div class="h5 title">Isha</div>
               </div>
               <div class="content">
-                <div class="h6 title"><span>Adhan</span> Iqamah</div>
-                <div class="h6 title"><span>6:45 pm</span> 7:45 pm</div>
+                <div class="h6 title"><span>Adhan</span> <b class="lm-col-label" style="font-weight:inherit;">Iqamah</b></div>
+                <div class="h6 title"><span class="lm-adhan-val">6:45 pm</span> <b class="lm-second-val" style="font-weight:inherit;">7:45 pm</b></div>
               </div>
             </div>
           </div>
 
           <!-- Jumu'ah -->
           <div class="col-lg-4 col-md-6">
-            <div class="time-block">
+            <div class="time-block" data-prayer="jumuah">
               <div class="icon">
                 <svg height="32" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 30 39" width="26" xmlns="http://www.w3.org/2000/svg"><path d="M13.962 12.319c.49 1.198 2.163 1.332 2.912.272l.721-1.019 1.576-.115.371-2.434s.705-.462 1.247-1.403L11.079 3.146c-.969 1.557-.786 3.097-.786 3.097L9.042 8.724l4.659 2.779c.078.313.167.583.261.816Z" fill="currentColor" stroke="currentColor" stroke-width=".738"></path><path d="M28.995 29.754c-.448-.687-1.226-1.089-2.052-1.089l-7.518-1.108c-.949.467-2.015.826-2.015.826s1.279 6.54-14.99 9.342c.366.166.768.258 1.187.258h18.209c8.307 0 6.67-1.545 7.537-4.583.515-1.803.272-2.681-.357-3.646Z" fill="currentColor" stroke="currentColor" stroke-width=".738"></path></svg>
                 <div class="h5 title">Jumu'ah</div>
               </div>
               <div class="content">
-                <div class="h6 title"><span>Khutbah</span> 2nd</div>
-                <div class="h6 title"><span>1:15 pm</span> 2:15 pm</div>
+                <div class="h6 title"><span>Khutbah</span> <b class="lm-col-label" style="font-weight:inherit;">2nd</b></div>
+                <div class="h6 title"><span class="lm-adhan-val">1:15 pm</span> <b class="lm-second-val" style="font-weight:inherit;">2:15 pm</b></div>
               </div>
             </div>
           </div>
@@ -3520,7 +3916,7 @@ html, body {
 <!-- End Time Section -->
 
 <!-- ==========================================================================
-     SERVICES / APP CAPABILITIES (#services) — EMERALD CALLIGRAPHY TEXTURE
+     SERVICES / APP CAPABILITIES (#services) - EMERALD CALLIGRAPHY TEXTURE
      ========================================================================== -->
 <section class="service-section" id="services">
   <div class="outer-container">
@@ -3575,7 +3971,7 @@ html, body {
               <div class="content">
                 <div>
                   <div class="h4 title">Your Masjid First</div>
-                  <p class="text">Pick your home masjid once and see today's prayer and congregational iqamah times immediately on launch—no sign-in or account required.</p>
+                  <p class="text">Pick your home masjid once and see today's prayer and congregational iqamah times immediately on launch, with no sign-in or account required.</p>
                 </div>
                 <a class="btn-more" href="#time"><i class="fa-light fa-arrow-up-right"></i></a>
               </div>
@@ -3634,7 +4030,7 @@ html, body {
 <!-- End Service Section -->
 
 <!-- ==========================================================================
-     HIGHLIGHTS SECTION (#highlights) — WARM CALLIGRAPHY TEXTURE + ARCH PANELS
+     HIGHLIGHTS SECTION (#highlights) - WARM CALLIGRAPHY TEXTURE + ARCH PANELS
      ========================================================================== -->
 <section class="event-section lm-tex-calligraphy-warm" id="highlights">
   <div class="container">
@@ -3949,28 +4345,32 @@ html, body {
 <!-- End Who It's For -->
 
 <!-- ==========================================================================
-     FOR MASJIDS & BUSINESSES (#donation) — ZELLIGE TEXTURE + GREEN DOME ART
+     FOR MASJIDS & BUSINESSES (#donation) - ZELLIGE TEXTURE + GREEN DOME ART
      ========================================================================== -->
 <section class="donation-section" id="donation">
   <div class="outer-container">
     <div class="container">
-      <div class="row g-5 align-items-center">
+      <div class="row g-4 g-lg-5 align-items-stretch">
         <div class="col-lg-5">
-          <div class="sec-title mb-30">
-            <span class="sub-title bg-white">For Masjids &amp; Businesses</span>
-            <h2 class="h2 title">Run a Masjid or Muslim-Owned Business in DFW?</h2>
-            <p class="text mt-15" style="color:var(--lm-muted);">We'd love to get your listing right before launch: hours, daily iqamah times, Ramadan schedules, and halal certification sources. Pre-launch listing is completely free.</p>
-          </div>
-          <div class="why-pill-card mb-20">
-            <h5><i class="fa-solid fa-check text-success"></i> Free Pre-Launch Listings</h5>
-            <p>No fees, no paid placement, and no paywalls. Listings are treated equally based on accuracy and community value.</p>
-          </div>
-          <div class="why-pill-card mb-25">
-            <h5><i class="fa-solid fa-circle-check text-success"></i> Name Your Certifier</h5>
-            <p>Show your HMS, HFSAA, ISA, AHF or independent certifier so worshippers can verify your kitchen with confidence.</p>
-          </div>
-          <div class="lm-donation-arch">
-            <img alt="Masjid Green Dome Artwork" src="islamic%20images/imgs%20(23).jpeg"/>
+          <div class="lm-donation-left">
+            <div class="sec-title mb-20">
+              <span class="sub-title bg-white">For Masjids &amp; Businesses</span>
+              <h2 class="h2 title">Run a Masjid or Muslim-Owned Business in DFW?</h2>
+              <p class="text mt-15" style="color:var(--lm-muted);">Share your hours, daily iqamah times, Ramadan schedules, and halal certification sources before launch, completely free.</p>
+            </div>
+            <div class="lm-donation-pillars">
+              <div class="why-pill-card">
+                <h5><i class="fa-solid fa-check text-success"></i> Free Pre-Launch Listings</h5>
+                <p>No fees, no paid placement, or paywalls. Equal visibility for all.</p>
+              </div>
+              <div class="why-pill-card">
+                <h5><i class="fa-solid fa-circle-check text-success"></i> Name Your Certifier</h5>
+                <p>Show HMS, HFSAA, ISA, AHF, or direct owner halal guarantee.</p>
+              </div>
+            </div>
+            <div class="lm-donation-arch">
+              <img alt="Masjid Green Dome Artwork" src="islamic%20images/imgs%20(23).jpeg"/>
+            </div>
           </div>
         </div>
 
@@ -4022,7 +4422,7 @@ html, body {
 <!-- End For Masjids & Businesses -->
 
 <!-- ==========================================================================
-     FAQS SECTION (#faqs) — 100% VISIBLE ACCORDION OVER ARABESQUE TEXTURE
+     FAQS SECTION (#faqs) - 100% VISIBLE ACCORDION OVER ARABESQUE TEXTURE
      ========================================================================== -->
 <section class="faqs-section-home1 lm-tex-arabesque pt-120 pb-120" id="faqs">
   <div class="container">
@@ -4075,7 +4475,7 @@ html, body {
               <div class="acc-btn"><span class="number">05</span> Is Local Muslims completely free, and is there paid ranking? <i class="icon fas fa-plus"></i></div>
               <div class="acc-content">
                 <div class="content">
-                  <div class="text">Local Muslims is 100% free for community members and worshippers with no subscription fees or paywalls. There is also no paid placement or sponsored ranking for businesses—all listings are presented cleanly based on distance, relevance, and verified evidence.</div>
+                  <div class="text">Local Muslims is 100% free for community members and worshippers with no subscription fees or paywalls. There is also no paid placement or sponsored ranking for businesses; all listings are presented cleanly based on distance, relevance, and verified evidence.</div>
                 </div>
               </div>
             </li>
@@ -4115,7 +4515,7 @@ html, body {
                 <i class="fa-solid fa-arrow-right" style="transform:rotate(-45deg);"></i>
               </a>
               <div class="lm-guide-photo lm-guide-photo--top">
-                <img alt="Halal Food &amp; Hospitality — Dates and Milk Platter" src="islamic%20images/imgs%20(1).jpeg"/>
+                <img alt="Halal Food &amp; Hospitality: Dates and Milk Platter" src="islamic%20images/imgs%20(1).jpeg"/>
               </div>
             </div>
             <div class="lm-guide-copy-full">
@@ -4148,22 +4548,22 @@ html, body {
         </article>
       </div>
 
-      <!-- Guide 3 (Soft Sage + Top Slanted Photo) -->
-      <div class="col-lg-4 col-md-6">
-        <article class="lm-guide-card lm-guide-card--sage">
+      <!-- Guide 3 (Soft Sage + Top Slanted Photo; full-width horizontal card on iPad 768-991px) -->
+      <div class="col-lg-4 col-md-12">
+        <article class="lm-guide-card lm-guide-card--sage lm-guide-card--wide">
           <div class="lm-guide-surface">
             <div class="lm-guide-top-row">
               <a class="lm-guide-arrow" href="#notify-modal" data-lm-open-notify aria-label="Join Early Access">
                 <i class="fa-solid fa-arrow-right" style="transform:rotate(-45deg);"></i>
               </a>
               <div class="lm-guide-photo lm-guide-photo--top">
-                <img alt="Illuminated Quran — Privacy by Design" src="images/hero-quran-beam.jpg"/>
+                <img alt="Illuminated Quran: Privacy by Design" src="images/hero-quran-beam.jpg"/>
               </div>
             </div>
             <div class="lm-guide-copy-full">
               <a class="lm-guide-pill" href="#notify-modal" data-lm-open-notify><i class="fa-solid fa-shield-halved"></i> Tech &amp; Privacy</a>
               <h3 class="lm-guide-heading"><a href="#notify-modal" data-lm-open-notify>Zero Trackers, <em>Built With Amanah</em></a></h3>
-              <p class="lm-guide-desc">No accounts, no ad SDKs, and rounded coordinates—device-only home masjid preferences.</p>
+              <p class="lm-guide-desc">No accounts, no ad SDKs, and rounded coordinates with device-only home masjid preferences.</p>
             </div>
           </div>
         </article>
@@ -4188,7 +4588,7 @@ html, body {
             <span class="footer-brand-text"><span class="lm-local">Local</span> <span class="lm-muslims">Muslims</span></span>
           </a>
           <p class="footer-tagline">
-            Halal food you can verify, live masjid iqamah times, and Muslim-owned businesses — starting in Dallas–Fort Worth.
+            Halal food you can verify, live masjid iqamah times, and Muslim-owned businesses, starting in Dallas–Fort Worth.
           </p>
           <span class="footer-social-label">Connect</span>
           <div class="footer-social-row">
@@ -4256,7 +4656,7 @@ html, body {
       <!-- Divider & Meta Bar -->
       <div class="footer-meta-bar">
         <p class="footer-meta-left">
-          <strong>Local Muslims</strong> — Dallas–Fort Worth, Texas.
+          <strong>Local Muslims</strong>, Dallas–Fort Worth, Texas.
         </p>
         <div class="footer-meta-right">
           <a href="privacy.html">Privacy</a>
@@ -4367,6 +4767,7 @@ html, body {
 <script src="js/ScrollTrigger.min.js"></script>
 <script src="js/aos.js"></script>
 <script src="js/script.js"></script>
+<script src="js/lm-prayer-calc.js"></script>
 
 <script>
 (function () {
@@ -4508,49 +4909,253 @@ html, body {
   handleScrollUI();
 
   // 4. Live DFW Next Iqamah Countdown
+  // 4. Automatic System/Browser Timezone Prayer Calculation + Active Prayer Highlight
+  var METHOD_STORAGE_KEY = "lm_user_prayer_method_v1";
+  var methodSelect = document.getElementById("lmPrayerMethodSelect");
+
+  var TZ_COORDS = {
+    "Asia/Kolkata": { lat: 21.15, lng: 79.09, label: "India (IST)", isDFW: false },
+    "Asia/Calcutta": { lat: 21.15, lng: 79.09, label: "India (IST)", isDFW: false },
+    "Asia/Karachi": { lat: 24.86, lng: 67.01, label: "Pakistan (PKT)", isDFW: false },
+    "Asia/Dhaka": { lat: 23.81, lng: 90.41, label: "Bangladesh (BST)", isDFW: false },
+    "Asia/Dubai": { lat: 25.20, lng: 55.27, label: "UAE (GST)", isDFW: false },
+    "Asia/Riyadh": { lat: 24.71, lng: 46.68, label: "Saudi Arabia (AST)", isDFW: false },
+    "Asia/Qatar": { lat: 25.29, lng: 51.53, label: "Doha (AST)", isDFW: false },
+    "Asia/Kuwait": { lat: 29.38, lng: 47.98, label: "Kuwait (AST)", isDFW: false },
+    "Asia/Kuala_Lumpur": { lat: 3.14, lng: 101.69, label: "Malaysia (MYT)", isDFW: false },
+    "Asia/Singapore": { lat: 1.35, lng: 103.82, label: "Singapore (SGT)", isDFW: false },
+    "Asia/Jakarta": { lat: -6.21, lng: 106.85, label: "Indonesia (WIB)", isDFW: false },
+    "Europe/London": { lat: 51.51, lng: -0.13, label: "London (UK)", isDFW: false },
+    "Europe/Paris": { lat: 48.86, lng: 2.35, label: "Paris (CET)", isDFW: false },
+    "Europe/Berlin": { lat: 52.52, lng: 13.40, label: "Berlin (CET)", isDFW: false },
+    "Europe/Istanbul": { lat: 41.01, lng: 28.98, label: "Istanbul (TRT)", isDFW: false },
+    "Africa/Cairo": { lat: 30.04, lng: 31.24, label: "Cairo (EET)", isDFW: false },
+    "America/Chicago": { lat: 32.78, lng: -96.80, label: "DFW / Central", isDFW: true },
+    "America/New_York": { lat: 40.71, lng: -74.01, label: "US Eastern", isDFW: false },
+    "America/Detroit": { lat: 42.33, lng: -83.05, label: "US Eastern", isDFW: false },
+    "America/Denver": { lat: 39.74, lng: -104.99, label: "US Mountain", isDFW: false },
+    "America/Los_Angeles": { lat: 34.05, lng: -118.24, label: "US Pacific", isDFW: false },
+    "America/Toronto": { lat: 43.65, lng: -79.38, label: "Toronto", isDFW: false },
+    "Australia/Sydney": { lat: -33.87, lng: 151.21, label: "Sydney", isDFW: false }
+  };
+
+  function detectSystemZoneCoords() {
+    var now = new Date();
+    var tzHours = -now.getTimezoneOffset() / 60;
+    var tzName = "";
+    try {
+      tzName = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    } catch (e) {}
+
+    if (tzName && TZ_COORDS[tzName]) {
+      return TZ_COORDS[tzName];
+    }
+    var cityLabel = tzName ? tzName.split("/").pop().replace(/_/g, " ") : "Local Time";
+    return {
+      lat: 25,
+      lng: Math.max(-180, Math.min(180, tzHours * 15)),
+      label: cityLabel,
+      isDFW: false
+    };
+  }
+
+  var initialZone = detectSystemZoneCoords();
+  var prayerState = {
+    lat: initialZone.lat,
+    lng: initialZone.lng,
+    sourceLabel: initialZone.label,
+    isDFW: !!initialZone.isDFW,
+    method: window.LMPrayerCalc ? window.LMPrayerCalc.suggestMethod(initialZone.lat, initialZone.lng) : "ISNA"
+  };
+
+  try {
+    var savedMethod = localStorage.getItem(METHOD_STORAGE_KEY);
+    if (savedMethod && window.LMPrayerCalc && window.LMPrayerCalc.METHODS[savedMethod]) {
+      prayerState.method = savedMethod;
+    }
+  } catch (e) {}
+
+  if (methodSelect) {
+    methodSelect.value = prayerState.method;
+    methodSelect.addEventListener("change", function () {
+      prayerState.method = methodSelect.value;
+      try { localStorage.setItem(METHOD_STORAGE_KEY, prayerState.method); } catch (e) {}
+      updateLivePrayer();
+    });
+  }
+
+  function roundUp15(mins) {
+    return Math.ceil(mins / 15) * 15;
+  }
+
   function updateLivePrayer() {
     var statusText = document.getElementById("dfwLiveStatusText");
-    if (!statusText) return;
-    try {
-      var now = new Date();
-      var dfwStr = now.toLocaleTimeString("en-US", {
-        timeZone: "America/Chicago",
-        hour: "2-digit",
-        minute: "2-digit",
-        hour12: false
-      });
-      var parts = dfwStr.split(":").map(Number);
-      var totalMins = parts[0] * 60 + parts[1];
-      var prayers = [
-        { name: "Fajr", mins: 375 },
-        { name: "Zuhr", mins: 810 },
-        { name: "Asr", mins: 960 },
-        { name: "Maghrib", mins: 1050 },
-        { name: "Isha", mins: 1185 }
-      ];
-      var next = prayers[0];
-      var diff = 0;
-      var found = false;
-      for (var i = 0; i < prayers.length; i++) {
-        if (totalMins < prayers[i].mins) {
-          next = prayers[i];
-          diff = prayers[i].mins - totalMins;
-          found = true;
-          break;
+    var C = window.LMPrayerCalc;
+    if (!statusText || !C) return;
+
+    var now = new Date();
+    var tzHours = -now.getTimezoneOffset() / 60;
+    var clock = {
+      date: now,
+      mins: now.getHours() * 60 + now.getMinutes(),
+      day: now.getDay(),
+      label: now.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })
+    };
+
+    var times = C.computeDayTimes(clock.date, prayerState.lat, prayerState.lng, tzHours, prayerState.method);
+
+    // Determine current active prayer window & next upcoming prayer from system time
+    var m = clock.mins;
+    var currentKey = "isha";
+    var currentName = "Isha";
+    var nextKey = "fajr";
+    var nextName = "Fajr";
+    var nextMins = times.fajr;
+
+    if (m < times.fajr) {
+      currentKey = "isha";
+      currentName = "Isha";
+      nextKey = "fajr";
+      nextName = "Fajr";
+      nextMins = times.fajr;
+    } else if (m < times.sunrise) {
+      currentKey = "fajr";
+      currentName = "Fajr";
+      nextKey = "dhuhr";
+      nextName = "Zuhr";
+      nextMins = times.dhuhr;
+    } else if (m < times.dhuhr) {
+      currentKey = "sunrise";
+      currentName = "Duha (Post-Sunrise)";
+      nextKey = "dhuhr";
+      nextName = "Zuhr";
+      nextMins = times.dhuhr;
+    } else if (m < times.asr) {
+      currentKey = "dhuhr";
+      currentName = clock.day === 5 ? "Jumu'ah / Zuhr" : "Zuhr";
+      nextKey = "asr";
+      nextName = "Asr";
+      nextMins = times.asr;
+    } else if (m < times.maghrib) {
+      currentKey = "asr";
+      currentName = "Asr";
+      nextKey = "maghrib";
+      nextName = "Maghrib";
+      nextMins = times.maghrib;
+    } else if (m < times.isha) {
+      currentKey = "maghrib";
+      currentName = "Maghrib";
+      nextKey = "isha";
+      nextName = "Isha";
+      nextMins = times.isha;
+    } else {
+      currentKey = "isha";
+      currentName = "Isha";
+      nextKey = "fajr";
+      nextName = "Fajr";
+      nextMins = times.fajr + 1440;
+    }
+
+    var diff = nextMins - m;
+    if (diff < 0) diff += 1440;
+    var h = Math.floor(diff / 60);
+    var minsRem = diff % 60;
+    var remStr = h > 0 ? h + "h " + minsRem + "m" : minsRem + "m";
+
+    statusText.innerHTML = (prayerState.sourceLabel || "Local Time") + " (" + clock.label + ") • Now: <strong>" + currentName + "</strong> • Next " + nextName + " in " + remStr;
+
+    var iqamah = {
+      fajr: roundUp15(times.fajr + 25),
+      dhuhr: Math.max(roundUp15(times.dhuhr + 30), 810),
+      asr: roundUp15(times.asr + 30),
+      maghrib: times.maghrib + 6,
+      isha: Math.max(roundUp15(times.isha + 25), 1185)
+    };
+    var ends = {
+      fajr: times.sunrise,
+      dhuhr: times.asr,
+      asr: times.maghrib,
+      maghrib: times.isha,
+      isha: times.midnight
+    };
+
+    var cards = document.querySelectorAll(".time-section .time-block[data-prayer]");
+    cards.forEach(function (card) {
+      var key = card.getAttribute("data-prayer");
+      var adhanEl = card.querySelector(".lm-adhan-val");
+      var secondEl = card.querySelector(".lm-second-val");
+      var colEl = card.querySelector(".lm-col-label");
+
+      var isActive = (key === currentKey) || (clock.day === 5 && currentKey === "dhuhr" && key === "jumuah");
+      card.classList.toggle("is-current", isActive);
+
+      if (key === "jumuah") {
+        if (colEl) colEl.textContent = prayerState.isDFW ? "2nd" : "Est.";
+        if (adhanEl) adhanEl.textContent = prayerState.isDFW ? "1:15 pm" : C.formatMins(times.dhuhr + 30, false);
+        if (secondEl) secondEl.textContent = prayerState.isDFW ? "2:15 pm" : C.formatMins(times.dhuhr + 75, false);
+        return;
+      }
+
+      if (adhanEl && typeof times[key] === "number") {
+        adhanEl.textContent = C.formatMins(times[key], false);
+      }
+      if (colEl) {
+        colEl.textContent = prayerState.isDFW ? "Iqamah" : "Ends";
+      }
+      if (secondEl) {
+        var secondVal = prayerState.isDFW ? iqamah[key] : ends[key];
+        secondEl.textContent = C.formatMins(secondVal, false);
+      }
+    });
+
+    // Sync Hero Phone Preview Prayer List
+    var phoneScene2 = document.querySelector("#lmHeroPhone .lm-phone-scene[data-scene='2']");
+    if (phoneScene2) {
+      var phoneHeadline = phoneScene2.querySelector(".lm-app-card.highlight .lm-app-h");
+      if (phoneHeadline) {
+        phoneHeadline.textContent = "Now: " + currentName + " • Next " + nextName + " " + C.formatMins(nextMins % 1440, true);
+      }
+      var rows = phoneScene2.querySelectorAll(".lm-app-prayer-row");
+      var keys = ["fajr", "dhuhr", "asr", "maghrib", "isha"];
+      var labels = ["Fajr", "Zuhr", "Asr", "Maghrib", "Isha"];
+      rows.forEach(function (row, idx) {
+        var k = keys[idx];
+        var val = prayerState.isDFW ? iqamah[k] : times[k];
+        var isRowNow = (k === currentKey) || (currentKey === "sunrise" && k === "dhuhr");
+        row.classList.toggle("now", isRowNow);
+        var spans = row.querySelectorAll("span");
+        if (spans.length >= 2) {
+          spans[0].textContent = labels[idx] + (k === currentKey ? " (Now)" : (isRowNow ? " (Next)" : ""));
+          spans[1].textContent = C.formatMins(val, true);
         }
-      }
-      if (!found) {
-        next = prayers[0];
-        diff = 1440 - totalMins + prayers[0].mins;
-      }
-      var h = Math.floor(diff / 60);
-      var m = diff % 60;
-      var rem = h > 0 ? h + "h " + m + "m" : m + "m";
-      statusText.innerHTML = "Live in DFW • Next Iqamah: <strong>" + next.name + "</strong> in " + rem;
+      });
+    }
+  }
+
+  updateLivePrayer();
+  setInterval(updateLivePrayer, 30000);
+
+  // Silent optional precision boost if OS GPS succeeds (never resets or shows error toast)
+  if (navigator.geolocation && navigator.permissions && navigator.permissions.query) {
+    try {
+      navigator.permissions.query({ name: "geolocation" }).then(function (perm) {
+        if (perm.state === "granted") {
+          navigator.geolocation.getCurrentPosition(
+            function (pos) {
+              var lat = Math.round(pos.coords.latitude * 100) / 100;
+              var lng = Math.round(pos.coords.longitude * 100) / 100;
+              prayerState.lat = lat;
+              prayerState.lng = lng;
+              prayerState.isDFW = (Math.abs(lat - 32.78) < 1.2 && Math.abs(lng + 96.8) < 1.2);
+              updateLivePrayer();
+            },
+            function () {},
+            { enableHighAccuracy: false, timeout: 4000, maximumAge: 600000 }
+          );
+        }
+      }).catch(function () {});
     } catch (e) {}
   }
-  updateLivePrayer();
-  setInterval(updateLivePrayer, 60000);
 
   // 5. Launch Notification Modal + Friendly Form Submission Feedback
   var notifyModal = document.getElementById("lmNotifyModal");
@@ -4646,7 +5251,7 @@ html, body {
             throw new Error("Webhook returned status " + res.status);
           }
         }
-        showToast("JazakAllahu Khayran! Listing info submitted—our DFW team will verify it soon.");
+        showToast("JazakAllahu Khayran! Listing info submitted. Our DFW team will verify it soon.");
         listingForm.reset();
       } catch (err) {
         showToast("Could not send right now. Please try again or email hello@localmuslims.com.");
@@ -4670,65 +5275,7 @@ html, body {
     });
   }
 
-  // 6. Islamus Stack Deck Cards (#highlights) & Arch Cards Fan-In (#services)
-  if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
-    gsap.registerPlugin(ScrollTrigger);
-    var mm = gsap.matchMedia();
-
-    mm.add("(min-width: 1199px)", function () {
-      var panels = gsap.utils.toArray(".oit-panel-pin");
-      if (panels.length > 1) {
-        panels.forEach(function (panel, idx) {
-          var isLast = idx === panels.length - 1;
-          gsap.fromTo(
-            panel,
-            {
-              transformOrigin: "100% 0% 0px",
-              x: 0,
-              y: 0,
-              rotate: 0,
-              scale: 1
-            },
-            {
-              yPercent: isLast ? 0 : 4,
-              rotate: isLast ? 0 : 14,
-              scale: isLast ? 1 : 0.8,
-              ease: "none",
-              scrollTrigger: {
-                trigger: panel,
-                pin: panel,
-                scrub: 1,
-                start: "top 18%",
-                end: "bottom 72%",
-                endTrigger: ".oit-panel-pin-area",
-                pinSpacing: false,
-                markers: false
-              }
-            }
-          );
-        });
-      }
-
-      document.querySelectorAll(".advance-wrap").forEach(function (wrap) {
-        var items = wrap.querySelectorAll(".advance-item");
-        if (items.length < 4) return;
-        var tl = gsap.timeline({
-          scrollTrigger: {
-            trigger: wrap,
-            start: "top 72%",
-            toggleActions: "play none none reverse"
-          },
-          defaults: { ease: "power2.out", duration: 0.9 }
-        });
-        tl.from(items[0], { xPercent: 45, rotate: -6, clearProps: "transform" })
-          .from(items[1], { xPercent: 18, rotate: 3.5, clearProps: "transform" }, "<")
-          .from(items[2], { xPercent: -18, rotate: -4.5, clearProps: "transform" }, "<")
-          .from(items[3], { xPercent: -45, rotate: 6, clearProps: "transform" }, "<");
-      });
-    });
-  }
-
-  // 7. Expanding Horizontal Accordion Cards (#who-its-for) on Hover & Click
+  // 6. Expanding Horizontal Accordion Cards (#who-its-for) on Hover & Click
   var whoDeck = document.getElementById("lmWhoDeck");
   if (whoDeck) {
     var whoPanels = Array.prototype.slice.call(whoDeck.querySelectorAll(".lm-who-panel"));
@@ -4749,6 +5296,202 @@ html, body {
         activateWhoPanel(panel);
       });
     });
+  }
+
+  // 7. Islamus Stack Deck Cards (#highlights - Desktop, iPad & Mobile) & Arch Cards Fan-In (#services)
+  if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
+    try {
+      gsap.registerPlugin(ScrollTrigger);
+      var mm = gsap.matchMedia();
+
+      function initStackDeck(opts) {
+        var panels = gsap.utils.toArray(".oit-panel-pin");
+        if (panels.length <= 1) return;
+        panels.forEach(function (panel, idx) {
+          var isLast = idx === panels.length - 1;
+          gsap.fromTo(
+            panel,
+            {
+              transformOrigin: opts.origin,
+              x: 0,
+              y: 0,
+              rotate: 0,
+              scale: 1,
+              opacity: 1
+            },
+            {
+              yPercent: isLast ? 0 : opts.yPercent,
+              rotate: isLast ? 0 : opts.rotate,
+              scale: isLast ? 1 : opts.scale,
+              opacity: isLast ? 1 : (opts.fade !== undefined ? opts.fade : 1),
+              ease: "none",
+              scrollTrigger: {
+                trigger: panel,
+                pin: panel,
+                scrub: 1,
+                start: opts.start,
+                end: opts.dynamicEnd
+                  ? function () {
+                      var topPx = typeof opts.topOffset === "function" ? opts.topOffset() : opts.topOffset;
+                      return "bottom " + (topPx + panel.offsetHeight + 12) + "px";
+                    }
+                  : opts.end,
+                endTrigger: ".oit-panel-pin-area",
+                pinSpacing: false,
+                invalidateOnRefresh: true,
+                markers: false
+              }
+            }
+          );
+        });
+      }
+
+      mm.add("(min-width: 1200px)", function () {
+        initStackDeck({
+          origin: "100% 0% 0px",
+          yPercent: 4,
+          rotate: 14,
+          scale: 0.8,
+          start: "top 18%",
+          end: "bottom 72%"
+        });
+
+        document.querySelectorAll(".advance-wrap").forEach(function (wrap) {
+          var items = wrap.querySelectorAll(".advance-item");
+          if (items.length < 4) return;
+          var tl = gsap.timeline({
+            scrollTrigger: {
+              trigger: wrap,
+              start: "top 72%",
+              toggleActions: "play none none reverse"
+            },
+            defaults: { ease: "power2.out", duration: 0.9 }
+          });
+          tl.from(items[0], { xPercent: 45, rotate: -6, clearProps: "transform" })
+            .from(items[1], { xPercent: 18, rotate: 3.5, clearProps: "transform" }, "<")
+            .from(items[2], { xPercent: -18, rotate: -4.5, clearProps: "transform" }, "<")
+            .from(items[3], { xPercent: -45, rotate: 6, clearProps: "transform" }, "<");
+        });
+      });
+
+      mm.add("(min-width: 768px) and (max-width: 1199px)", function () {
+        initStackDeck({
+          origin: "100% 0% 0px",
+          yPercent: 3,
+          rotate: 8,
+          scale: 0.86,
+          fade: 0.35,
+          start: "top 16%",
+          dynamicEnd: true,
+          topOffset: function () { return Math.round(window.innerHeight * 0.16); }
+        });
+
+        gsap.from(".advance-wrap .advance-item", {
+          y: 34,
+          opacity: 0,
+          duration: 0.65,
+          stagger: 0.1,
+          ease: "power2.out",
+          clearProps: "transform,opacity",
+          scrollTrigger: {
+            trigger: ".advance-wrap",
+            start: "top 86%",
+            once: true
+          }
+        });
+      });
+
+      mm.add("(max-width: 767px)", function () {
+        initStackDeck({
+          origin: "50% 0% 0px",
+          yPercent: 2,
+          rotate: 3,
+          scale: 0.9,
+          fade: 0.1,
+          start: "top 84px",
+          dynamicEnd: true,
+          topOffset: 84
+        });
+
+        document.querySelectorAll(".advance-wrap .advance-item").forEach(function (item) {
+          gsap.fromTo(
+            item,
+            { x: 90, opacity: 0 },
+            {
+              x: 0,
+              opacity: 1,
+              ease: "power2.out",
+              scrollTrigger: {
+                trigger: item,
+                start: "top 92%",
+                end: "top 58%",
+                scrub: 0.65,
+                invalidateOnRefresh: true
+              }
+            }
+          );
+        });
+      });
+
+      // Universal Section Scroll-Reveal Animations (never leaves elements stuck hidden)
+      var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!prefersReduced) {
+        function revealSingle(selector, fromVars) {
+          document.querySelectorAll(selector).forEach(function (el) {
+            gsap.from(el, Object.assign({
+              y: 26,
+              opacity: 0,
+              duration: 0.72,
+              ease: "power2.out",
+              clearProps: "transform,opacity",
+              scrollTrigger: {
+                trigger: el,
+                start: "top 90%",
+                once: true
+              }
+            }, fromVars || {}));
+          });
+        }
+
+        function revealGroup(containerSel, itemSel, fromVars) {
+          document.querySelectorAll(containerSel).forEach(function (wrap) {
+            var items = wrap.querySelectorAll(itemSel);
+            if (!items.length) return;
+            gsap.from(items, Object.assign({
+              y: 28,
+              opacity: 0,
+              duration: 0.68,
+              stagger: 0.08,
+              ease: "power2.out",
+              clearProps: "transform,opacity",
+              scrollTrigger: {
+                trigger: wrap,
+                start: "top 88%",
+                once: true
+              }
+            }, fromVars || {}));
+          });
+        }
+
+        revealSingle(".time-section .sec-title, .service-section .sec-title-flex, .event-section .sec-title, .team-section .sec-title, .faqs-section-home1 .sec-title, .blog-section .sec-title");
+        revealGroup(".time-section .outer-box", ".time-block", { scale: 0.96, duration: 0.6, stagger: 0.07 });
+        revealSingle(".lm-salah-visual-strip", { y: 34, duration: 0.78 });
+        revealGroup("#lmWhoDeck", ".lm-who-panel", { y: 32, stagger: 0.08, duration: 0.72 });
+
+        var isWide = window.innerWidth >= 768;
+        revealSingle(".lm-donation-left", isWide ? { x: -28, y: 0, duration: 0.78 } : { y: 26 });
+        revealSingle(".donation-form", isWide ? { x: 28, y: 0, duration: 0.78 } : { y: 26 });
+
+        revealGroup(".faqs-section-home1 .accordion-box3", ".block", { y: 22, stagger: 0.07, duration: 0.62 });
+        revealGroup(".blog-section .row", ".lm-guide-card", { y: 30, scale: 0.97, stagger: 0.1, duration: 0.72 });
+        revealGroup(".footer-one .footer-top-grid", ":scope > div", { y: 22, stagger: 0.08, duration: 0.65 });
+        revealSingle(".footer-giant-wordmark", { y: 24, duration: 0.85, start: "top 95%" });
+      }
+
+      window.addEventListener("load", function () {
+        ScrollTrigger.refresh();
+      });
+    } catch (e) {}
   }
 })();
 </script>
