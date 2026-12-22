@@ -1,1683 +1,1862 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"/>
-<title>About Local Muslims - Why It Exists &amp; How Halal Works | Dallas–Fort Worth</title>
-<meta name="description" content="Learn why Local Muslims exists and how our three-tier halal transparency system works across Dallas–Fort Worth: Third-Party Certifiers, Owner Statements, and Community Reports."/>
-<!-- Stylesheets -->
-<link href="css/bootstrap.min.css" rel="stylesheet"/>
-<link href="css/style.css" rel="stylesheet"/>
-<link href="images/favicon.svg" rel="icon" type="image/svg+xml"/>
-<!-- Responsive -->
-<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="utf-8" />
+  <title>About Local Muslims - Why It Exists &amp; How Halal Works | Dallas–Fort Worth</title>
+  <meta name="description"
+    content="Learn why Local Muslims exists and how our three-tier halal transparency system works across Dallas–Fort Worth: Third-Party Certifiers, Owner Statements, and Community Reports." />
+  <!-- Stylesheets -->
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="images/favicon.svg" rel="icon" type="image/svg+xml" />
+  <!-- Responsive -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
 
-<style>
-/* ==========================================================================
+  <style>
+    /* ==========================================================================
    LOCAL MUSLIMS - ABOUT & HOW HALAL WORKS PAGE
    Matches index.html visual system (emerald, gold, lime, editorial serif)
    ========================================================================== */
-:root {
-  --lm-emerald-deep: #072416;
-  --lm-emerald: #0e3d26;
-  --lm-forest: #1f5f3e;
-  --lm-gold: #c9a24b;
-  --lm-gold-light: #e5ca7e;
-  --lm-lime: #c5e17e;
-  --lm-cream: #f8faf6;
-  --lm-ivory: #f2f5ee;
-  --lm-ink: #10281c;
-  --lm-muted: #4b5e53;
-}
+    :root {
+      --lm-emerald-deep: #072416;
+      --lm-emerald: #0e3d26;
+      --lm-forest: #1f5f3e;
+      --lm-gold: #c9a24b;
+      --lm-gold-light: #e5ca7e;
+      --lm-lime: #c5e17e;
+      --lm-cream: #f8faf6;
+      --lm-ivory: #f2f5ee;
+      --lm-ink: #10281c;
+      --lm-muted: #4b5e53;
+    }
 
-html {
-  scroll-behavior: smooth;
-  overflow-x: hidden;
-}
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
 
-body {
-  font-family: 'Manrope', sans-serif !important;
-  color: var(--lm-ink);
-  background: var(--lm-cream);
-  overflow-x: hidden;
-}
+    body {
+      font-family: 'Manrope', sans-serif !important;
+      color: var(--lm-ink);
+      background: var(--lm-cream);
+      overflow-x: hidden;
+    }
 
-/* Brand-Matched Scrollbar (Deep Emerald Track + Emerald-to-Lime Pill Thumb) */
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
-}
-::-webkit-scrollbar-track {
-  background: var(--lm-emerald-deep);
-}
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, var(--lm-forest) 0%, #6ea858 58%, var(--lm-lime) 100%);
-  border-radius: 999px;
-  border: 2px solid var(--lm-emerald-deep);
-}
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, var(--lm-lime) 0%, var(--lm-gold-light) 100%);
-}
-::-webkit-scrollbar-corner {
-  background: var(--lm-emerald-deep);
-}
-@supports not selector(::-webkit-scrollbar) {
-  html {
-    scrollbar-width: thin;
-    scrollbar-color: var(--lm-forest) var(--lm-emerald-deep);
-  }
-}
+    /* Brand-Matched Scrollbar (Deep Emerald Track + Emerald-to-Lime Pill Thumb) */
+    ::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
 
-h1, h2, h3, h4, .sec-title .title, .h2, .h4 {
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
-}
+    ::-webkit-scrollbar-track {
+      background: var(--lm-emerald-deep);
+    }
 
-.page-wrapper {
-  position: relative;
-  overflow-x: clip;
-  background: var(--lm-cream);
-}
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, var(--lm-forest) 0%, #6ea858 58%, var(--lm-lime) 100%);
+      border-radius: 999px;
+      border: 2px solid var(--lm-emerald-deep);
+    }
 
-/* Scroll Progress Bar */
-#reading-progress {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 0%;
-  height: 3px;
-  background: linear-gradient(90deg, var(--lm-gold), var(--lm-lime), var(--lm-forest));
-  z-index: 99999;
-  transition: width 80ms linear;
-}
+    ::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(180deg, var(--lm-lime) 0%, var(--lm-gold-light) 100%);
+    }
 
-/* Subtle Islamic Geometric Textures */
-.lm-tex-arabesque {
-  position: relative;
-  background-color: var(--lm-cream) !important;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%231f5f3e' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M48 0L62 34L96 48L62 62L48 96L34 62L0 48L34 34Z'/%3E%3Ccircle cx='48' cy='48' r='16'/%3E%3C/g%3E%3C/svg%3E") !important;
-}
+    ::-webkit-scrollbar-corner {
+      background: var(--lm-emerald-deep);
+    }
 
-.lm-tex-zellige {
-  position: relative;
-  background-color: var(--lm-ivory) !important;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c9a24b' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M40 4L50 30L76 40L50 50L40 76L30 50L4 40L30 30Z'/%3E%3Crect x='24' y='24' width='32' height='32' rx='2' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E") !important;
-}
+    @supports not selector(::-webkit-scrollbar) {
+      html {
+        scrollbar-width: thin;
+        scrollbar-color: var(--lm-forest) var(--lm-emerald-deep);
+      }
+    }
 
-/* ==========================================================================
+    h1,
+    h2,
+    h3,
+    h4,
+    .sec-title .title,
+    .h2,
+    .h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif !important;
+    }
+
+    .page-wrapper {
+      position: relative;
+      overflow-x: clip;
+      background: var(--lm-cream);
+    }
+
+    /* Scroll Progress Bar */
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--lm-gold), var(--lm-lime), var(--lm-forest));
+      z-index: 99999;
+      transition: width 80ms linear;
+    }
+
+    /* Subtle Islamic Geometric Textures */
+    .lm-tex-arabesque {
+      position: relative;
+      background-color: var(--lm-cream) !important;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%231f5f3e' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M48 0L62 34L96 48L62 62L48 96L34 62L0 48L34 34Z'/%3E%3Ccircle cx='48' cy='48' r='16'/%3E%3C/g%3E%3C/svg%3E") !important;
+    }
+
+    .lm-tex-zellige {
+      position: relative;
+      background-color: var(--lm-ivory) !important;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c9a24b' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M40 4L50 30L76 40L50 50L40 76L30 50L4 40L30 30Z'/%3E%3Crect x='24' y='24' width='32' height='32' rx='2' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E") !important;
+    }
+
+    /* ==========================================================================
    HEADER / NAVBAR - SOLID FROSTED GLASS (SUBPAGE DEFAULT)
    ========================================================================== */
-.lm-site-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 74px;
-  z-index: 1200;
-  transition: background 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border-bottom: 1px solid rgba(16, 40, 28, 0.08);
-  box-shadow: 0 8px 28px rgba(7, 36, 22, 0.06);
-}
+    .lm-site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 74px;
+      z-index: 1200;
+      transition: background 240ms ease, box-shadow 240ms ease, border-color 240ms ease;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(16, 40, 28, 0.08);
+      box-shadow: 0 8px 28px rgba(7, 36, 22, 0.06);
+    }
 
-.lm-header-inner {
-  max-width: 1320px;
-  height: 100%;
-  margin: 0 auto;
-  padding: 0 28px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
+    .lm-header-inner {
+      max-width: 1320px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
 
-.lm-brand-lockup {
-  display: inline-flex;
-  align-items: center;
-  gap: 11px;
-  text-decoration: none !important;
-  flex-shrink: 0;
-}
+    .lm-brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none !important;
+      flex-shrink: 0;
+    }
 
-.lm-brand-lockup img {
-  height: 30px;
-  width: auto;
-  display: block;
-}
+    .lm-brand-lockup img {
+      height: 30px;
+      width: auto;
+      display: block;
+    }
 
-.lm-brand-lockup .brand-dark {
-  display: none;
-}
+    .lm-brand-lockup .brand-dark {
+      display: none;
+    }
 
-.lm-brand-lockup .brand-light {
-  display: block;
-}
+    .lm-brand-lockup .brand-light {
+      display: block;
+    }
 
-.lm-brand-lockup span {
-  font-family: 'Manrope', sans-serif;
-  font-size: 18px;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  color: var(--lm-emerald-deep);
-}
+    .lm-brand-lockup span {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--lm-emerald-deep);
+    }
 
-.lm-brand-lockup .lm-muslims {
-  color: var(--lm-forest);
-  font-weight: 700;
-}
+    .lm-brand-lockup .lm-muslims {
+      color: var(--lm-forest);
+      font-weight: 700;
+    }
 
-.lm-site-nav {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
+    .lm-site-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
 
-.lm-site-nav a {
-  font-family: 'Manrope', sans-serif;
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--lm-ink);
-  text-decoration: none !important;
-  padding: 8px 13px;
-  border-radius: 999px;
-  transition: background 180ms ease, color 180ms ease;
-  white-space: nowrap;
-}
+    .lm-site-nav a {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--lm-ink);
+      text-decoration: none !important;
+      padding: 8px 13px;
+      border-radius: 999px;
+      transition: background 180ms ease, color 180ms ease;
+      white-space: nowrap;
+    }
 
-.lm-site-nav a:hover,
-.lm-site-nav a.is-active {
-  background: rgba(31, 95, 62, 0.09);
-  color: var(--lm-emerald);
-}
+    .lm-site-nav a:hover,
+    .lm-site-nav a.is-active {
+      background: rgba(31, 95, 62, 0.09);
+      color: var(--lm-emerald);
+    }
 
-.lm-site-nav a.lm-nav-cta {
-  background: var(--lm-lime);
-  color: var(--lm-emerald-deep) !important;
-  font-weight: 700;
-  padding: 9px 18px;
-  margin-left: 6px;
-  box-shadow: 0 4px 14px rgba(197, 225, 126, 0.38);
-}
+    .lm-site-nav a.lm-nav-cta {
+      background: var(--lm-lime);
+      color: var(--lm-emerald-deep) !important;
+      font-weight: 700;
+      padding: 9px 18px;
+      margin-left: 6px;
+      box-shadow: 0 4px 14px rgba(197, 225, 126, 0.38);
+    }
 
-.lm-site-nav a.lm-nav-cta:hover {
-  background: #b7d768;
-  transform: translateY(-1px);
-}
+    .lm-site-nav a.lm-nav-cta:hover {
+      background: #b7d768;
+      transform: translateY(-1px);
+    }
 
-.lm-menu-btn {
-  display: none;
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  border: 1px solid rgba(16, 40, 28, 0.14);
-  background: #ffffff;
-  color: var(--lm-emerald-deep);
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
+    .lm-menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(16, 40, 28, 0.14);
+      background: #ffffff;
+      color: var(--lm-emerald-deep);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
 
-@media (max-width: 1023px) {
-  .lm-menu-btn {
-    display: inline-flex;
-  }
-  .lm-site-nav {
-    display: none;
-    position: fixed;
-    top: 74px;
-    left: 0;
-    right: 0;
-    background: rgba(255, 255, 255, 0.98);
-    backdrop-filter: blur(18px);
-    flex-direction: column;
-    align-items: stretch;
-    padding: 16px 24px 24px;
-    gap: 6px;
-    border-bottom: 1px solid rgba(16, 40, 28, 0.1);
-    box-shadow: 0 18px 40px rgba(7, 36, 22, 0.12);
-  }
-  .lm-site-nav.open {
-    display: flex;
-  }
-  .lm-site-nav a {
-    padding: 11px 14px;
-  }
-  .lm-site-nav a.lm-nav-cta {
-    margin-left: 0;
-    margin-top: 6px;
-    text-align: center;
-  }
-}
+    @media (max-width: 1023px) {
+      .lm-menu-btn {
+        display: inline-flex;
+      }
 
-/* ==========================================================================
+      .lm-site-nav {
+        display: none;
+        position: fixed;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(18px);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px 24px 24px;
+        gap: 6px;
+        border-bottom: 1px solid rgba(16, 40, 28, 0.1);
+        box-shadow: 0 18px 40px rgba(7, 36, 22, 0.12);
+      }
+
+      .lm-site-nav.open {
+        display: flex;
+      }
+
+      .lm-site-nav a {
+        padding: 11px 14px;
+      }
+
+      .lm-site-nav a.lm-nav-cta {
+        margin-left: 0;
+        margin-top: 6px;
+        text-align: center;
+      }
+    }
+
+    /* ==========================================================================
    SHARED SECTION TYPOGRAPHY & BUTTONS
    ========================================================================== */
-.sec-title .sub-title {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: #ffffff;
-  border: 1px solid rgba(31, 95, 62, 0.16);
-  color: var(--lm-forest);
-  font-family: 'Manrope', sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  padding: 7px 16px;
-  border-radius: 999px;
-  margin-bottom: 14px;
-  box-shadow: 0 4px 12px rgba(7, 36, 22, 0.04);
-}
-.sec-title .sub-title::before,
-.sec-title .sub-title::after {
-  content: none !important;
-  display: none !important;
-}
+    .sec-title .sub-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid rgba(31, 95, 62, 0.16);
+      color: var(--lm-forest);
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 7px 16px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 12px rgba(7, 36, 22, 0.04);
+    }
 
-.sec-title .title,
-.sec-title h1.title,
-.sec-title h2.title {
-  font-size: clamp(2.2rem, 4.1vw, 3.3rem) !important;
-  line-height: 1.08 !important;
-  font-weight: 700 !important;
-  color: var(--lm-ink) !important;
-  letter-spacing: -0.015em;
-  margin-bottom: 12px;
-}
+    .sec-title .sub-title::before,
+    .sec-title .sub-title::after {
+      content: none !important;
+      display: none !important;
+    }
 
-.sec-title .text {
-  font-family: 'Manrope', sans-serif;
-  font-size: 16px;
-  line-height: 1.7;
-  color: var(--lm-muted);
-}
+    .sec-title .title,
+    .sec-title h1.title,
+    .sec-title h2.title {
+      font-size: clamp(2.2rem, 4.1vw, 3.3rem) !important;
+      line-height: 1.08 !important;
+      font-weight: 700 !important;
+      color: var(--lm-ink) !important;
+      letter-spacing: -0.015em;
+      margin-bottom: 12px;
+    }
 
-.theme-btn.btn-style-one {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  background: var(--lm-lime) !important;
-  color: var(--lm-emerald-deep) !important;
-  border-radius: 999px !important;
-  padding: 12px 24px !important;
-  font-family: 'Manrope', sans-serif !important;
-  font-size: 14.5px !important;
-  font-weight: 700 !important;
-  text-decoration: none !important;
-  border: none !important;
-  box-shadow: 0 10px 24px rgba(13, 62, 34, 0.14);
-  transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease !important;
-}
+    .sec-title .text {
+      font-family: 'Manrope', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--lm-muted);
+    }
 
-.theme-btn.btn-style-one:hover {
-  transform: translateY(-2px);
-  background: #b7d768 !important;
-  box-shadow: 0 14px 30px rgba(13, 62, 34, 0.18);
-}
+    .theme-btn.btn-style-one {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--lm-lime) !important;
+      color: var(--lm-emerald-deep) !important;
+      border-radius: 999px !important;
+      padding: 12px 24px !important;
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 14.5px !important;
+      font-weight: 700 !important;
+      text-decoration: none !important;
+      border: none !important;
+      box-shadow: 0 10px 24px rgba(13, 62, 34, 0.14);
+      transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease !important;
+    }
 
-.btn-style-six {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 11px 20px;
-  border-radius: 999px;
-  background: #eef7f0;
-  color: var(--lm-emerald) !important;
-  font-family: 'Manrope', sans-serif;
-  font-size: 13.5px;
-  font-weight: 700;
-  text-decoration: none !important;
-  border: 1px solid rgba(31, 95, 62, 0.18);
-  transition: background 200ms ease, color 200ms ease, transform 200ms ease;
-  align-self: flex-start;
-}
+    .theme-btn.btn-style-one:hover {
+      transform: translateY(-2px);
+      background: #b7d768 !important;
+      box-shadow: 0 14px 30px rgba(13, 62, 34, 0.18);
+    }
 
-.btn-style-six:hover {
-  background: var(--lm-emerald);
-  color: #ffffff !important;
-  transform: translateY(-2px);
-}
+    .btn-style-six {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: #eef7f0;
+      color: var(--lm-emerald) !important;
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none !important;
+      border: 1px solid rgba(31, 95, 62, 0.18);
+      transition: background 200ms ease, color 200ms ease, transform 200ms ease;
+      align-self: flex-start;
+    }
 
-/* ==========================================================================
+    .btn-style-six:hover {
+      background: var(--lm-emerald);
+      color: #ffffff !important;
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
    ABOUT SECTION (#about)
    Overrides style.css giant circular :before clip and mask-image
    ========================================================================== */
-.about-section {
-  padding-top: 142px !important;
-  padding-bottom: 92px !important;
-  position: relative;
-  overflow: visible !important;
-}
+    .about-section {
+      padding-top: 142px !important;
+      padding-bottom: 92px !important;
+      position: relative;
+      overflow: visible !important;
+    }
 
-.about-section:before {
-  border-radius: 0 !important;
-  height: 100% !important;
-  width: 100% !important;
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  bottom: 0 !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
+    .about-section:before {
+      border-radius: 0 !important;
+      height: 100% !important;
+      width: 100% !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      bottom: 0 !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
 
-.about-tab .nav-tabs {
-  border: none !important;
-  justify-content: center;
-  gap: 10px;
-  margin-bottom: 22px;
-}
+    .about-tab .nav-tabs {
+      border: none !important;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
 
-.about-tab .nav-link {
-  border: 1px solid rgba(16, 40, 28, 0.14) !important;
-  border-radius: 999px !important;
-  background: #ffffff !important;
-  color: var(--lm-ink) !important;
-  font-family: 'Manrope', sans-serif;
-  font-size: 14.5px;
-  font-weight: 700;
-  padding: 10px 24px !important;
-  transition: all 220ms ease;
-}
+    .about-tab .nav-link {
+      border: 1px solid rgba(16, 40, 28, 0.14) !important;
+      border-radius: 999px !important;
+      background: #ffffff !important;
+      color: var(--lm-ink) !important;
+      font-family: 'Manrope', sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 10px 24px !important;
+      transition: all 220ms ease;
+    }
 
-.about-tab .nav-link.active {
-  background: var(--lm-emerald-deep) !important;
-  color: var(--lm-lime) !important;
-  border-color: var(--lm-emerald-deep) !important;
-  box-shadow: 0 8px 20px rgba(7, 36, 22, 0.16);
-}
+    .about-tab .nav-link.active {
+      background: var(--lm-emerald-deep) !important;
+      color: var(--lm-lime) !important;
+      border-color: var(--lm-emerald-deep) !important;
+      box-shadow: 0 8px 20px rgba(7, 36, 22, 0.16);
+    }
 
-.about-block .inner-box {
-  -webkit-mask-image: none !important;
-  mask-image: none !important;
-  background: #ffffff !important;
-  border: 1px solid #dfe9e2 !important;
-  border-radius: 22px !important;
-  padding: 28px 34px !important;
-  max-width: 860px;
-  margin: 0 auto 24px;
-  text-align: center;
-  font-family: 'Manrope', sans-serif;
-  font-size: 16px;
-  line-height: 1.75;
-  color: var(--lm-ink);
-  box-shadow: 0 12px 32px rgba(7, 36, 22, 0.05);
-}
+    .about-block .inner-box {
+      -webkit-mask-image: none !important;
+      mask-image: none !important;
+      background: #ffffff !important;
+      border: 1px solid #dfe9e2 !important;
+      border-radius: 22px !important;
+      padding: 28px 34px !important;
+      max-width: 860px;
+      margin: 0 auto 24px;
+      text-align: center;
+      font-family: 'Manrope', sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      color: var(--lm-ink);
+      box-shadow: 0 12px 32px rgba(7, 36, 22, 0.05);
+    }
 
-.gap-card-box {
-  background: #ffffff;
-  border: 1px solid #dfe9e2;
-  border-radius: 14px;
-  padding: 18px 20px;
-  margin-top: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.03);
-  transition: all 0.3s ease;
-  height: calc(100% - 12px);
-}
-.gap-card-box:hover {
-  border-color: var(--lm-forest);
-  transform: translateY(-3px);
-  box-shadow: 0 12px 26px rgba(13, 62, 34, 0.08);
-}
-.gap-card-box .gap-title {
-  font-family: 'Manrope', sans-serif !important;
-  font-size: 15.5px;
-  font-weight: 700;
-  color: var(--lm-emerald);
-  margin-bottom: 6px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.gap-card-box .gap-text {
-  font-size: 13.5px;
-  line-height: 1.55;
-  color: var(--lm-muted);
-  margin: 0;
-}
+    .gap-card-box {
+      background: #ffffff;
+      border: 1px solid #dfe9e2;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.03);
+      transition: all 0.3s ease;
+      height: calc(100% - 12px);
+    }
 
-/* ==========================================================================
+    .gap-card-box:hover {
+      border-color: var(--lm-forest);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(13, 62, 34, 0.08);
+    }
+
+    .gap-card-box .gap-title {
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--lm-emerald);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .gap-card-box .gap-text {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--lm-muted);
+      margin: 0;
+    }
+
+    /* ==========================================================================
    HOW HALAL WORKS SECTION (#causes)
    ========================================================================== */
-.our-causes {
-  padding-top: 96px !important;
-  padding-bottom: 100px !important;
-}
+    .our-causes {
+      padding-top: 96px !important;
+      padding-bottom: 100px !important;
+    }
 
-.lm-halal-intro-card {
-  background: #ffffff;
-  border-radius: 26px;
-  border: 1px solid rgba(31, 95, 62, 0.14);
-  box-shadow: 0 18px 45px rgba(10, 40, 24, 0.06);
-  overflow: hidden;
-  margin-bottom: 48px;
-}
+    .lm-halal-intro-card {
+      background: #ffffff;
+      border-radius: 26px;
+      border: 1px solid rgba(31, 95, 62, 0.14);
+      box-shadow: 0 18px 45px rgba(10, 40, 24, 0.06);
+      overflow: hidden;
+      margin-bottom: 48px;
+    }
 
-.lm-halal-intro-img {
-  width: 100%;
-  height: 100%;
-  min-height: 290px;
-  max-height: 360px;
-  object-fit: cover;
-  display: block;
-}
+    .lm-halal-intro-img {
+      width: 100%;
+      height: 100%;
+      min-height: 290px;
+      max-height: 360px;
+      object-fit: cover;
+      display: block;
+    }
 
-.causes-block .inner-block {
-  padding: 34px 28px !important;
-  background: #ffffff !important;
-  border-radius: 22px !important;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.05) !important;
-  border: 1px solid rgba(40, 87, 65, 0.14) !important;
-  height: 100% !important;
-  display: flex !important;
-  flex-direction: column !important;
-  transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1) !important;
-}
+    .causes-block .inner-block {
+      padding: 34px 28px !important;
+      background: #ffffff !important;
+      border-radius: 22px !important;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.05) !important;
+      border: 1px solid rgba(40, 87, 65, 0.14) !important;
+      height: 100% !important;
+      display: flex !important;
+      flex-direction: column !important;
+      transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
 
-.causes-block:hover .inner-block {
-  transform: translateY(-7px) !important;
-  box-shadow: 0 20px 44px rgba(13, 62, 34, 0.12) !important;
-  border-color: rgba(13, 62, 34, 0.35) !important;
-}
+    .causes-block:hover .inner-block {
+      transform: translateY(-7px) !important;
+      box-shadow: 0 20px 44px rgba(13, 62, 34, 0.12) !important;
+      border-color: rgba(13, 62, 34, 0.35) !important;
+    }
 
-.causes-card-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 20px;
-}
+    .causes-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
 
-.causes-card-header .tag {
-  background: #eef7f0;
-  color: var(--lm-forest);
-  font-size: 12.5px;
-  font-weight: 700;
-  padding: 6px 14px;
-  border-radius: 50px;
-}
+    .causes-card-header .tag {
+      background: #eef7f0;
+      color: var(--lm-forest);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 50px;
+    }
 
-.card-icon-avatar {
-  width: 56px;
-  height: 56px;
-  border-radius: 16px;
-  background: #eef7f0;
-  color: var(--lm-forest);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 24px;
-  transition: all 0.3s ease;
-}
+    .card-icon-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: #eef7f0;
+      color: var(--lm-forest);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      transition: all 0.3s ease;
+    }
 
-.causes-block:hover .card-icon-avatar {
-  background: var(--lm-forest);
-  color: #ffffff;
-  transform: scale(1.06);
-}
+    .causes-block:hover .card-icon-avatar {
+      background: var(--lm-forest);
+      color: #ffffff;
+      transform: scale(1.06);
+    }
 
-.causes-block .content-box {
-  padding: 0 !important;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
+    .causes-block .content-box {
+      padding: 0 !important;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
 
-.causes-block .h4.title {
-  font-size: 26px;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
+    .causes-block .h4.title {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
 
-.causes-block .h4.title a {
-  color: var(--lm-ink) !important;
-  text-decoration: none !important;
-}
+    .causes-block .h4.title a {
+      color: var(--lm-ink) !important;
+      text-decoration: none !important;
+    }
 
-.causes-block .content-box > .text {
-  font-size: 14.5px;
-  line-height: 1.65;
-  color: var(--lm-muted);
-}
+    .causes-block .content-box>.text {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--lm-muted);
+    }
 
-.causes-block .halal-meta-box {
-  background: #f8fbf9;
-  border: 1px solid #e1eee5;
-  border-radius: 14px;
-  padding: 16px 18px;
-  margin: 18px 0;
-  text-align: left;
-}
+    .causes-block .halal-meta-box {
+      background: #f8fbf9;
+      border: 1px solid #e1eee5;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+      text-align: left;
+    }
 
-.causes-block .halal-meta-item {
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: #3e4e46;
-  margin-bottom: 10px;
-}
+    .causes-block .halal-meta-item {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #3e4e46;
+      margin-bottom: 10px;
+    }
 
-.causes-block .halal-meta-item:last-child {
-  margin-bottom: 0;
-}
+    .causes-block .halal-meta-item:last-child {
+      margin-bottom: 0;
+    }
 
-.causes-block .halal-meta-item strong {
-  color: var(--lm-emerald);
-  font-weight: 700;
-}
+    .causes-block .halal-meta-item strong {
+      color: var(--lm-emerald);
+      font-weight: 700;
+    }
 
-.causes-block .halal-meta-item i {
-  color: var(--lm-forest);
-  margin-right: 6px;
-}
+    .causes-block .halal-meta-item i {
+      color: var(--lm-forest);
+      margin-right: 6px;
+    }
 
-.causes-block .btn-style-six {
-  margin-top: auto;
-}
+    .causes-block .btn-style-six {
+      margin-top: auto;
+    }
 
-/* ==========================================================================
+    /* ==========================================================================
    FOOTER (.footer-one - Exact Match to index.html, No Pattern)
    ========================================================================== */
-.pb-90 {
-  padding-bottom: 0 !important;
-  background-color: var(--lm-ivory);
-}
-.footer-one {
-  position: relative;
-  width: 100% !important;
-  max-width: 100% !important;
-  border-radius: 36px 36px 0 0 !important;
-  background: linear-gradient(165deg, #072416 0%, #0b3620 55%, #051c10 100%) !important;
-  padding-top: 72px !important;
-  padding-bottom: 0 !important;
-  overflow: hidden !important;
-  margin: 0 !important;
-}
-.footer-one .sec-bg {
-  display: none !important;
-}
-.footer-one .container,
-.footer-one .footer-watermark-band,
-.footer-one .footer-bottom-copyright {
-  position: relative;
-  z-index: 2;
-}
-.footer-top-grid {
-  padding-bottom: 48px;
-}
-.footer-brand-lockup {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none !important;
-  margin-bottom: 18px;
-}
-.footer-brand-icon {
-  width: 38px;
-  height: auto;
-  display: block;
-}
-.footer-brand-text {
-  font-family: 'Manrope', sans-serif;
-  font-size: 25px;
-  color: #ffffff;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-}
-.footer-brand-text .lm-local {
-  font-weight: 500;
-}
-.footer-brand-text .lm-muslims {
-  font-weight: 800;
-}
-.footer-tagline {
-  color: rgba(242, 247, 243, 0.82);
-  font-size: 15px;
-  line-height: 1.65;
-  max-width: 340px;
-  margin: 0 0 22px;
-}
-.footer-social-label {
-  display: block;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.5);
-  margin-bottom: 12px;
-}
-.footer-social-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-.footer-social-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #ffffff !important;
-  font-size: 14px;
-  text-decoration: none !important;
-  transition: transform 200ms ease, background 200ms ease, color 200ms ease, border-color 200ms ease;
-}
-.footer-social-btn:hover {
-  background: var(--lm-lime);
-  border-color: var(--lm-lime);
-  color: #072416 !important;
-  transform: translateY(-2px);
-}
-.footer-col-heading {
-  font-family: 'Manrope', sans-serif !important;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.5);
-  margin: 4px 0 18px;
-}
-.footer-nav-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 11px;
-}
-.footer-nav-list li a {
-  color: rgba(255, 255, 255, 0.88) !important;
-  font-size: 14.5px;
-  font-weight: 500;
-  text-decoration: none !important;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  transition: color 180ms ease, transform 180ms ease;
-}
-.footer-nav-list li a:hover {
-  color: var(--lm-lime) !important;
-  transform: translateX(3px);
-}
-.footer-action-card {
-  background: rgba(255, 255, 255, 0.055);
-  border: 1px solid rgba(197, 225, 126, 0.22);
-  border-radius: 20px;
-  padding: 24px 26px;
-  backdrop-filter: blur(8px);
-}
-.footer-action-eyebrow {
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--lm-lime);
-  margin-bottom: 8px;
-}
-.footer-contact-email {
-  display: inline-block;
-  font-family: 'Manrope', sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  color: #ffffff !important;
-  text-decoration: none !important;
-  letter-spacing: -0.01em;
-  margin-bottom: 4px;
-  word-break: break-word;
-  transition: color 180ms ease;
-}
-.footer-contact-email:hover {
-  color: var(--lm-lime) !important;
-}
-.footer-contact-sub {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.62);
-  margin-bottom: 16px;
-}
-.footer-quick-actions {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  padding: 14px 0 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
-.footer-quick-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: rgba(255, 255, 255, 0.88) !important;
-  font-size: 13.5px;
-  font-weight: 500;
-  text-decoration: none !important;
-  transition: color 180ms ease;
-}
-.footer-quick-link i {
-  color: var(--lm-gold-light);
-  width: 16px;
-  text-align: center;
-}
-.footer-quick-link:hover {
-  color: var(--lm-lime) !important;
-}
-.footer-lime-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 100%;
-  padding: 12px 20px;
-  border-radius: 999px;
-  background: var(--lm-lime);
-  color: #072416 !important;
-  font-family: 'Manrope', sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none !important;
-  box-shadow: 0 8px 22px rgba(197, 225, 126, 0.22);
-  transition: transform 200ms ease, background 200ms ease, box-shadow 200ms ease;
-}
-.footer-lime-cta:hover {
-  background: #d5ed94;
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(197, 225, 126, 0.3);
-}
-.footer-meta-bar {
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-  padding: 22px 0 14px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px 24px;
-}
-.footer-meta-left {
-  color: rgba(255, 255, 255, 0.72);
-  font-size: 13.5px;
-  margin: 0;
-}
-.footer-meta-left strong {
-  color: #ffffff;
-  font-weight: 600;
-}
-.footer-meta-right {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  flex-wrap: wrap;
-  font-size: 13.5px;
-  color: rgba(255, 255, 255, 0.72);
-}
-.footer-meta-right a {
-  color: rgba(255, 255, 255, 0.8) !important;
-  text-decoration: none !important;
-  transition: color 180ms ease;
-}
-.footer-meta-right a:hover {
-  color: var(--lm-lime) !important;
-}
-.footer-top-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  color: var(--lm-lime) !important;
-  font-size: 13px;
-  transition: background 180ms ease, transform 180ms ease;
-}
-.footer-top-btn:hover {
-  background: var(--lm-lime);
-  color: #072416 !important;
-  transform: translateY(-2px);
-}
-.footer-watermark-band {
-  width: 100%;
-  padding: 14px 12px 4px;
-  overflow: hidden;
-  user-select: none;
-  pointer-events: none;
-  text-align: center;
-}
-.footer-giant-wordmark {
-  display: block;
-  font-family: 'Manrope', sans-serif;
-  font-weight: 800;
-  font-size: clamp(3.1rem, 13.4vw, 12.8rem);
-  line-height: 0.9;
-  letter-spacing: -0.045em;
-  white-space: nowrap;
-  background: linear-gradient(180deg, rgba(197, 225, 126, 0.22) 0%, rgba(255, 255, 255, 0.06) 80%, rgba(7, 36, 22, 0.01) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.footer-bottom-copyright {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(4, 18, 10, 0.45);
-  padding: 14px 0 16px;
-  text-align: center;
-}
-.footer-bottom-copyright p {
-  margin: 0;
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.7);
-  letter-spacing: 0.01em;
-}
-@media (max-width: 767px) {
-  .footer-one {
-    padding-top: 52px !important;
-    border-radius: 26px 26px 0 0 !important;
-  }
-  .footer-top-grid {
-    padding-bottom: 34px;
-  }
-  .footer-action-card {
-    padding: 20px;
-  }
-  .footer-meta-bar {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
+    .pb-90 {
+      padding-bottom: 0 !important;
+      background-color: var(--lm-ivory);
+    }
 
-/* ==========================================================================
+    .footer-one {
+      position: relative;
+      width: 100% !important;
+      max-width: 100% !important;
+      border-radius: 36px 36px 0 0 !important;
+      background: linear-gradient(165deg, #072416 0%, #0b3620 55%, #051c10 100%) !important;
+      padding-top: 72px !important;
+      padding-bottom: 0 !important;
+      overflow: hidden !important;
+      margin: 0 !important;
+    }
+
+    .footer-one .sec-bg {
+      display: none !important;
+    }
+
+    .footer-one .container,
+    .footer-one .footer-watermark-band,
+    .footer-one .footer-bottom-copyright {
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-top-grid {
+      padding-bottom: 48px;
+    }
+
+    .footer-brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none !important;
+      margin-bottom: 18px;
+    }
+
+    .footer-brand-icon {
+      width: 38px;
+      height: auto;
+      display: block;
+    }
+
+    .footer-brand-text {
+      font-family: 'Manrope', sans-serif;
+      font-size: 25px;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .footer-brand-text .lm-local {
+      font-weight: 500;
+    }
+
+    .footer-brand-text .lm-muslims {
+      font-weight: 800;
+    }
+
+    .footer-tagline {
+      color: rgba(242, 247, 243, 0.82);
+      font-size: 15px;
+      line-height: 1.65;
+      max-width: 340px;
+      margin: 0 0 22px;
+    }
+
+    .footer-social-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.5);
+      margin-bottom: 12px;
+    }
+
+    .footer-social-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .footer-social-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff !important;
+      font-size: 14px;
+      text-decoration: none !important;
+      transition: transform 200ms ease, background 200ms ease, color 200ms ease, border-color 200ms ease;
+    }
+
+    .footer-social-btn:hover {
+      background: var(--lm-lime);
+      border-color: var(--lm-lime);
+      color: #072416 !important;
+      transform: translateY(-2px);
+    }
+
+    .footer-col-heading {
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.5);
+      margin: 4px 0 18px;
+    }
+
+    .footer-nav-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .footer-nav-list li a {
+      color: rgba(255, 255, 255, 0.88) !important;
+      font-size: 14.5px;
+      font-weight: 500;
+      text-decoration: none !important;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 180ms ease, transform 180ms ease;
+    }
+
+    .footer-nav-list li a:hover {
+      color: var(--lm-lime) !important;
+      transform: translateX(3px);
+    }
+
+    .footer-action-card {
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(197, 225, 126, 0.22);
+      border-radius: 20px;
+      padding: 24px 26px;
+      backdrop-filter: blur(8px);
+    }
+
+    .footer-action-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--lm-lime);
+      margin-bottom: 8px;
+    }
+
+    .footer-contact-email {
+      display: inline-block;
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff !important;
+      text-decoration: none !important;
+      letter-spacing: -0.01em;
+      margin-bottom: 4px;
+      word-break: break-word;
+      transition: color 180ms ease;
+    }
+
+    .footer-contact-email:hover {
+      color: var(--lm-lime) !important;
+    }
+
+    .footer-contact-sub {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.62);
+      margin-bottom: 16px;
+    }
+
+    .footer-quick-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding: 14px 0 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-quick-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: rgba(255, 255, 255, 0.88) !important;
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none !important;
+      transition: color 180ms ease;
+    }
+
+    .footer-quick-link i {
+      color: var(--lm-gold-light);
+      width: 16px;
+      text-align: center;
+    }
+
+    .footer-quick-link:hover {
+      color: var(--lm-lime) !important;
+    }
+
+    .footer-lime-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--lm-lime);
+      color: #072416 !important;
+      font-family: 'Manrope', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none !important;
+      box-shadow: 0 8px 22px rgba(197, 225, 126, 0.22);
+      transition: transform 200ms ease, background 200ms ease, box-shadow 200ms ease;
+    }
+
+    .footer-lime-cta:hover {
+      background: #d5ed94;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(197, 225, 126, 0.3);
+    }
+
+    .footer-meta-bar {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 22px 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+
+    .footer-meta-left {
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 13.5px;
+      margin: 0;
+    }
+
+    .footer-meta-left strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .footer-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .footer-meta-right a {
+      color: rgba(255, 255, 255, 0.8) !important;
+      text-decoration: none !important;
+      transition: color 180ms ease;
+    }
+
+    .footer-meta-right a:hover {
+      color: var(--lm-lime) !important;
+    }
+
+    .footer-top-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--lm-lime) !important;
+      font-size: 13px;
+      transition: background 180ms ease, transform 180ms ease;
+    }
+
+    .footer-top-btn:hover {
+      background: var(--lm-lime);
+      color: #072416 !important;
+      transform: translateY(-2px);
+    }
+
+    .footer-watermark-band {
+      width: 100%;
+      padding: 14px 12px 4px;
+      overflow: hidden;
+      user-select: none;
+      pointer-events: none;
+      text-align: center;
+    }
+
+    .footer-giant-wordmark {
+      display: block;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: clamp(3.1rem, 13.4vw, 12.8rem);
+      line-height: 0.9;
+      letter-spacing: -0.045em;
+      white-space: nowrap;
+      background: linear-gradient(180deg, rgba(197, 225, 126, 0.22) 0%, rgba(255, 255, 255, 0.06) 80%, rgba(7, 36, 22, 0.01) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .footer-bottom-copyright {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(4, 18, 10, 0.45);
+      padding: 14px 0 16px;
+      text-align: center;
+    }
+
+    .footer-bottom-copyright p {
+      margin: 0;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.7);
+      letter-spacing: 0.01em;
+    }
+
+    @media (max-width: 767px) {
+      .footer-one {
+        padding-top: 52px !important;
+        border-radius: 26px 26px 0 0 !important;
+      }
+
+      .footer-top-grid {
+        padding-bottom: 34px;
+      }
+
+      .footer-action-card {
+        padding: 20px;
+      }
+
+      .footer-meta-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* ==========================================================================
    LAUNCH NOTIFICATION POPUP MODAL (#lmNotifyModal)
    ========================================================================== */
-.lm-notify-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 99990;
-  background: rgba(5, 22, 13, 0.74);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  overflow-y: auto;
-}
-.lm-notify-backdrop.is-open {
-  display: flex;
-  animation: lmModalFadeIn 200ms ease-out;
-}
-@keyframes lmModalFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-.lm-notify-dialog {
-  width: 100%;
-  max-width: 560px;
-  background: #ffffff;
-  border-radius: 26px;
-  overflow: hidden;
-  box-shadow: 0 32px 72px rgba(4, 18, 10, 0.42);
-  border: 1px solid rgba(197, 225, 126, 0.25);
-  margin: auto;
-  animation: lmModalPopIn 240ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-@keyframes lmModalPopIn {
-  from { opacity: 0; transform: translateY(14px) scale(0.97); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-.lm-notify-head {
-  position: relative;
-  background: linear-gradient(155deg, #072416 0%, #0d3c24 100%);
-  padding: 28px 30px 24px;
-  color: #ffffff;
-}
-.lm-notify-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--lm-lime);
-  background: rgba(197, 225, 126, 0.14);
-  border: 1px solid rgba(197, 225, 126, 0.3);
-  border-radius: 999px;
-  padding: 5px 13px;
-  margin-bottom: 12px;
-}
-.lm-notify-title {
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
-  font-size: 32px;
-  font-weight: 700;
-  line-height: 1.1;
-  color: #ffffff !important;
-  margin: 0 0 8px;
-  padding-right: 36px;
-}
-.lm-notify-sub {
-  font-size: 14px;
-  line-height: 1.55;
-  color: rgba(242, 247, 243, 0.82);
-  margin: 0;
-}
-.lm-notify-close {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.08);
-  color: #ffffff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
-}
-.lm-notify-close:hover {
-  background: var(--lm-lime);
-  color: #072416;
-  transform: rotate(90deg);
-}
-.lm-notify-body {
-  padding: 24px 30px 28px;
-}
-.lm-notify-label {
-  display: block;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--lm-emerald-deep);
-  margin-bottom: 6px;
-}
-.lm-notify-input,
-.lm-notify-select,
-.lm-notify-textarea {
-  width: 100%;
-  border-radius: 12px;
-  border: 1px solid #d5e2d9;
-  background: #f8fbf9;
-  color: var(--lm-ink);
-  font-family: 'Manrope', sans-serif;
-  font-size: 14px;
-  padding: 11px 14px;
-  transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
-}
-.lm-notify-input:focus,
-.lm-notify-select:focus,
-.lm-notify-textarea:focus {
-  outline: none;
-  background: #ffffff;
-  border-color: var(--lm-forest);
-  box-shadow: 0 0 0 3px rgba(31, 95, 62, 0.12);
-}
-.lm-notify-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.lm-notify-chip {
-  position: relative;
-  cursor: pointer;
-  user-select: none;
-}
-.lm-notify-chip input {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
-}
-.lm-notify-chip span {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 12.5px;
-  font-weight: 600;
-  color: var(--lm-emerald);
-  background: #eef6f0;
-  border: 1px solid #cfe0d4;
-  border-radius: 999px;
-  padding: 6px 13px;
-  transition: all 160ms ease;
-}
-.lm-notify-chip input:checked + span {
-  background: var(--lm-emerald-deep);
-  color: var(--lm-lime);
-  border-color: var(--lm-emerald-deep);
-}
-.lm-notify-submit {
-  width: 100%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  padding: 13px 22px;
-  border-radius: 999px;
-  border: none;
-  background: var(--lm-lime);
-  color: #072416;
-  font-family: 'Manrope', sans-serif;
-  font-size: 14.5px;
-  font-weight: 800;
-  cursor: pointer;
-  box-shadow: 0 10px 24px rgba(13, 62, 34, 0.16);
-  transition: background 180ms ease, transform 180ms ease;
-}
-.lm-notify-submit:hover {
-  background: #b7d768;
-  transform: translateY(-2px);
-}
-.lm-notify-footnote {
-  text-align: center;
-  font-size: 12px;
-  color: var(--lm-muted);
-  margin: 10px 0 0;
-}
-.lm-notify-success {
-  display: none;
-  text-align: center;
-  padding: 16px 8px 8px;
-}
-.lm-notify-success.is-visible {
-  display: block;
-}
-.lm-notify-success-icon {
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: #eef7f0;
-  color: var(--lm-forest);
-  font-size: 26px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 14px;
-}
-#lm-toast {
-  position: fixed;
-  bottom: 28px;
-  right: 28px;
-  z-index: 999999;
-  background: #0d3e24;
-  color: #ffffff;
-  border: 1px solid rgba(229, 202, 126, 0.45);
-  border-radius: 16px;
-  padding: 16px 22px;
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
-  display: none;
-  align-items: center;
-  gap: 12px;
-  max-width: 380px;
-}
-@media (max-width: 767px) {
-  .lm-header-inner { padding: 0 16px; }
-  .about-section {
-    padding-top: 108px !important;
-    padding-bottom: 60px !important;
-  }
-  .about-block .inner-box {
-    padding: 20px 18px !important;
-    font-size: 14.5px;
-  }
-  .our-causes {
-    padding-top: 60px !important;
-    padding-bottom: 68px !important;
-  }
-  .lm-halal-intro-img { min-height: 210px; }
-  .lm-notify-input,
-  .lm-notify-select,
-  .lm-notify-textarea { font-size: 16px !important; }
-}
-@media (max-width: 575px) {
-  .lm-notify-head { padding: 22px 20px 18px; }
-  .lm-notify-body { padding: 20px 20px 24px; }
-  .lm-notify-title { font-size: 26px; }
-  #lm-toast { left: 16px; right: 16px; bottom: 16px; max-width: none; }
-}
-.lm-anim-ready [data-lm-reveal] {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
-  transition-delay: var(--lm-delay, 0ms);
-}
-.lm-anim-ready [data-lm-reveal].is-revealed {
-  opacity: 1;
-  transform: translateY(0);
-}
-@media (prefers-reduced-motion: reduce) {
-  .lm-anim-ready [data-lm-reveal] {
-    opacity: 1 !important;
-    transform: none !important;
-    transition: none !important;
-  }
-}
-</style>
+    .lm-notify-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 99990;
+      background: rgba(5, 22, 13, 0.74);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .lm-notify-backdrop.is-open {
+      display: flex;
+      animation: lmModalFadeIn 200ms ease-out;
+    }
+
+    @keyframes lmModalFadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    .lm-notify-dialog {
+      width: 100%;
+      max-width: 560px;
+      background: #ffffff;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 32px 72px rgba(4, 18, 10, 0.42);
+      border: 1px solid rgba(197, 225, 126, 0.25);
+      margin: auto;
+      animation: lmModalPopIn 240ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes lmModalPopIn {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.97);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .lm-notify-head {
+      position: relative;
+      background: linear-gradient(155deg, #072416 0%, #0d3c24 100%);
+      padding: 28px 30px 24px;
+      color: #ffffff;
+    }
+
+    .lm-notify-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--lm-lime);
+      background: rgba(197, 225, 126, 0.14);
+      border: 1px solid rgba(197, 225, 126, 0.3);
+      border-radius: 999px;
+      padding: 5px 13px;
+      margin-bottom: 12px;
+    }
+
+    .lm-notify-title {
+      font-family: 'Cormorant Garamond', Georgia, serif !important;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #ffffff !important;
+      margin: 0 0 8px;
+      padding-right: 36px;
+    }
+
+    .lm-notify-sub {
+      font-size: 14px;
+      line-height: 1.55;
+      color: rgba(242, 247, 243, 0.82);
+      margin: 0;
+    }
+
+    .lm-notify-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+    }
+
+    .lm-notify-close:hover {
+      background: var(--lm-lime);
+      color: #072416;
+      transform: rotate(90deg);
+    }
+
+    .lm-notify-body {
+      padding: 24px 30px 28px;
+    }
+
+    .lm-notify-label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--lm-emerald-deep);
+      margin-bottom: 6px;
+    }
+
+    .lm-notify-input,
+    .lm-notify-select,
+    .lm-notify-textarea {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid #d5e2d9;
+      background: #f8fbf9;
+      color: var(--lm-ink);
+      font-family: 'Manrope', sans-serif;
+      font-size: 14px;
+      padding: 11px 14px;
+      transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+    }
+
+    .lm-notify-input:focus,
+    .lm-notify-select:focus,
+    .lm-notify-textarea:focus {
+      outline: none;
+      background: #ffffff;
+      border-color: var(--lm-forest);
+      box-shadow: 0 0 0 3px rgba(31, 95, 62, 0.12);
+    }
+
+    .lm-notify-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .lm-notify-chip {
+      position: relative;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .lm-notify-chip input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .lm-notify-chip span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--lm-emerald);
+      background: #eef6f0;
+      border: 1px solid #cfe0d4;
+      border-radius: 999px;
+      padding: 6px 13px;
+      transition: all 160ms ease;
+    }
+
+    .lm-notify-chip input:checked+span {
+      background: var(--lm-emerald-deep);
+      color: var(--lm-lime);
+      border-color: var(--lm-emerald-deep);
+    }
+
+    .lm-notify-submit {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      border: none;
+      background: var(--lm-lime);
+      color: #072416;
+      font-family: 'Manrope', sans-serif;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(13, 62, 34, 0.16);
+      transition: background 180ms ease, transform 180ms ease;
+    }
+
+    .lm-notify-submit:hover {
+      background: #b7d768;
+      transform: translateY(-2px);
+    }
+
+    .lm-notify-footnote {
+      text-align: center;
+      font-size: 12px;
+      color: var(--lm-muted);
+      margin: 10px 0 0;
+    }
+
+    .lm-notify-success {
+      display: none;
+      text-align: center;
+      padding: 16px 8px 8px;
+    }
+
+    .lm-notify-success.is-visible {
+      display: block;
+    }
+
+    .lm-notify-success-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #eef7f0;
+      color: var(--lm-forest);
+      font-size: 26px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    #lm-toast {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999999;
+      background: #0d3e24;
+      color: #ffffff;
+      border: 1px solid rgba(229, 202, 126, 0.45);
+      border-radius: 16px;
+      padding: 16px 22px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+      display: none;
+      align-items: center;
+      gap: 12px;
+      max-width: 380px;
+    }
+
+    @media (max-width: 767px) {
+      .lm-header-inner {
+        padding: 0 16px;
+      }
+
+      .about-section {
+        padding-top: 108px !important;
+        padding-bottom: 60px !important;
+      }
+
+      .about-block .inner-box {
+        padding: 20px 18px !important;
+        font-size: 14.5px;
+      }
+
+      .our-causes {
+        padding-top: 60px !important;
+        padding-bottom: 68px !important;
+      }
+
+      .lm-halal-intro-img {
+        min-height: 210px;
+      }
+
+      .lm-notify-input,
+      .lm-notify-select,
+      .lm-notify-textarea {
+        font-size: 16px !important;
+      }
+    }
+
+    @media (max-width: 575px) {
+      .lm-notify-head {
+        padding: 22px 20px 18px;
+      }
+
+      .lm-notify-body {
+        padding: 20px 20px 24px;
+      }
+
+      .lm-notify-title {
+        font-size: 26px;
+      }
+
+      #lm-toast {
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+        max-width: none;
+      }
+    }
+
+    .lm-anim-ready [data-lm-reveal] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--lm-delay, 0ms);
+    }
+
+    .lm-anim-ready [data-lm-reveal].is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lm-anim-ready [data-lm-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <link href="css/lm-responsive.css" rel="stylesheet" />
 </head>
+
 <body id="top">
 
-<div id="reading-progress"></div>
+  <div id="reading-progress"></div>
 
-<div class="page-wrapper">
+  <div class="page-wrapper">
 
-<!-- ==========================================================================
+    <!-- ==========================================================================
      SOLID FROSTED-GLASS NAVBAR
      ========================================================================== -->
-<header class="lm-site-header solid" id="siteHeader">
-  <div class="lm-header-inner">
-    <a class="lm-brand-lockup" href="index.html" aria-label="Local Muslims home">
-      <img alt="Local Muslims" class="brand-dark" src="images/mark-white.svg"/>
-      <img alt="Local Muslims" class="brand-light" src="images/mark-green.svg"/>
-      <span><span class="lm-local">Local</span> <span class="lm-muslims">Muslims</span></span>
-    </a>
-    <button class="lm-menu-btn" type="button" aria-expanded="false" aria-controls="lmSiteNav" aria-label="Open menu">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav class="lm-site-nav" id="lmSiteNav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a class="is-active" href="#about" aria-current="page">About</a>
-      <a href="index.html#time">Prayer Times</a>
-      <a href="index.html#services">Features</a>
-      <a href="index.html#donation">For Masjids</a>
-      <a href="index.html#faqs">FAQs</a>
-      <a class="lm-nav-cta" href="#notify-modal" data-lm-open-notify>Get Notified</a>
-    </nav>
-  </div>
-</header>
-<!-- End Main Header -->
+    <header class="lm-site-header solid" id="siteHeader">
+      <div class="lm-header-inner">
+        <a class="lm-brand-lockup" href="index.html" aria-label="Local Muslims home">
+          <img alt="Local Muslims" class="brand-dark" src="images/mark-white.svg" />
+          <img alt="Local Muslims" class="brand-light" src="images/mark-green.svg" />
+          <span><span class="lm-local">Local</span> <span class="lm-muslims">Muslims</span></span>
+        </a>
+        <button class="lm-menu-btn" type="button" aria-expanded="false" aria-controls="lmSiteNav"
+          aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <nav class="lm-site-nav" id="lmSiteNav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a class="is-active" href="#about" aria-current="page">About</a>
+          <a href="index.html#time">Prayer Times</a>
+          <a href="index.html#services">Features</a>
+          <a href="index.html#donation">For Masjids</a>
+          <a href="index.html#faqs">FAQs</a>
+          <a class="lm-nav-cta" href="#notify-modal" data-lm-open-notify>Get Notified</a>
+        </nav>
+      </div>
+    </header>
+    <!-- End Main Header -->
 
-<!-- ==========================================================================
+    <!-- ==========================================================================
      ABOUT SECTION (#about)
      ========================================================================== -->
-<section class="about-section lm-tex-arabesque" id="about">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-xl-11">
-        <div class="sec-title text-center mb-30">
-          <span class="sub-title">Welcome to Local Muslims • Why It Exists</span>
-          <h1 class="h2 title">Built for How Our Community Looks Things Up</h1>
-          <p class="text mt-15" style="max-width:780px;margin:15px auto 0;">Local Muslims targets four everyday gaps in how Muslims find things locally. We are launching in Dallas–Fort Worth, home to one of the largest Muslim populations in the United States, spanning over 60+ Sunni and Shia masjids and thousands of halal eateries and Muslim-owned businesses across the Metroplex.</p>
-        </div>
+    <section class="about-section lm-tex-arabesque" id="about">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xl-11">
+            <div class="sec-title text-center mb-30">
+              <span class="sub-title">Welcome to Local Muslims • Why It Exists</span>
+              <h1 class="h2 title">Built for How Our Community Looks Things Up</h1>
+              <p class="text mt-15" style="max-width:780px;margin:15px auto 0;">Local Muslims targets four everyday gaps
+                in how Muslims find things locally. We are launching in Dallas–Fort Worth, home to one of the largest
+                Muslim populations in the United States, spanning over 60+ Sunni and Shia masjids and thousands of halal
+                eateries and Muslim-owned businesses across the Metroplex.</p>
+            </div>
 
-        <!-- Tabs Nav -->
-        <div class="about-tab">
-          <ul class="nav nav-tabs" id="missionVisionTab" role="tablist">
-            <li class="nav-item" role="presentation">
-              <button class="nav-link active" data-bs-target="#mission" data-bs-toggle="tab" id="mission-tab" role="tab" type="button">
-                Our Mission
-              </button>
-            </li>
-            <li class="nav-item" role="presentation">
-              <button class="nav-link" data-bs-target="#vision" data-bs-toggle="tab" id="vision-tab" role="tab" type="button">
-                Our Vision
-              </button>
-            </li>
-          </ul>
-          <div class="tab-content" id="missionVisionTabContent">
-            <div class="tab-pane fade show active" id="mission" role="tabpanel">
-              <div class="about-block">
-                <div class="inner-box">To bring halal food you can verify, your masjid's iqamah times, and Muslim-owned businesses into one trusted place, grounded in evidence instead of generic labels, privacy by design, zero paywalls, and community empowerment with no tracking and no user accounts required.</div>
+            <!-- Tabs Nav -->
+            <div class="about-tab">
+              <ul class="nav nav-tabs" id="missionVisionTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" data-bs-target="#mission" data-bs-toggle="tab" id="mission-tab"
+                    role="tab" type="button">
+                    Our Mission
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" data-bs-target="#vision" data-bs-toggle="tab" id="vision-tab" role="tab"
+                    type="button">
+                    Our Vision
+                  </button>
+                </li>
+              </ul>
+              <div class="tab-content" id="missionVisionTabContent">
+                <div class="tab-pane fade show active" id="mission" role="tabpanel">
+                  <div class="about-block">
+                    <div class="inner-box">To bring halal food you can verify, your masjid's iqamah times, and
+                      Muslim-owned businesses into one trusted place, grounded in evidence instead of generic labels,
+                      privacy by design, zero paywalls, and community empowerment with no tracking and no user accounts
+                      required.</div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="vision" role="tabpanel">
+                  <div class="about-block">
+                    <div class="inner-box">A connected community where everyday Muslim questions are answered
+                      effortlessly: knowing the exact source behind every halal meal, keeping congregational prayer at
+                      the center of each day, and supporting local Muslim enterprises across DFW and every highway route
+                      with complete peace of mind.</div>
+                  </div>
+                </div>
               </div>
             </div>
-            <div class="tab-pane fade" id="vision" role="tabpanel">
-              <div class="about-block">
-                <div class="inner-box">A connected community where everyday Muslim questions are answered effortlessly: knowing the exact source behind every halal meal, keeping congregational prayer at the center of each day, and supporting local Muslim enterprises across DFW and every highway route with complete peace of mind.</div>
-              </div>
-            </div>
-          </div>
-        </div>
 
-        <!-- 4 Gaps We Solve -->
-        <div class="row g-3 mt-20">
-          <div class="col-md-6 col-xl-3">
-            <div class="gap-card-box">
-              <div class="gap-title"><i class="fa-solid fa-circle-exclamation text-warning"></i> 1. "Halal" Says Little</div>
-              <p class="gap-text">Certification in the US is voluntary with no single national standard. We show whether it's certified, owner-backed, or community-reported.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <div class="gap-card-box">
-              <div class="gap-title"><i class="fa-solid fa-clock text-success"></i> 2. Iqamah Times Scatter</div>
-              <p class="gap-text">Masjid iqamah schedules shift constantly. We put your home masjid first with calculated prayer times and congregational iqamah.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <div class="gap-card-box">
-              <div class="gap-title"><i class="fa-solid fa-road text-primary"></i> 3. Trips Break Salah</div>
-              <p class="gap-text">Driving long distances requires juggling prayer times and halal meals. We place masjids and halal food along your highway route.</p>
-            </div>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <div class="gap-card-box">
-              <div class="gap-title"><i class="fa-solid fa-map-location-dot text-info"></i> 4. DFW is Vast &amp; Spread Out</div>
-              <p class="gap-text">With 60+ masjids across sprawling North Texas suburbs, we unify reliable listings into one verified local directory.</p>
+            <!-- 4 Gaps We Solve -->
+            <div class="row g-3 mt-20">
+              <div class="col-md-6 col-xl-3">
+                <div class="gap-card-box">
+                  <div class="gap-title"><i class="fa-solid fa-circle-exclamation text-warning"></i> 1. "Halal" Says
+                    Little</div>
+                  <p class="gap-text">Certification in the US is voluntary with no single national standard. We show
+                    whether it's certified, owner-backed, or community-reported.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <div class="gap-card-box">
+                  <div class="gap-title"><i class="fa-solid fa-clock text-success"></i> 2. Iqamah Times Scatter</div>
+                  <p class="gap-text">Masjid iqamah schedules shift constantly. We put your home masjid first with
+                    calculated prayer times and congregational iqamah.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <div class="gap-card-box">
+                  <div class="gap-title"><i class="fa-solid fa-road text-primary"></i> 3. Trips Break Salah</div>
+                  <p class="gap-text">Driving long distances requires juggling prayer times and halal meals. We place
+                    masjids and halal food along your highway route.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-3">
+                <div class="gap-card-box">
+                  <div class="gap-title"><i class="fa-solid fa-map-location-dot text-info"></i> 4. DFW is Vast &amp;
+                    Spread Out</div>
+                  <p class="gap-text">With 60+ masjids across sprawling North Texas suburbs, we unify reliable listings
+                    into one verified local directory.</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End About Section -->
+    </section>
+    <!-- End About Section -->
 
-<!-- ==========================================================================
+    <!-- ==========================================================================
      CAUSES / HOW HALAL WORKS (#causes) - ZELLIGE TEXTURE + DATES BANNER
      ========================================================================== -->
-<section class="our-causes lm-tex-zellige" id="causes">
-  <div class="container">
-    <!-- Halal Hospitality Intro Banner -->
-    <div class="lm-halal-intro-card">
-      <div class="row g-0 align-items-center">
-        <div class="col-lg-5">
-          <img alt="Halal Food &amp; Hospitality: Dates and Milk Crescent Platter" class="lm-halal-intro-img" src="islamic%20images/imgs%20(1).jpeg"/>
-        </div>
-        <div class="col-lg-7 p-4 p-lg-5">
-          <div class="sec-title mb-0">
-            <span class="sub-title">Feature 1 • Halal Source Transparency</span>
-            <h2 class="h2 title">We Show the Source, So You Make the Call</h2>
-            <p class="text mt-15" style="font-size:16px;color:var(--lm-muted);">Because standards differ from person to person, Local Muslims avoids one blanket "halal" label. In the US, halal certification is voluntary and independent bodies (such as HMS, HFSAA, ISA, and AHF) each apply their own rules. We give you the evidence and leave the decision to you: <strong style="color:var(--lm-emerald);">"You decide what you're comfortable with."</strong></p>
+    <section class="our-causes lm-tex-zellige" id="causes">
+      <div class="container">
+        <!-- Halal Hospitality Intro Banner -->
+        <div class="lm-halal-intro-card">
+          <div class="row g-0 align-items-center">
+            <div class="col-lg-5">
+              <img alt="Halal Food &amp; Hospitality: Dates and Milk Crescent Platter" class="lm-halal-intro-img"
+                src="islamic%20images/imgs%20(1).jpeg" />
+            </div>
+            <div class="col-lg-7 p-4 p-lg-5">
+              <div class="sec-title mb-0">
+                <span class="sub-title">Feature 1 • Halal Source Transparency</span>
+                <h2 class="h2 title">We Show the Source, So You Make the Call</h2>
+                <p class="text mt-15" style="font-size:16px;color:var(--lm-muted);">Because standards differ from person
+                  to person, Local Muslims avoids one blanket "halal" label. In the US, halal certification is voluntary
+                  and independent bodies (such as HMS, HFSAA, ISA, and AHF) each apply their own rules. We give you the
+                  evidence and leave the decision to you: <strong style="color:var(--lm-emerald);">"You decide what
+                    you're comfortable with."</strong></p>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
 
-    <div class="row g-4">
-      <!-- Source 1: Certifier -->
-      <div class="col-xl-4 col-md-6">
-        <div class="causes-block h-100">
-          <div class="inner-block">
-            <div class="content-box">
-              <div class="causes-card-header">
-                <div class="card-icon-avatar"><i class="fa-solid fa-stamp"></i></div>
-                <div class="tag">Third-Party Audit</div>
-              </div>
-              <div class="h4 title"><a href="#causes">The Certifier (Named)</a></div>
-              <div class="text">A recognized third-party body inspected the business, and you can look that body up. Independent certifiers (e.g. HMS, HFSAA, ISA, AHF) differ in rules (like machine vs. hand slaughter or stunning), so seeing the actual certifier name gives you the facts to verify their standards.</div>
-              <div class="halal-meta-box">
-                <div class="halal-meta-item">
-                  <i class="fa-solid fa-check-circle"></i><strong>What it tells you:</strong> A third-party body audited the business and supplier chain.
+        <div class="row g-4">
+          <!-- Source 1: Certifier -->
+          <div class="col-xl-4 col-md-6">
+            <div class="causes-block h-100">
+              <div class="inner-block">
+                <div class="content-box">
+                  <div class="causes-card-header">
+                    <div class="card-icon-avatar"><i class="fa-solid fa-stamp"></i></div>
+                    <div class="tag">Third-Party Audit</div>
+                  </div>
+                  <div class="h4 title"><a href="#causes">The Certifier (Named)</a></div>
+                  <div class="text">A recognized third-party body inspected the business, and you can look that body up.
+                    Independent certifiers (e.g. HMS, HFSAA, ISA, AHF) differ in rules (like machine vs. hand slaughter
+                    or stunning), so seeing the actual certifier name gives you the facts to verify their standards.
+                  </div>
+                  <div class="halal-meta-box">
+                    <div class="halal-meta-item">
+                      <i class="fa-solid fa-check-circle"></i><strong>What it tells you:</strong> A third-party body
+                      audited the business and supplier chain.
+                    </div>
+                    <div class="halal-meta-item">
+                      <i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> Certifiers differ in
+                      standards; a specific name matters more than a generic badge.
+                    </div>
+                  </div>
+                  <a class="btn-style-six" href="index.html#services">See App Features</a>
                 </div>
-                <div class="halal-meta-item">
-                  <i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> Certifiers differ in standards; a specific name matters more than a generic badge.
+              </div>
+            </div>
+          </div>
+
+          <!-- Source 2: Owner -->
+          <div class="col-xl-4 col-md-6">
+            <div class="causes-block h-100">
+              <div class="inner-block">
+                <div class="content-box">
+                  <div class="causes-card-header">
+                    <div class="card-icon-avatar"><i class="fa-solid fa-user-check"></i></div>
+                    <div class="tag">Owner Statement</div>
+                  </div>
+                  <div class="h4 title"><a href="#causes">The Owner Verified</a></div>
+                  <div class="text">The Muslim business owner explicitly states their food is halal and personally
+                    guarantees halal meats and kitchen practices, backed by supplier invoices and direct assurance. We
+                    label this clearly as an owner statement rather than an outside audit so you know the basis.</div>
+                  <div class="halal-meta-box">
+                    <div class="halal-meta-item">
+                      <i class="fa-solid fa-user-shield"></i><strong>What it tells you:</strong> The business explicitly
+                      states its food and sourcing are halal.
+                    </div>
+                    <div class="halal-meta-item">
+                      <i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> It is a direct
+                      statement, not an outside audit, so you judge the owner's word.
+                    </div>
+                  </div>
+                  <a class="btn-style-six" href="index.html#services">See App Features</a>
                 </div>
               </div>
-              <a class="btn-style-six" href="index.html#services">See App Features</a>
+            </div>
+          </div>
+
+          <!-- Source 3: Community -->
+          <div class="col-xl-4 col-md-6">
+            <div class="causes-block h-100">
+              <div class="inner-block">
+                <div class="content-box">
+                  <div class="causes-card-header">
+                    <div class="card-icon-avatar"><i class="fa-solid fa-users"></i></div>
+                    <div class="tag">Diner Reports</div>
+                  </div>
+                  <div class="h4 title"><a href="#causes">The Community Reported</a></div>
+                  <div class="text">Where no certificate or official owner statement exists, local diners and community
+                    members who eat there share verified dining reports on menu items, halal meat suppliers, and
+                    preparation. Provides crucial visibility for local favorites while maintaining transparency.</div>
+                  <div class="halal-meta-box">
+                    <div class="halal-meta-item">
+                      <i class="fa-solid fa-users"></i><strong>What it tells you:</strong> People who eat there
+                      regularly report it as halal.
+                    </div>
+                    <div class="halal-meta-item">
+                      <i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> Useful where no
+                      certificate exists, but only as strong as the reports behind it.
+                    </div>
+                  </div>
+                  <a class="btn-style-six" href="index.html#services">See App Features</a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
+    </section>
+    <!-- End How Halal Works Section -->
 
-      <!-- Source 2: Owner -->
-      <div class="col-xl-4 col-md-6">
-        <div class="causes-block h-100">
-          <div class="inner-block">
-            <div class="content-box">
-              <div class="causes-card-header">
-                <div class="card-icon-avatar"><i class="fa-solid fa-user-check"></i></div>
-                <div class="tag">Owner Statement</div>
-              </div>
-              <div class="h4 title"><a href="#causes">The Owner Verified</a></div>
-              <div class="text">The Muslim business owner explicitly states their food is halal and personally guarantees halal meats and kitchen practices, backed by supplier invoices and direct assurance. We label this clearly as an owner statement rather than an outside audit so you know the basis.</div>
-              <div class="halal-meta-box">
-                <div class="halal-meta-item">
-                  <i class="fa-solid fa-user-shield"></i><strong>What it tells you:</strong> The business explicitly states its food and sourcing are halal.
-                </div>
-                <div class="halal-meta-item">
-                  <i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> It is a direct statement, not an outside audit, so you judge the owner's word.
-                </div>
-              </div>
-              <a class="btn-style-six" href="index.html#services">See App Features</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Source 3: Community -->
-      <div class="col-xl-4 col-md-6">
-        <div class="causes-block h-100">
-          <div class="inner-block">
-            <div class="content-box">
-              <div class="causes-card-header">
-                <div class="card-icon-avatar"><i class="fa-solid fa-users"></i></div>
-                <div class="tag">Diner Reports</div>
-              </div>
-              <div class="h4 title"><a href="#causes">The Community Reported</a></div>
-              <div class="text">Where no certificate or official owner statement exists, local diners and community members who eat there share verified dining reports on menu items, halal meat suppliers, and preparation. Provides crucial visibility for local favorites while maintaining transparency.</div>
-              <div class="halal-meta-box">
-                <div class="halal-meta-item">
-                  <i class="fa-solid fa-users"></i><strong>What it tells you:</strong> People who eat there regularly report it as halal.
-                </div>
-                <div class="halal-meta-item">
-                  <i class="fa-solid fa-scale-balanced"></i><strong>What to weigh:</strong> Useful where no certificate exists, but only as strong as the reports behind it.
-                </div>
-              </div>
-              <a class="btn-style-six" href="index.html#services">See App Features</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End How Halal Works Section -->
-
-<!-- ==========================================================================
+    <!-- ==========================================================================
      MAIN FOOTER (.footer-one)
      ========================================================================== -->
-<div class="pb-90">
-  <footer class="footer-one">
-    <div class="container">
-      <!-- Top Editorial Multi-Column Grid -->
-      <div class="row g-4 g-lg-5 align-items-start footer-top-grid">
-        <!-- Brand & Connect Column -->
-        <div class="col-lg-4 col-md-12">
-          <a class="footer-brand-lockup" href="index.html" aria-label="Local Muslims home">
-            <img alt="Local Muslims Emblem" class="footer-brand-icon" src="images/mark-white.svg"/>
-            <span class="footer-brand-text"><span class="lm-local">Local</span> <span class="lm-muslims">Muslims</span></span>
-          </a>
-          <p class="footer-tagline">
-            Halal food you can verify, live masjid iqamah times, and Muslim-owned businesses, starting in Dallas–Fort Worth.
-          </p>
-          <span class="footer-social-label">Connect</span>
-          <div class="footer-social-row">
-            <a class="footer-social-btn" href="https://localmuslims.com/" target="_blank" rel="noopener noreferrer" aria-label="Official Website" title="localmuslims.com">
-              <i class="fa-solid fa-globe"></i>
-            </a>
-            <a class="footer-social-btn" href="mailto:hello@localmuslims.com" aria-label="Email Local Muslims" title="hello@localmuslims.com">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-            <a class="footer-social-btn" href="index.html#time" aria-label="Prayer and Iqamah Times" title="DFW Prayer &amp; Iqamah Times">
-              <i class="fa-solid fa-mosque"></i>
-            </a>
-            <a class="footer-social-btn" href="#notify-modal" data-lm-open-notify aria-label="Launch Notifications" title="Get Notified at Launch">
-              <i class="fa-solid fa-bell"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Navigation Column 1 -->
-        <div class="col-lg-2 col-md-4 col-6">
-          <h4 class="footer-col-heading">Explore</h4>
-          <ul class="footer-nav-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="#about">Why It Exists</a></li>
-            <li><a href="#causes">How Halal Works</a></li>
-            <li><a href="index.html#time">Prayer &amp; Iqamah</a></li>
-          </ul>
-        </div>
-
-        <!-- Navigation Column 2 -->
-        <div class="col-lg-2 col-md-4 col-6">
-          <h4 class="footer-col-heading">Platform</h4>
-          <ul class="footer-nav-list">
-            <li><a href="index.html#services">App Features</a></li>
-            <li><a href="index.html#highlights">Trip Highlights</a></li>
-            <li><a href="index.html#who-its-for">Who It's For</a></li>
-            <li><a href="index.html#faqs">FAQs</a></li>
-          </ul>
-        </div>
-
-        <!-- Highlighted Action & Contact Card -->
-        <div class="col-lg-4 col-md-8">
-          <div class="footer-action-card">
-            <div class="footer-action-eyebrow">Get Started in DFW</div>
-            <a class="footer-contact-email" href="mailto:hello@localmuslims.com">hello@localmuslims.com</a>
-            <div class="footer-contact-sub">Dallas–Fort Worth Metroplex • Free &amp; Zero Ads</div>
-            <div class="footer-quick-actions">
-              <a class="footer-quick-link" href="index.html#donation">
-                <i class="fa-solid fa-mosque"></i>
-                <span>List Your Masjid or Halal Business</span>
+    <div class="pb-90">
+      <footer class="footer-one">
+        <div class="container">
+          <!-- Top Editorial Multi-Column Grid -->
+          <div class="row g-4 g-lg-5 align-items-start footer-top-grid">
+            <!-- Brand & Connect Column -->
+            <div class="col-lg-4 col-md-12">
+              <a class="footer-brand-lockup" href="index.html" aria-label="Local Muslims home">
+                <img alt="Local Muslims Emblem" class="footer-brand-icon" src="images/mark-white.svg" />
+                <span class="footer-brand-text"><span class="lm-local">Local</span> <span
+                    class="lm-muslims">Muslims</span></span>
               </a>
-              <a class="footer-quick-link" href="privacy.html">
-                <i class="fa-solid fa-shield-halved"></i>
-                <span>Privacy by Design • No Accounts Required</span>
+              <p class="footer-tagline">
+                Halal food you can verify, live masjid iqamah times, and Muslim-owned businesses, starting in
+                Dallas–Fort Worth.
+              </p>
+              <span class="footer-social-label">Connect</span>
+              <div class="footer-social-row">
+                <a class="footer-social-btn" href="https://localmuslims.com/" target="_blank" rel="noopener noreferrer"
+                  aria-label="Official Website" title="localmuslims.com">
+                  <i class="fa-solid fa-globe"></i>
+                </a>
+                <a class="footer-social-btn" href="mailto:hello@localmuslims.com" aria-label="Email Local Muslims"
+                  title="hello@localmuslims.com">
+                  <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a class="footer-social-btn" href="index.html#time" aria-label="Prayer and Iqamah Times"
+                  title="DFW Prayer &amp; Iqamah Times">
+                  <i class="fa-solid fa-mosque"></i>
+                </a>
+                <a class="footer-social-btn" href="#notify-modal" data-lm-open-notify aria-label="Launch Notifications"
+                  title="Get Notified at Launch">
+                  <i class="fa-solid fa-bell"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Navigation Column 1 -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h4 class="footer-col-heading">Explore</h4>
+              <ul class="footer-nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">Why It Exists</a></li>
+                <li><a href="#causes">How Halal Works</a></li>
+                <li><a href="index.html#time">Prayer &amp; Iqamah</a></li>
+              </ul>
+            </div>
+
+            <!-- Navigation Column 2 -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h4 class="footer-col-heading">Platform</h4>
+              <ul class="footer-nav-list">
+                <li><a href="index.html#services">App Features</a></li>
+                <li><a href="index.html#highlights">Trip Highlights</a></li>
+                <li><a href="index.html#who-its-for">Who It's For</a></li>
+                <li><a href="index.html#faqs">FAQs</a></li>
+              </ul>
+            </div>
+
+            <!-- Highlighted Action & Contact Card -->
+            <div class="col-lg-4 col-md-8">
+              <div class="footer-action-card">
+                <div class="footer-action-eyebrow">Get Started in DFW</div>
+                <a class="footer-contact-email" href="mailto:hello@localmuslims.com">hello@localmuslims.com</a>
+                <div class="footer-contact-sub">Dallas–Fort Worth Metroplex • Free &amp; Zero Ads</div>
+                <div class="footer-quick-actions">
+                  <a class="footer-quick-link" href="index.html#donation">
+                    <i class="fa-solid fa-mosque"></i>
+                    <span>List Your Masjid or Halal Business</span>
+                  </a>
+                  <a class="footer-quick-link" href="privacy.html">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Privacy by Design • No Accounts Required</span>
+                  </a>
+                </div>
+                <a class="footer-lime-cta" href="#notify-modal" data-lm-open-notify>
+                  <i class="fa-solid fa-bell"></i>
+                  <span>Get Notified at Launch</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Divider & Meta Bar -->
+          <div class="footer-meta-bar">
+            <p class="footer-meta-left">
+              <strong>Local Muslims</strong>, Dallas–Fort Worth, Texas.
+            </p>
+            <div class="footer-meta-right">
+              <a href="privacy.html">Privacy</a>
+              <a href="#notify-modal" data-lm-open-notify>Contact</a>
+              <a class="footer-top-btn" href="#top" aria-label="Back to top" title="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
               </a>
             </div>
-            <a class="footer-lime-cta" href="#notify-modal" data-lm-open-notify>
-              <i class="fa-solid fa-bell"></i>
-              <span>Get Notified at Launch</span>
-            </a>
           </div>
         </div>
-      </div>
 
-      <!-- Divider & Meta Bar -->
-      <div class="footer-meta-bar">
-        <p class="footer-meta-left">
-          <strong>Local Muslims</strong>, Dallas–Fort Worth, Texas.
+        <!-- Giant Edge-to-Edge Watermark Brand Band -->
+        <div class="footer-watermark-band" aria-hidden="true">
+          <div class="footer-giant-wordmark">Local Muslims</div>
+        </div>
+
+        <!-- Bottom Copyright Strip -->
+        <div class="footer-bottom-copyright">
+          <div class="container">
+            <p>© 2026 All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <!-- End Main Footer -->
+
+  </div>
+  <!-- End Page Wrapper -->
+
+  <!-- Launch Notification Popup Modal -->
+  <div class="lm-notify-backdrop" id="lmNotifyModal" role="dialog" aria-modal="true"
+    aria-labelledby="lmNotifyModalTitle" aria-hidden="true">
+    <div class="lm-notify-dialog">
+      <div class="lm-notify-head">
+        <button class="lm-notify-close" id="lmNotifyClose" type="button" aria-label="Close notification form">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="lm-notify-badge"><i class="fa-solid fa-bell"></i> Launch Notification</div>
+        <h3 class="lm-notify-title" id="lmNotifyModalTitle">Be First to Know When We Launch in DFW</h3>
+        <p class="lm-notify-sub">Local Muslims is launching soon on iPhone, Android, and Web across Dallas–Fort Worth.
         </p>
-        <div class="footer-meta-right">
-          <a href="privacy.html">Privacy</a>
-          <a href="#notify-modal" data-lm-open-notify>Contact</a>
-          <a class="footer-top-btn" href="#top" aria-label="Back to top" title="Back to top">
-            <i class="fa-solid fa-arrow-up"></i>
-          </a>
-        </div>
       </div>
-    </div>
-
-    <!-- Giant Edge-to-Edge Watermark Brand Band -->
-    <div class="footer-watermark-band" aria-hidden="true">
-      <div class="footer-giant-wordmark">Local Muslims</div>
-    </div>
-
-    <!-- Bottom Copyright Strip -->
-    <div class="footer-bottom-copyright">
-      <div class="container">
-        <p>© 2026 All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-</div>
-<!-- End Main Footer -->
-
-</div>
-<!-- End Page Wrapper -->
-
-<!-- Launch Notification Popup Modal -->
-<div class="lm-notify-backdrop" id="lmNotifyModal" role="dialog" aria-modal="true" aria-labelledby="lmNotifyModalTitle" aria-hidden="true">
-  <div class="lm-notify-dialog">
-    <div class="lm-notify-head">
-      <button class="lm-notify-close" id="lmNotifyClose" type="button" aria-label="Close notification form">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div class="lm-notify-badge"><i class="fa-solid fa-bell"></i> Launch Notification</div>
-      <h3 class="lm-notify-title" id="lmNotifyModalTitle">Be First to Know When We Launch in DFW</h3>
-      <p class="lm-notify-sub">Local Muslims is launching soon on iPhone, Android, and Web across Dallas–Fort Worth.</p>
-    </div>
-    <div class="lm-notify-body">
-      <form id="notifyForm">
-        <div class="row g-3">
-          <div class="col-sm-6">
-            <label class="lm-notify-label" for="notifyName">Your Name</label>
-            <input class="lm-notify-input" id="notifyName" name="name" placeholder="Full name" required="" type="text"/>
-          </div>
-          <div class="col-sm-6">
-            <label class="lm-notify-label" for="notifyEmail">Your Email</label>
-            <input class="lm-notify-input" id="notifyEmail" name="email" placeholder="you@example.com" required="" type="email"/>
-          </div>
-          <div class="col-12">
-            <label class="lm-notify-label" for="notifyCity">Area in Dallas–Fort Worth</label>
-            <select class="lm-notify-select" id="notifyCity" name="city" required="">
-              <option value="">Select your city or neighborhood</option>
-              <option>Plano / Richardson</option>
-              <option>Irving / Las Colinas</option>
-              <option>Dallas</option>
-              <option>Frisco / McKinney / Allen</option>
-              <option>Arlington / Fort Worth</option>
-              <option>Carrollton / Lewisville</option>
-              <option>Other DFW Area / Traveler</option>
-            </select>
-          </div>
-          <div class="col-12">
-            <span class="lm-notify-label">What are you most excited to use?</span>
-            <div class="lm-notify-chips">
-              <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Halal Food" checked=""/><span>Verified Halal Food</span></label>
-              <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Iqamah Times"/><span>Home Masjid Iqamah</span></label>
-              <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Road Trips"/><span>Highway Prayer Planner</span></label>
-              <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Owner Listing"/><span>Masjid / Business Owner</span></label>
+      <div class="lm-notify-body">
+        <form id="notifyForm">
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="lm-notify-label" for="notifyName">Your Name</label>
+              <input class="lm-notify-input" id="notifyName" name="name" placeholder="Full name" required=""
+                type="text" />
+            </div>
+            <div class="col-sm-6">
+              <label class="lm-notify-label" for="notifyEmail">Your Email</label>
+              <input class="lm-notify-input" id="notifyEmail" name="email" placeholder="you@example.com" required=""
+                type="email" />
+            </div>
+            <div class="col-12">
+              <label class="lm-notify-label" for="notifyCity">Area in Dallas–Fort Worth</label>
+              <select class="lm-notify-select" id="notifyCity" name="city" required="">
+                <option value="">Select your city or neighborhood</option>
+                <option>Plano / Richardson</option>
+                <option>Irving / Las Colinas</option>
+                <option>Dallas</option>
+                <option>Frisco / McKinney / Allen</option>
+                <option>Arlington / Fort Worth</option>
+                <option>Carrollton / Lewisville</option>
+                <option>Other DFW Area / Traveler</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <span class="lm-notify-label">What are you most excited to use?</span>
+              <div class="lm-notify-chips">
+                <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Halal Food"
+                    checked="" /><span>Verified Halal Food</span></label>
+                <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Iqamah Times" /><span>Home
+                    Masjid Iqamah</span></label>
+                <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Road Trips" /><span>Highway
+                    Prayer Planner</span></label>
+                <label class="lm-notify-chip"><input type="checkbox" name="interest"
+                    value="Owner Listing" /><span>Masjid / Business Owner</span></label>
+              </div>
+            </div>
+            <div class="col-12">
+              <label class="lm-notify-label" for="notifyNote">Recommend a masjid or halal spot (optional)</label>
+              <textarea class="lm-notify-textarea" id="notifyNote" name="message" rows="2"
+                placeholder="e.g. masjid iqamah schedule or favorite halal restaurant"></textarea>
+            </div>
+            <div class="col-12 pt-1">
+              <button class="lm-notify-submit" type="submit">
+                <i class="fa-solid fa-bell"></i>
+                <span>Notify Me at Launch</span>
+              </button>
+              <p class="lm-notify-footnote">No spam, no selling of emails. Zero user tracking.</p>
             </div>
           </div>
-          <div class="col-12">
-            <label class="lm-notify-label" for="notifyNote">Recommend a masjid or halal spot (optional)</label>
-            <textarea class="lm-notify-textarea" id="notifyNote" name="message" rows="2" placeholder="e.g. masjid iqamah schedule or favorite halal restaurant"></textarea>
-          </div>
-          <div class="col-12 pt-1">
-            <button class="lm-notify-submit" type="submit">
-              <i class="fa-solid fa-bell"></i>
-              <span>Notify Me at Launch</span>
-            </button>
-            <p class="lm-notify-footnote">No spam, no selling of emails. Zero user tracking.</p>
-          </div>
+        </form>
+        <div class="lm-notify-success" id="lmNotifySuccess">
+          <div class="lm-notify-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+          <h4 style="font-size:28px;font-weight:700;color:var(--lm-ink);margin-bottom:8px;">JazakAllahu Khayran!</h4>
+          <p style="font-size:14.5px;color:var(--lm-muted);line-height:1.6;margin-bottom:20px;">You’re on the
+            Dallas–Fort Worth early access list. We’ll reach out as soon as Local Muslims goes live.</p>
+          <button class="lm-notify-submit" id="lmNotifyDone" type="button">Done</button>
         </div>
-      </form>
-      <div class="lm-notify-success" id="lmNotifySuccess">
-        <div class="lm-notify-success-icon"><i class="fa-solid fa-circle-check"></i></div>
-        <h4 style="font-size:28px;font-weight:700;color:var(--lm-ink);margin-bottom:8px;">JazakAllahu Khayran!</h4>
-        <p style="font-size:14.5px;color:var(--lm-muted);line-height:1.6;margin-bottom:20px;">You’re on the Dallas–Fort Worth early access list. We’ll reach out as soon as Local Muslims goes live.</p>
-        <button class="lm-notify-submit" id="lmNotifyDone" type="button">Done</button>
       </div>
     </div>
   </div>
-</div>
 
-<div id="lm-toast" role="status" aria-live="polite">
-  <i class="fa-solid fa-circle-check" style="color:var(--lm-lime);font-size:20px;"></i>
-  <span id="lm-toast-msg" style="font-size:14px;font-weight:500;">Thank you! Your submission has been received.</span>
-</div>
+  <div id="lm-toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check" style="color:var(--lm-lime);font-size:20px;"></i>
+    <span id="lm-toast-msg" style="font-size:14px;font-weight:500;">Thank you! Your submission has been received.</span>
+  </div>
 
-<script src="js/jquery.js"></script>
-<script src="js/popper.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/script.js"></script>
+  <script src="js/jquery.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/lm-forms.js"></script>
 
-<script>
-(function () {
-  "use strict";
+  <script>
+    (function () {
+      "use strict";
 
-  // Mobile Menu Toggle
-  var menuBtn = document.querySelector(".lm-menu-btn");
-  var siteNav = document.getElementById("lmSiteNav");
-  if (menuBtn && siteNav) {
-    menuBtn.addEventListener("click", function () {
-      var open = siteNav.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    });
-    siteNav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") {
-        siteNav.classList.remove("open");
-        menuBtn.setAttribute("aria-expanded", "false");
+      // Mobile Menu Toggle
+      var menuBtn = document.querySelector(".lm-menu-btn");
+      var siteNav = document.getElementById("lmSiteNav");
+      if (menuBtn && siteNav) {
+        menuBtn.addEventListener("click", function () {
+          var open = siteNav.classList.toggle("open");
+          menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        siteNav.addEventListener("click", function (e) {
+          if (e.target.tagName === "A") {
+            siteNav.classList.remove("open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          }
+        });
       }
-    });
-  }
 
-  // Launch Notification Modal
-  var notifyModal = document.getElementById("lmNotifyModal");
-  var notifyFormEl = document.getElementById("notifyForm");
-  var notifySuccessEl = document.getElementById("lmNotifySuccess");
-  var notifyNameInput = document.getElementById("notifyName");
+      // Launch Notification Modal
+      var notifyModal = document.getElementById("lmNotifyModal");
+      var notifyFormEl = document.getElementById("notifyForm");
+      var notifySuccessEl = document.getElementById("lmNotifySuccess");
+      var notifyNameInput = document.getElementById("notifyName");
 
-  function openNotifyModal() {
-    if (!notifyModal) return;
-    if (notifyFormEl) notifyFormEl.style.display = "block";
-    if (notifySuccessEl) notifySuccessEl.classList.remove("is-visible");
-    notifyModal.classList.add("is-open");
-    notifyModal.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-    if (siteNav && siteNav.classList.contains("open")) {
-      siteNav.classList.remove("open");
-      if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
-    }
-    setTimeout(function () {
-      if (notifyNameInput) notifyNameInput.focus();
-    }, 60);
-  }
-
-  function closeNotifyModal() {
-    if (!notifyModal) return;
-    notifyModal.classList.remove("is-open");
-    notifyModal.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-  }
-
-  document.addEventListener("click", function (e) {
-    var trigger = e.target.closest("[data-lm-open-notify], a[href='#notify-modal']");
-    if (trigger) {
-      e.preventDefault();
-      openNotifyModal();
-    }
-  });
-
-  if (notifyModal) {
-    var closeBtn = document.getElementById("lmNotifyClose");
-    var doneBtn = document.getElementById("lmNotifyDone");
-    if (closeBtn) closeBtn.addEventListener("click", closeNotifyModal);
-    if (doneBtn) doneBtn.addEventListener("click", closeNotifyModal);
-    notifyModal.addEventListener("click", function (e) {
-      if (e.target === notifyModal) closeNotifyModal();
-    });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && notifyModal.classList.contains("is-open")) {
-        closeNotifyModal();
+      function openNotifyModal() {
+        if (!notifyModal) return;
+        if (notifyFormEl) notifyFormEl.style.display = "block";
+        if (notifySuccessEl) notifySuccessEl.classList.remove("is-visible");
+        notifyModal.classList.add("is-open");
+        notifyModal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        if (siteNav && siteNav.classList.contains("open")) {
+          siteNav.classList.remove("open");
+          if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
+        }
+        setTimeout(function () {
+          if (notifyNameInput) notifyNameInput.focus();
+        }, 60);
       }
-    });
-  }
 
-  if (notifyFormEl) {
-    notifyFormEl.addEventListener("submit", function (e) {
-      e.preventDefault();
-      if (notifySuccessEl) {
-        notifyFormEl.style.display = "none";
-        notifySuccessEl.classList.add("is-visible");
+      function closeNotifyModal() {
+        if (!notifyModal) return;
+        notifyModal.classList.remove("is-open");
+        notifyModal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
       }
-      var toast = document.getElementById("lm-toast");
-      var toastMsg = document.getElementById("lm-toast-msg");
-      if (toast && toastMsg) {
-        toastMsg.textContent = "JazakAllahu Khayran! You're on the Dallas–Fort Worth early access list.";
-        toast.style.display = "flex";
-        setTimeout(function () { toast.style.display = "none"; }, 4500);
-      }
-      notifyFormEl.reset();
-    });
-  }
 
-  // Reading Progress Bar
-  var progressBar = document.getElementById("reading-progress");
-  function updateProgress() {
-    if (!progressBar) return;
-    var docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    var pct = docHeight > 0 ? Math.min(100, (window.scrollY / docHeight) * 100) : 0;
-    progressBar.style.width = pct + "%";
-  }
-  window.addEventListener("scroll", updateProgress, { passive: true });
-  updateProgress();
-
-  // Scroll Reveal Animations across About, How Halal Works & Footer
-  var revealTargets = document.querySelectorAll(".about-section .sec-title, .about-tab, .gap-card-box, .lm-halal-intro-card, .causes-block, .footer-top-grid > div, .footer-giant-wordmark");
-  if ("IntersectionObserver" in window && revealTargets.length && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
-    document.documentElement.classList.add("lm-anim-ready");
-    revealTargets.forEach(function (el, idx) {
-      el.setAttribute("data-lm-reveal", "");
-      if (el.classList.contains("gap-card-box") || el.classList.contains("causes-block") || el.parentElement.classList.contains("footer-top-grid")) {
-        el.style.setProperty("--lm-delay", ((idx % 4) * 80) + "ms");
-      }
-    });
-    var obs = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-revealed");
-          obs.unobserve(entry.target);
+      document.addEventListener("click", function (e) {
+        var trigger = e.target.closest("[data-lm-open-notify], a[href='#notify-modal']");
+        if (trigger) {
+          e.preventDefault();
+          openNotifyModal();
         }
       });
-    }, { threshold: 0.1, rootMargin: "0px 0px -30px 0px" });
-    revealTargets.forEach(function (el) { obs.observe(el); });
-  }
-})();
-</script>
+
+      if (notifyModal) {
+        var closeBtn = document.getElementById("lmNotifyClose");
+        var doneBtn = document.getElementById("lmNotifyDone");
+        if (closeBtn) closeBtn.addEventListener("click", closeNotifyModal);
+        if (doneBtn) doneBtn.addEventListener("click", closeNotifyModal);
+        notifyModal.addEventListener("click", function (e) {
+          if (e.target === notifyModal) closeNotifyModal();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && notifyModal.classList.contains("is-open")) {
+            closeNotifyModal();
+          }
+        });
+      }
+
+      // #notifyForm Pabbly webhook submission handled by shared js/lm-forms.js
+
+      // Reading Progress Bar
+      var progressBar = document.getElementById("reading-progress");
+      function updateProgress() {
+        if (!progressBar) return;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = docHeight > 0 ? Math.min(100, (window.scrollY / docHeight) * 100) : 0;
+        progressBar.style.width = pct + "%";
+      }
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+
+      // Scroll Reveal Animations across About, How Halal Works & Footer
+      var revealTargets = document.querySelectorAll(".about-section .sec-title, .about-tab, .gap-card-box, .lm-halal-intro-card, .causes-block, .footer-top-grid > div, .footer-giant-wordmark");
+      if ("IntersectionObserver" in window && revealTargets.length && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+        document.documentElement.classList.add("lm-anim-ready");
+        revealTargets.forEach(function (el, idx) {
+          el.setAttribute("data-lm-reveal", "");
+          if (el.classList.contains("gap-card-box") || el.classList.contains("causes-block") || el.parentElement.classList.contains("footer-top-grid")) {
+            el.style.setProperty("--lm-delay", ((idx % 4) * 80) + "ms");
+          }
+        });
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-revealed");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: "0px 0px -30px 0px" });
+        revealTargets.forEach(function (el) { obs.observe(el); });
+      }
+    })();
+  </script>
 </body>
+
 </html>

@@ -1,0 +1,830 @@
+/* ==========================================================================
+   LOCAL MUSLIMS - SITE-WIDE RESPONSIVE, SAFE-AREA, TOUCH & ACCESSIBILITY
+   Applies cleanly across index.html, about.html, and privacy.html
+   Breakpoints covered: 320, 360, 375, 390, 414, 430, 480, 768, 1024, 1280+
+   plus portrait and landscape mobile orientations.
+   ========================================================================== */
+
+:root {
+  --lm-safe-top: env(safe-area-inset-top, 0px);
+  --lm-safe-right: env(safe-area-inset-right, 0px);
+  --lm-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --lm-safe-left: env(safe-area-inset-left, 0px);
+}
+
+/* 1. Viewport Overflow & Safe-Area Container Discipline */
+html,
+body,
+.page-wrapper {
+  max-width: 100% !important;
+  overflow-x: clip !important;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+/* 2. Accessible Focus States */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+.acc-btn:focus-visible,
+.lm-who-panel:focus-visible {
+  outline: 2px solid var(--lm-forest);
+  outline-offset: 2px;
+}
+
+.lm-journey a:focus-visible,
+.lm-journey button:focus-visible,
+.footer-one a:focus-visible,
+.footer-one button:focus-visible,
+.lm-notify-head button:focus-visible,
+.lm-policy-contact-bar a:focus-visible {
+  outline-color: var(--lm-lime);
+}
+
+/* 3. Header, Navigation Drawer & Tablet Sizing (768px / 1024px) */
+.lm-site-header {
+  padding-left: var(--lm-safe-left);
+  padding-right: var(--lm-safe-right);
+}
+
+.lm-header-inner {
+  padding-inline: clamp(14px, 3.8vw, 28px);
+}
+
+.lm-brand-lockup {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.lm-menu-btn {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+
+/* Ensure nav links meet touch heights and never wrap on 1024px laptops/tablets */
+@media (min-width: 992px) and (max-width: 1160px) {
+  .lm-site-nav {
+    gap: 4px;
+  }
+  .lm-site-nav a {
+    font-size: 13px;
+    padding: 9px 10px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .lm-site-nav a.lm-nav-cta {
+    padding: 9px 14px;
+    margin-left: 4px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .lm-site-nav.open {
+    max-height: calc(100dvh - 74px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-left: max(20px, var(--lm-safe-left));
+    padding-right: max(20px, var(--lm-safe-right));
+    padding-bottom: calc(22px + var(--lm-safe-bottom));
+  }
+  .lm-site-nav a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  .lm-site-nav a.lm-nav-cta {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 359px) {
+  .lm-brand-lockup {
+    gap: 8px;
+  }
+  .lm-brand-lockup img {
+    height: 26px;
+  }
+  .lm-brand-lockup span {
+    font-size: 16.5px;
+  }
+}
+
+/* 4. Hero Scene Dots Touch Target Without Visual Bloat */
+.lm-dots {
+  right: max(8px, var(--lm-safe-right));
+  gap: 0;
+}
+
+.lm-dots button {
+  width: 32px;
+  height: 20px;
+  background: transparent !important;
+  opacity: 1 !important;
+  transform: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 992px) and (max-height: 780px) {
+  .lm-story.l,
+  .lm-story.r {
+    top: 46%;
+  }
+  .lm-scroll-hint {
+    bottom: 10px;
+  }
+}
+
+.lm-dots button::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffffff;
+  opacity: 0.34;
+  transition: opacity 0.3s ease, transform 0.3s ease, background 0.3s ease;
+}
+
+.lm-dots button.on::after {
+  opacity: 1;
+  background: var(--lm-lime);
+  transform: scale(1.55);
+}
+
+/* 5. Hero Responsive & Portrait / Landscape Mobile Ergonomics */
+@media (max-width: 991px) {
+  .lm-story.l,
+  .lm-story.r {
+    left: max(18px, var(--lm-safe-left));
+    right: max(48px, calc(44px + var(--lm-safe-right)));
+    bottom: calc(76px + var(--lm-safe-bottom));
+  }
+  .lm-scroll-hint {
+    bottom: calc(10px + var(--lm-safe-bottom));
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding-left: max(14px, var(--lm-safe-left));
+    padding-right: max(14px, var(--lm-safe-right));
+  }
+
+  .lm-journey-stage {
+    height: 100dvh;
+    min-height: 0;
+  }
+
+  .lm-story.l,
+  .lm-story.r {
+    left: max(16px, var(--lm-safe-left));
+    right: max(48px, calc(44px + var(--lm-safe-right)));
+    bottom: calc(74px + var(--lm-safe-bottom));
+  }
+
+  .lm-hero-btn-primary,
+  .lm-hero-btn-glass {
+    min-height: 44px;
+  }
+}
+
+/* Compact small-screen phones (320px width or <=640px height) */
+@media (max-width: 359px), (max-width: 767px) and (max-height: 640px) {
+  .lm-hero-clock {
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
+    gap: 7px;
+  }
+  .lm-story.l,
+  .lm-story.r {
+    bottom: calc(58px + var(--lm-safe-bottom));
+    right: max(46px, calc(42px + var(--lm-safe-right)));
+  }
+  .lm-story h1 {
+    font-size: clamp(1.7rem, 7.2vw, 2.25rem) !important;
+    margin-bottom: 8px !important;
+  }
+  .lm-story h2 {
+    font-size: clamp(1.52rem, 6.4vw, 1.95rem) !important;
+    margin-bottom: 8px !important;
+  }
+  .lm-story p {
+    font-size: 0.875rem !important;
+    line-height: 1.48 !important;
+  }
+  .lm-hero-actions {
+    margin-top: 12px;
+    gap: 8px;
+  }
+  .lm-hero-btn-primary,
+  .lm-hero-btn-glass {
+    padding: 10px 15px;
+    font-size: 13px;
+    min-height: 44px;
+  }
+  .lm-hero-trust {
+    margin-top: 10px;
+    font-size: 11.5px;
+    gap: 4px 12px;
+  }
+  .lm-scroll-hint {
+    bottom: 8px;
+    font-size: 10px;
+    gap: 4px;
+  }
+  .lm-scroll-hint i {
+    width: 16px;
+    height: 24px;
+  }
+}
+
+/* Mobile Landscape Orientation (e.g., 667x375, 844x390) */
+@media (max-height: 540px) {
+  .lm-site-header {
+    height: 58px;
+  }
+  .lm-site-nav.open {
+    top: 58px;
+    max-height: calc(100dvh - 58px);
+  }
+  .lm-journey-stage {
+    height: 100dvh;
+    min-height: 0;
+  }
+  .lm-prop {
+    display: none !important;
+  }
+  .lm-story.l,
+  .lm-story.r {
+    left: max(20px, var(--lm-safe-left));
+    right: max(56px, calc(48px + var(--lm-safe-right)));
+    top: auto;
+    bottom: calc(14px + var(--lm-safe-bottom));
+    max-width: 680px;
+    transform: translateY(12px);
+  }
+  .lm-story.l.on,
+  .lm-story.r.on {
+    transform: translateY(0);
+  }
+  .lm-hero-clock {
+    font-size: 10.5px;
+    margin-bottom: 5px;
+  }
+  .lm-story h1 {
+    font-size: clamp(1.45rem, 3.4vw, 2.05rem) !important;
+    margin-bottom: 5px !important;
+  }
+  .lm-story h2 {
+    font-size: clamp(1.35rem, 3vw, 1.9rem) !important;
+    margin-bottom: 5px !important;
+  }
+  .lm-story p {
+    font-size: 0.875rem !important;
+    line-height: 1.4 !important;
+    max-width: 42rem;
+  }
+  .lm-hero-actions {
+    margin-top: 9px;
+    gap: 8px;
+  }
+  .lm-hero-btn-primary,
+  .lm-hero-btn-glass {
+    padding: 8px 15px;
+    font-size: 13px;
+    min-height: 44px;
+  }
+  .lm-hero-trust {
+    margin-top: 7px;
+    font-size: 11.5px;
+    gap: 4px 12px;
+  }
+  .lm-scroll-hint {
+    display: none !important;
+  }
+  .lm-dots {
+    right: max(4px, var(--lm-safe-right));
+    gap: 0;
+  }
+  .lm-dots button {
+    width: 32px;
+    height: 20px;
+  }
+  .about-section,
+  .lm-privacy-hero {
+    padding-top: 86px !important;
+  }
+}
+
+/* 6. Prayer Controls & Scalloped Prayer Cards (#time) */
+.lm-loc-btn {
+  min-height: 44px;
+}
+
+.lm-method-select {
+  min-height: 44px;
+}
+
+@media (max-width: 767px) {
+  .lm-method-select {
+    font-size: 16px !important;
+    width: 100%;
+    max-width: 340px;
+  }
+  .lm-prayer-controls {
+    width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  .time-section .time-block {
+    max-width: 100% !important;
+    min-height: 98px !important;
+  }
+  .time-section .time-block .icon {
+    width: 56px;
+    margin-left: 18px;
+    margin-right: 6px;
+  }
+  .time-section .time-block .content {
+    padding: 12px 18px 12px 0;
+  }
+  .time-section .time-block .content .title {
+    font-size: 12px !important;
+    padding-left: 8px !important;
+  }
+  .time-section .time-block .content .title span,
+  .time-section .time-block .content .title b {
+    min-width: 46px;
+  }
+  .lm-salah-postures-labels {
+    padding: 7px 4% 8px;
+  }
+  .lm-salah-postures-labels span {
+    font-size: 9px;
+  }
+}
+
+/* 7. App Capabilities (#services), Highlights (#highlights) & Who It's For */
+.service-section,
+.service-section .outer-container {
+  overflow-x: clip !important;
+}
+
+.service-section .service-block .btn-more {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* App Capabilities Heading Gap + Mobile/Tablet Swipe Carousel (<= 991px) */
+.service-section .sec-title-flex .sec-title {
+  margin-bottom: 0 !important;
+}
+
+.service-section .sec-title-flex .sec-title .title {
+  margin-bottom: 0 !important;
+}
+
+.lm-services-carousel-nav {
+  display: none;
+}
+
+@media (max-width: 991px) {
+  .service-section .sec-title-flex {
+    margin-bottom: 24px !important;
+  }
+  .service-section .sec-title-flex .row {
+    --bs-gutter-y: 12px;
+  }
+  .service-section .sec-title-flex .text {
+    padding-bottom: 14px;
+    margin-bottom: 0;
+  }
+
+  #services .advance-wrap {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: visible !important;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 4px;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+    margin: 0 !important;
+    padding: 8px 4px 12px !important;
+    scrollbar-width: none;
+    cursor: grab;
+  }
+  #services .advance-wrap::-webkit-scrollbar {
+    display: none;
+  }
+  #services .advance-wrap.is-dragging {
+    scroll-snap-type: none;
+    cursor: grabbing;
+    user-select: none;
+  }
+  #services .advance-wrap > [class*="col-"] {
+    flex: 0 0 calc(50% - 8px);
+    max-width: calc(50% - 8px);
+    width: auto;
+    padding: 0 !important;
+    margin: 0 !important;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  #services .advance-wrap .service-block {
+    height: 100%;
+  }
+  #services .advance-wrap .service-block .inner-box {
+    min-height: 390px !important;
+  }
+
+  .lm-services-carousel-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 14px;
+  }
+  .lm-svc-dots {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    background: transparent;
+    border: none;
+    padding: 0;
+  }
+  .lm-svc-dots button {
+    width: 24px;
+    height: 44px;
+    min-width: 24px;
+    min-height: 44px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .lm-svc-dots button.is-active {
+    width: 32px;
+    min-width: 32px;
+  }
+  .lm-svc-dots button::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.36);
+    transition: width 240ms ease, background 240ms ease;
+  }
+  .lm-svc-dots button.is-active::after {
+    width: 22px;
+    background: var(--lm-lime);
+  }
+}
+
+@media (max-width: 767px) {
+  #services .advance-wrap {
+    gap: 14px;
+  }
+  #services .advance-wrap > [class*="col-"] {
+    flex: 0 0 clamp(256px, 74%, 304px);
+    max-width: clamp(256px, 74%, 304px);
+  }
+  #services .advance-wrap .service-block .inner-box {
+    min-height: 416px !important;
+    padding: 54px 22px 28px !important;
+  }
+}
+
+@media (max-width: 359px) {
+  #services .advance-wrap > [class*="col-"] {
+    flex: 0 0 250px;
+    max-width: 250px;
+  }
+  #services .advance-wrap .service-block .inner-box {
+    min-height: 392px !important;
+    padding: 46px 18px 24px !important;
+  }
+}
+
+.event-section {
+  overflow-x: clip !important;
+}
+
+.event-section .event-block .btn-style-three {
+  min-height: 44px;
+}
+
+@media (max-width: 359px) {
+  .service-section .service-block .inner-box {
+    min-height: 335px !important;
+    padding: 40px 16px 24px !important;
+  }
+  .service-section .service-block .inner-box .image-box .image {
+    width: 118px;
+    height: 118px;
+  }
+  .service-section .service-block .inner-box .image-box .image-bg {
+    width: 132px;
+    height: 132px;
+  }
+  .route-stops-timeline {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .event-section .event-block .inner-box .content-box {
+    padding: 6px 6px 6px !important;
+  }
+  .event-section .event-block .inner-box .content-box .btn-style-three {
+    width: 100%;
+    justify-content: center;
+  }
+  .lm-who-panel {
+    height: 76px;
+  }
+  .lm-who-panel.is-active {
+    height: auto;
+    min-height: 300px;
+  }
+  .lm-who-expanded {
+    padding: 18px;
+    gap: 18px;
+  }
+}
+
+/* 8. Guides, FAQs & Listing Form */
+.lm-guide-arrow {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  min-height: 46px;
+}
+
+.lm-guide-pill {
+  min-height: 46px;
+  padding: 6px 14px;
+}
+
+.lm-guide-heading a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+}
+
+.event-section .event-block .content-box .title a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 52px;
+  padding-block: 4px;
+}
+
+.faqs-section-home1 .accordion-box3 .acc-btn {
+  min-height: 54px;
+}
+
+@media (max-width: 575px) {
+  .faqs-section-home1 .accordion-box3 .acc-btn {
+    padding: 16px 48px 16px 16px !important;
+    font-size: clamp(15px, 4vw, 17px) !important;
+    line-height: 1.4 !important;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .faqs-section-home1 .accordion-box3 .acc-btn .number {
+    flex-shrink: 0;
+  }
+  .faqs-section-home1 .accordion-box3 .acc-btn .icon {
+    position: absolute;
+    right: 16px;
+    top: 18px;
+  }
+  .faqs-section-home1 .accordion-box3 .acc-content .content {
+    padding: 0 16px 18px !important;
+  }
+  .lm-donation-arch {
+    height: 200px;
+  }
+  .listing-form-select {
+    height: 52px;
+  }
+  .theme-btn.btn-style-one {
+    min-height: 50px;
+    padding: 14px 18px !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .lm-guide-surface {
+    padding: 18px;
+  }
+  .lm-guide-heading {
+    font-size: 21px;
+  }
+  .lm-guide-photo {
+    width: 54%;
+    height: 118px;
+  }
+}
+
+/* 9. About & Privacy Subpage Mobile Polish */
+.about-tab .nav-link,
+.causes-block .btn-style-six,
+.lm-policy-btn {
+  min-height: 45px;
+}
+
+.causes-block .h4.title a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+}
+
+@media (max-width: 575px) {
+  .about-tab .nav-link {
+    padding: 10px 18px !important;
+    font-size: 14px;
+  }
+  .about-block .inner-box {
+    text-align: left !important;
+  }
+  .lm-halal-intro-img {
+    min-height: 200px;
+    max-height: 240px;
+  }
+  .causes-block .inner-block {
+    padding: 24px 20px !important;
+  }
+  .causes-block .h4.title {
+    font-size: clamp(21px, 5.2vw, 25px);
+  }
+  .causes-block .btn-style-six {
+    width: 100%;
+  }
+  .lm-policy-card {
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+  .lm-policy-card h2 {
+    font-size: clamp(22px, 5.2vw, 26px);
+  }
+  .lm-policy-contact-bar {
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+  .lm-policy-contact-bar h3 {
+    font-size: 22px;
+  }
+  .lm-policy-contact-links {
+    width: 100%;
+  }
+  .lm-policy-btn {
+    width: 100%;
+    justify-content: center;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* 10. Modal & Toast Safe-Area & Touch Polish */
+.lm-notify-backdrop {
+  padding: max(14px, var(--lm-safe-top)) max(14px, var(--lm-safe-right)) max(14px, var(--lm-safe-bottom)) max(14px, var(--lm-safe-left));
+}
+
+.lm-notify-close {
+  width: 44px;
+  height: 44px;
+  top: 14px;
+  right: 14px;
+}
+
+.lm-notify-title {
+  padding-right: 44px;
+}
+
+.lm-notify-chip span {
+  min-height: 40px;
+  padding: 8px 14px;
+}
+
+.lm-notify-submit {
+  min-height: 48px;
+}
+
+@media (max-width: 767px) {
+  #lm-toast {
+    bottom: calc(16px + var(--lm-safe-bottom));
+  }
+}
+
+/* 11. Footer Touch Targets, Fluid Wordmark & Bottom Safe Area */
+.footer-brand-lockup {
+  min-height: 45px;
+}
+
+.footer-social-btn,
+.footer-top-btn {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.footer-nav-list,
+.footer-quick-actions {
+  gap: 2px;
+}
+
+.footer-nav-list li a,
+.footer-quick-link,
+.footer-meta-right a {
+  min-width: 64px;
+  min-height: 45px;
+  display: inline-flex;
+  align-items: center;
+  padding-block: 6px;
+}
+
+.footer-lime-cta {
+  min-height: 46px;
+}
+
+.footer-contact-email {
+  display: inline-flex;
+  align-items: center;
+  min-height: 45px;
+  font-size: clamp(16px, 4.2vw, 20px);
+  overflow-wrap: anywhere;
+}
+
+.footer-giant-wordmark {
+  font-size: clamp(2.35rem, 12.6vw, 12.8rem);
+}
+
+.footer-bottom-copyright {
+  padding-bottom: calc(16px + var(--lm-safe-bottom));
+}
+
+/* 12. Typography Wrapping Safeguards */
+.sec-title .title,
+.sec-title h1.title,
+.sec-title h2.title {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 480px) {
+  .sec-title .sub-title {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    justify-content: center;
+    line-height: 1.35;
+  }
+  .lm-guide-top-row,
+  .lm-guide-bottom-row {
+    gap: 10px;
+  }
+  .event-section .event-block .inner-box .content-box .title a {
+    min-height: 44px;
+  }
+}
+
+/* 13. Reduced-Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .lm-film img.lm-clip-img,
+  .lm-film .lm-clip-img-alt,
+  .lm-scroll-hint i::after,
+  .theme-btn.btn-style-one::after,
+  .live-pulse-dot,
+  .lm-hero-clock::before,
+  .marquee-group {
+    animation: none !important;
+  }
+  .service-section .service-block,
+  .lm-who-panel,
+  .lm-guide-card,
+  .causes-block .inner-block,
+  .gap-card-box,
+  .lm-privacy-summary-card {
+    transition: none !important;
+  }
+}
