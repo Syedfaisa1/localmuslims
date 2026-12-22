@@ -733,17 +733,54 @@ textarea:focus-visible,
   }
 }
 
-/* 11. Footer Touch Targets, Fluid Wordmark & Bottom Safe Area */
+/* 11. Footer Spacing, Touch Targets, Fluid Wordmark & Bottom Safe Area */
+.lm-footer-wrap,
+div.pb-90:has(> .footer-one) {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.footer-one {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.footer-one > .container,
+.footer-bottom-copyright > .container {
+  width: 100%;
+  max-width: 100%;
+  padding-left: clamp(20px, 5vw, 48px);
+  padding-right: clamp(20px, 5vw, 48px);
+}
+
+@media (min-width: 992px) {
+  .footer-one > .container,
+  .footer-bottom-copyright > .container {
+    padding-left: clamp(64px, 11.5vw, 220px);
+    padding-right: clamp(64px, 11.5vw, 220px);
+  }
+  .footer-action-card {
+    max-width: 460px;
+    margin-left: auto;
+  }
+}
+
 .footer-brand-lockup {
   min-height: 45px;
 }
 
 .footer-social-btn,
-.footer-top-btn {
+.footer-meta-right .footer-top-btn {
   width: 44px;
   height: 44px;
   min-width: 44px;
   min-height: 44px;
+  flex: 0 0 44px;
+  padding: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .footer-nav-list,
@@ -753,12 +790,19 @@ textarea:focus-visible,
 
 .footer-nav-list li a,
 .footer-quick-link,
-.footer-meta-right a {
+.footer-meta-right a:not(.footer-top-btn) {
   min-width: 64px;
   min-height: 45px;
   display: inline-flex;
   align-items: center;
   padding-block: 6px;
+}
+
+.footer-meta-right .footer-top-btn:hover,
+.footer-meta-right .footer-top-btn:focus-visible {
+  background: var(--lm-lime) !important;
+  border-color: var(--lm-lime) !important;
+  color: #072416 !important;
 }
 
 .footer-lime-cta {
@@ -773,8 +817,20 @@ textarea:focus-visible,
   overflow-wrap: anywhere;
 }
 
+.footer-watermark-band {
+  width: 100%;
+  padding: 16px clamp(12px, 2.5vw, 36px) 12px;
+}
+
 .footer-giant-wordmark {
-  font-size: clamp(2.35rem, 12.6vw, 12.8rem);
+  opacity: 1;
+  color: rgba(197, 225, 126, 0.22);
+  font-size: clamp(2.35rem, 13.4vw, 15.5rem);
+  line-height: 0.96;
+  background: linear-gradient(180deg, rgba(197, 225, 126, 0.3) 0%, rgba(255, 255, 255, 0.1) 75%, rgba(197, 225, 126, 0.03) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .footer-bottom-copyright {

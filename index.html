@@ -3484,8 +3484,10 @@
     /* ==========================================================================
    12. FOOTER (ZERO BROKEN IMAGES, EMERALD CALLIGRAPHY TEXTURE)
    ========================================================================== */
+    .lm-footer-wrap,
     .pb-90 {
       padding-bottom: 0 !important;
+      margin-bottom: 0 !important;
     }
 
     .footer-one {
@@ -3750,19 +3752,20 @@
       color: rgba(255, 255, 255, 0.72);
     }
 
-    .footer-meta-right a {
+    .footer-meta-right a:not(.footer-top-btn) {
       color: rgba(255, 255, 255, 0.8) !important;
       text-decoration: none !important;
       transition: color 180ms ease;
     }
 
-    .footer-meta-right a:hover {
+    .footer-meta-right a:not(.footer-top-btn):hover {
       color: var(--lm-lime) !important;
     }
 
     .footer-top-btn {
-      width: 34px;
-      height: 34px;
+      width: 44px;
+      height: 44px;
+      flex: 0 0 44px;
       border-radius: 50%;
       display: inline-flex;
       align-items: center;
@@ -3770,12 +3773,14 @@
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.16);
       color: var(--lm-lime) !important;
-      font-size: 13px;
-      transition: background 180ms ease, transform 180ms ease;
+      font-size: 14px;
+      text-decoration: none !important;
+      transition: background 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
     }
 
     .footer-top-btn:hover {
       background: var(--lm-lime);
+      border-color: var(--lm-lime);
       color: #072416 !important;
       transform: translateY(-2px);
     }
@@ -5308,7 +5313,7 @@
     <!-- ==========================================================================
      MAIN FOOTER (ZERO 404 IMAGES, CLEAN EMERALD GRADIENT)
      ========================================================================== -->
-    <div class="pb-90">
+    <div class="lm-footer-wrap">
       <footer class="footer-one">
         <div class="container">
           <!-- Top Editorial Multi-Column Grid -->
@@ -6315,6 +6320,9 @@
           // Universal Section Scroll-Reveal Animations (never leaves elements stuck hidden)
           if (!prefersReduced) {
             function revealSingle(selector, fromVars) {
+              var opts = Object.assign({}, fromVars || {});
+              var customStart = opts.start;
+              delete opts.start;
               document.querySelectorAll(selector).forEach(function (el) {
                 gsap.from(el, Object.assign({
                   y: 26,
@@ -6324,10 +6332,10 @@
                   clearProps: "transform,opacity",
                   scrollTrigger: {
                     trigger: el,
-                    start: "top 90%",
+                    start: customStart || "top 90%",
                     once: true
                   }
-                }, fromVars || {}));
+                }, opts));
               });
             }
 
@@ -6363,7 +6371,6 @@
             revealGroup(".faqs-section-home1 .accordion-box3", ".block", { y: 22, stagger: 0.07, duration: 0.62 });
             revealGroup(".blog-section .row", ".lm-guide-card", { y: 30, scale: 0.97, stagger: 0.1, duration: 0.72 });
             revealGroup(".footer-one .footer-top-grid", ":scope > div", { y: 22, stagger: 0.08, duration: 0.65 });
-            revealSingle(".footer-giant-wordmark", { y: 24, duration: 0.85, start: "top 95%" });
           }
 
           window.addEventListener("load", function () {

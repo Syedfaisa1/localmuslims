@@ -487,8 +487,10 @@
     /* ==========================================================================
    FOOTER (.footer-one - Exact Match to index.html, No Pattern)
    ========================================================================== */
+    .lm-footer-wrap,
     .pb-90 {
       padding-bottom: 0 !important;
+      margin-bottom: 0 !important;
       background-color: var(--lm-ivory);
     }
 
@@ -754,19 +756,20 @@
       color: rgba(255, 255, 255, 0.72);
     }
 
-    .footer-meta-right a {
+    .footer-meta-right a:not(.footer-top-btn) {
       color: rgba(255, 255, 255, 0.8) !important;
       text-decoration: none !important;
       transition: color 180ms ease;
     }
 
-    .footer-meta-right a:hover {
+    .footer-meta-right a:not(.footer-top-btn):hover {
       color: var(--lm-lime) !important;
     }
 
     .footer-top-btn {
-      width: 34px;
-      height: 34px;
+      width: 44px;
+      height: 44px;
+      flex: 0 0 44px;
       border-radius: 50%;
       display: inline-flex;
       align-items: center;
@@ -774,12 +777,14 @@
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.16);
       color: var(--lm-lime) !important;
-      font-size: 13px;
-      transition: background 180ms ease, transform 180ms ease;
+      font-size: 14px;
+      text-decoration: none !important;
+      transition: background 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease;
     }
 
     .footer-top-btn:hover {
       background: var(--lm-lime);
+      border-color: var(--lm-lime);
       color: #072416 !important;
       transform: translateY(-2px);
     }
@@ -1332,7 +1337,7 @@
     <!-- ==========================================================================
      MAIN FOOTER (.footer-one)
      ========================================================================== -->
-    <div class="pb-90">
+    <div class="lm-footer-wrap">
       <footer class="footer-one">
         <div class="container">
           <div class="row g-4 g-lg-5 align-items-start footer-top-grid">
@@ -1593,7 +1598,7 @@
       updateProgress();
 
       // Scroll Reveal Animations across Privacy Sections & Footer
-      var revealTargets = document.querySelectorAll(".lm-privacy-hero .sec-title, .lm-privacy-summary-card, .lm-policy-card, .lm-policy-contact-bar, .footer-top-grid > div, .footer-giant-wordmark");
+      var revealTargets = document.querySelectorAll(".lm-privacy-hero .sec-title, .lm-privacy-summary-card, .lm-policy-card, .lm-policy-contact-bar, .footer-top-grid > div");
       if ("IntersectionObserver" in window && revealTargets.length && !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
         document.documentElement.classList.add("lm-anim-ready");
         revealTargets.forEach(function (el, idx) {
