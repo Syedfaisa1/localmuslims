@@ -847,20 +847,20 @@
 
     .lm-hero-phone {
       position: relative;
-      width: clamp(248px, 21.5vw, 294px);
-      aspect-ratio: 9 / 18.8;
+      width: clamp(256px, 21.8vw, 298px);
+      aspect-ratio: 9 / 19;
       border-radius: 42px;
       background: linear-gradient(160deg, #274334 0%, #07170f 100%);
       padding: 9px;
-      box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.22), inset 0 0 0 4px #04100a;
+      box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.22), inset 0 0 0 4px #04100a, 0 28px 65px rgba(0, 0, 0, 0.45);
     }
 
     .lm-phone-float-badge {
       position: absolute;
       top: -12px;
       right: -12px;
-      width: 52px;
-      height: 52px;
+      width: 50px;
+      height: 50px;
       border-radius: 50%;
       background: var(--lm-lime);
       color: #072416;
@@ -878,80 +878,58 @@
       height: 100%;
       border-radius: 33px;
       overflow: hidden;
-      background: linear-gradient(180deg, #0b2d1c 0%, #071e12 100%);
+      background: #f5f6f2;
+      color: #102018;
       display: flex;
       flex-direction: column;
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     .lm-phone-island {
       position: absolute;
-      top: 9px;
+      top: 8px;
       left: 50%;
       transform: translateX(-50%);
-      width: 80px;
-      height: 19px;
+      width: 74px;
+      height: 18px;
       border-radius: 999px;
-      background: #020805;
-      z-index: 5;
+      background: #070b09;
+      z-index: 10;
     }
 
     .lm-phone-status {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 11px 18px 7px;
-      font-size: 10.5px;
+      padding: 9px 18px 4px;
+      font-size: 9.5px;
       font-weight: 700;
-      color: rgba(255, 255, 255, 0.88);
-    }
-
-    .lm-phone-app-head {
-      padding: 8px 15px 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .lm-phone-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 800;
-    }
-
-    .lm-phone-brand img {
-      width: 17px;
-      height: auto;
-    }
-
-    .lm-phone-city {
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--lm-lime);
-      background: rgba(197, 225, 126, 0.14);
-      padding: 2px 8px;
-      border-radius: 999px;
+      color: #14221a;
+      background: #ffffff;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 6;
     }
 
     .lm-phone-stage {
       position: relative;
       flex: 1;
-      padding: 12px;
+      min-height: 0;
+      overflow: hidden;
+      background: #f5f6f2;
     }
 
     .lm-phone-scene {
       position: absolute;
-      inset: 12px;
+      inset: 0;
       opacity: 0;
-      transform: translateY(10px);
+      transform: translateY(8px);
       pointer-events: none;
-      transition: opacity 0.4s ease, transform 0.4s ease;
+      transition: opacity 0.38s ease, transform 0.38s ease;
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      overflow: hidden;
+      background: #f5f6f2;
     }
 
     .lm-phone-scene.active {
@@ -960,111 +938,1264 @@
       pointer-events: auto;
     }
 
-    .lm-app-card {
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 15px;
-      padding: 11px 12px;
-    }
-
-    .lm-app-card.highlight {
-      background: rgba(197, 225, 126, 0.13);
-      border-color: rgba(197, 225, 126, 0.34);
-    }
-
-    .lm-app-eyebrow {
-      font-size: 9.5px;
+    /* Shared subpage top header inside phone */
+    .lm-scr-topbar {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 5px 12px 7px;
+      background: #ffffff;
+      border-bottom: 1px solid rgba(16, 40, 28, 0.06);
+      font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--lm-lime);
-      margin-bottom: 3px;
+      color: #102018;
+      flex-shrink: 0;
     }
 
-    .lm-app-h {
-      font-size: 13.5px;
+    .lm-scr-topbar i {
+      color: #0b4c32;
+      font-size: 11px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-topbar span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Scene 0: Home */
+    .lm-scr-home-sticky {
+      padding: 6px 11px 6px;
+      background: #f5f6f2;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex-shrink: 0;
+      border-bottom: 1px solid rgba(16, 40, 28, 0.04);
+      position: relative;
+      z-index: 3;
+    }
+
+    .lm-scr-home-body {
+      padding: 5px 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .lm-scr-home-body::-webkit-scrollbar {
+      display: none;
+    }
+
+    .lm-scr-home-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .lm-scr-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: #102018;
+      letter-spacing: -0.02em;
+    }
+
+    .lm-scr-logo img {
+      width: 18px;
+      height: auto;
+      display: block;
+    }
+
+    .lm-scr-logo b {
+      font-weight: 800;
+    }
+
+    .lm-scr-avatar {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #0c442c;
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      border: 1.5px solid #c9a24b;
+    }
+
+    .lm-scr-greeting {
+      line-height: 1.25;
+      margin-top: -2px;
+    }
+
+    .lm-scr-greeting div {
+      font-size: 8.5px;
+      color: #5c6860;
+      font-weight: 500;
+    }
+
+    .lm-scr-greeting span {
+      display: block;
+      font-size: 8.5px;
+      color: #116040;
+      font-weight: 600;
+    }
+
+    .lm-scr-loc-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .lm-scr-city {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #102018;
+      letter-spacing: -0.02em;
+    }
+
+    .lm-scr-city i:first-child {
+      color: #0b4c32;
+      font-size: 10px;
+    }
+
+    .lm-scr-city i:last-child {
+      color: #707d75;
+      font-size: 8px;
+      margin-left: 1px;
+    }
+
+    .lm-scr-near-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 8px;
+      font-weight: 700;
+      color: #0b4c32;
+      border: 1px solid rgba(11, 76, 50, 0.45);
+      background: #ffffff;
+      border-radius: 999px;
+      padding: 4px 8px;
+      white-space: nowrap;
+    }
+
+    .lm-scr-search {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid #e3e7e2;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 8.5px;
+      color: #7b867f;
+      box-shadow: 0 2px 6px rgba(10, 30, 18, 0.03);
+    }
+
+    .lm-scr-prayer-card {
+      background: #0d462e;
+      border-radius: 13px;
+      padding: 8px 10px;
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(13, 70, 46, 0.18);
+    }
+
+    .lm-scr-pc-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .lm-scr-pc-top {
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .lm-scr-pc-bot {
+      padding-top: 6px;
+    }
+
+    .lm-scr-pc-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .lm-scr-pc-left i {
+      color: #d7e58b;
+      font-size: 10px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-pc-title {
+      font-size: 10.2px;
       font-weight: 800;
       color: #ffffff;
-      margin-bottom: 4px;
-      line-height: 1.25;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
-    .lm-app-p {
-      font-size: 11px;
+    .lm-scr-pc-sub {
+      font-size: 7.4px;
       color: rgba(255, 255, 255, 0.78);
-      line-height: 1.4;
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lm-scr-pc-eta {
+      font-size: 8px;
+      font-weight: 700;
+      color: #d7e58b;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-pc-chev {
+      font-size: 7px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .lm-scr-cats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      text-align: center;
+    }
+
+    .lm-scr-cat-box {
+      background: #ffffff;
+      border: 1px solid #ebeee9;
+      border-radius: 11px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      color: #0f5638;
+      font-size: 13px;
+      box-shadow: 0 2px 5px rgba(10, 30, 18, 0.03);
+    }
+
+    .lm-scr-cat.muted .lm-scr-cat-box {
+      color: #556159;
+      opacity: 0.72;
+    }
+
+    .lm-scr-cat-lbl {
+      font-size: 7.4px;
+      font-weight: 700;
+      color: #16241c;
+      margin-top: 3px;
+      line-height: 1.15;
+    }
+
+    .lm-scr-cat.muted .lm-scr-cat-lbl {
+      color: #6b766f;
+      font-weight: 600;
+    }
+
+    .lm-scr-cat-soon {
+      font-size: 6.3px;
+      font-weight: 700;
+      color: #3f4a43;
+      line-height: 1.1;
+    }
+
+    .lm-scr-sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 1px;
+    }
+
+    .lm-scr-sec-head b {
+      font-size: 10.2px;
+      font-weight: 800;
+      color: #102018;
+      letter-spacing: -0.015em;
+    }
+
+    .lm-scr-sec-head span {
+      font-size: 8px;
+      font-weight: 700;
+      color: #0d5b3b;
+    }
+
+    .lm-scr-event-card {
+      background: #ffffff;
+      border: 1px solid #e7ebe5;
+      border-radius: 12px;
+      padding: 8px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      box-shadow: 0 2px 6px rgba(10, 30, 18, 0.03);
+    }
+
+    .lm-scr-ev-top {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .lm-scr-ev-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #e5f1ea;
+      color: #0e5a3b;
+      display: grid;
+      place-items: center;
+      font-size: 11px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-ev-eyebrow {
+      font-size: 7px;
+      font-weight: 700;
+      color: #0e5a3b;
+      line-height: 1.2;
+    }
+
+    .lm-scr-ev-name {
+      font-size: 9px;
+      font-weight: 800;
+      color: #102018;
+      line-height: 1.2;
+    }
+
+    .lm-scr-ev-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .lm-scr-ev-foot span {
+      font-size: 7.5px;
+      color: #4b574f;
+      font-weight: 500;
+    }
+
+    .lm-scr-view-btn {
+      font-size: 7.6px;
+      font-weight: 700;
+      color: #0b4c32;
+      background: #e4f0e8;
+      border-radius: 999px;
+      padding: 3px 9px;
+      white-space: nowrap;
+    }
+
+    /* Halal near Dallas horizontal cards */
+    .lm-scr-halal-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin: 0 -11px;
+      padding: 0 11px 2px;
+      scrollbar-width: none;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-halal-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .lm-scr-place-card {
+      flex: 0 0 156px;
+      background: #ffffff;
+      border: 1px solid #e6ebe4;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(10, 30, 18, 0.03);
+    }
+
+    .lm-scr-place-thumb {
+      position: relative;
+      height: 70px;
+      background: #f2e4d3;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .lm-scr-place-thumb svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.4;
+    }
+
+    .lm-scr-place-thumb .lm-scr-pt-ico {
+      position: relative;
+      z-index: 2;
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: #ffffff;
+      color: #b7632a;
+      display: grid;
+      place-items: center;
+      font-size: 11px;
+      box-shadow: 0 4px 10px rgba(20, 30, 22, 0.08);
+    }
+
+    .lm-scr-place-info {
+      padding: 7px 8px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .lm-scr-place-info b {
+      font-size: 8.6px;
+      font-weight: 800;
+      color: #102018;
+      line-height: 1.22;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lm-scr-place-info span {
+      font-size: 7.2px;
+      color: #65726a;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lm-scr-unver-pill {
+      display: inline-flex;
+      align-self: flex-start;
+      margin-top: 3px;
+      font-size: 6.7px;
+      font-weight: 700;
+      color: #4f5c54;
+      background: #eeefeb;
+      border-radius: 999px;
+      padding: 2px 7px;
+      white-space: nowrap;
+    }
+
+    /* Ramadan & Travel promo banners */
+    .lm-scr-promo {
+      border-radius: 13px;
+      padding: 9px 10px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-promo.navy {
+      background: #10203a;
+      color: #ffffff;
+    }
+
+    .lm-scr-promo.cream {
+      background: #f5eddc;
+      color: #102018;
+      border: 1px solid #ede2cb;
+    }
+
+    .lm-scr-promo-ico {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-promo.navy .lm-scr-promo-ico {
+      background: #1d3150;
+      color: #e4bf76;
+    }
+
+    .lm-scr-promo.cream .lm-scr-promo-ico {
+      background: #ffffff;
+      color: #8f5c24;
+      box-shadow: 0 2px 6px rgba(100, 70, 25, 0.08);
+    }
+
+    .lm-scr-promo-txt b {
+      display: block;
+      font-size: 9.2px;
+      font-weight: 800;
+      line-height: 1.22;
+      margin-bottom: 1px;
+    }
+
+    .lm-scr-promo-txt span {
+      display: block;
+      font-size: 7.2px;
+      line-height: 1.3;
+      opacity: 0.78;
+    }
+
+    /* Masjids near Dallas card */
+    .lm-scr-masjid-item {
+      background: #ffffff;
+      border: 1px solid #e6ebe4;
+      border-radius: 12px;
+      padding: 8px 9px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 2px 6px rgba(10, 30, 18, 0.03);
+      flex-shrink: 0;
+    }
+
+    .lm-scr-mi-ico {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: #e5f1ea;
+      color: #0e5336;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-mi-txt {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .lm-scr-mi-txt b {
+      display: block;
+      font-size: 8.6px;
+      font-weight: 800;
+      color: #102018;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lm-scr-mi-txt span {
+      display: block;
+      font-size: 7px;
+      color: #5e6b62;
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lm-scr-mi-chev {
+      color: #77837b;
+      font-size: 8.5px;
+      flex-shrink: 0;
+    }
+
+    /* Scene 1: Halal Restaurant Detail */
+    .lm-scr-hero-banner {
+      position: relative;
+      height: 108px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-hero-banner.peach {
+      background: #f2e4d3;
+    }
+
+    .lm-scr-hero-banner.mint {
+      margin: 7px 11px 0;
+      border-radius: 12px;
+      height: 92px;
+      background: #dce9e1;
+    }
+
+    .lm-scr-banner-wm {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.38;
+      pointer-events: none;
+    }
+
+    .lm-scr-banner-icon {
+      position: relative;
+      z-index: 2;
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      background: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+      box-shadow: 0 6px 16px rgba(20, 30, 22, 0.08);
+    }
+
+    .lm-scr-hero-banner.peach .lm-scr-banner-icon {
+      color: #b7632a;
+    }
+
+    .lm-scr-hero-banner.mint .lm-scr-banner-icon {
+      color: #0e5336;
+    }
+
+    .lm-scr-detail-body {
+      padding: 10px 12px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      min-height: 0;
+      background: #ffffff;
+    }
+
+    .lm-scr-detail-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #101e17;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
       margin: 0;
     }
 
-    .lm-app-pill-row {
+    .lm-scr-save-row {
       display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-top: 7px;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: nowrap;
     }
 
-    .lm-app-pill {
-      font-size: 9.5px;
-      font-weight: 700;
-      padding: 3px 8px;
+    .lm-scr-pill-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid #0e5638;
+      color: #0e5638;
+      background: #ffffff;
       border-radius: 999px;
-      background: var(--lm-lime);
-      color: #072416;
+      padding: 4px 10px;
+      font-size: 8.2px;
+      font-weight: 700;
+      white-space: nowrap;
     }
 
-    .lm-app-pill.dark {
-      background: rgba(255, 255, 255, 0.12);
+    .lm-scr-pill-solid {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid #0e5638;
       color: #ffffff;
+      background: #0e5638;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 8.2px;
+      font-weight: 700;
+      white-space: nowrap;
     }
 
-    .lm-app-prayer-list {
+    .lm-scr-meta {
+      font-size: 8px;
+      line-height: 1.38;
+      color: #606c64;
+    }
+
+    .lm-scr-meta b {
+      display: block;
+      font-weight: 600;
+      color: #4f5c54;
+    }
+
+    .lm-scr-rate {
+      border-top: 1px solid #f0f2ee;
+      padding-top: 6px;
+    }
+
+    .lm-scr-rate-lbl {
+      font-size: 7.4px;
+      color: #707c74;
+      margin-bottom: 4px;
+    }
+
+    .lm-scr-stars {
+      display: flex;
+      gap: 9px;
+      font-size: 13px;
+      color: #5f6c64;
+      margin-bottom: 5px;
+    }
+
+    .lm-scr-stars .is-filled {
+      color: #d49b27;
+    }
+
+    .lm-scr-link {
+      font-size: 8.3px;
+      font-weight: 700;
+      color: #0f5c3c;
+    }
+
+    .lm-scr-actions-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin-top: 1px;
+    }
+
+    .lm-scr-act-btn {
+      background: #ffffff;
+      border: 1px solid #e4e8e3;
+      border-radius: 10px;
+      padding: 7px 6px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 7.8px;
+      font-weight: 700;
+      color: #16241c;
+    }
+
+    .lm-scr-act-btn i {
+      font-size: 10px;
+      color: #0f5c3c;
+    }
+
+    .lm-scr-halal-card {
+      background: #f9faf8;
+      border: 1px solid #e6ebe4;
+      border-radius: 13px;
+      padding: 9px 10px;
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .lm-scr-halal-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+
+    .lm-scr-halal-ico {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background: #eeefeb;
+      color: #3f4b43;
+      display: grid;
+      place-items: center;
+      font-size: 10px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-halal-head b {
+      display: block;
+      font-size: 8.4px;
+      font-weight: 800;
+      color: #14221a;
+      line-height: 1.25;
+    }
+
+    .lm-scr-halal-head span {
+      display: block;
+      font-size: 7.3px;
+      color: #65726a;
+    }
+
+    .lm-scr-halal-note {
+      font-size: 7.1px;
+      line-height: 1.38;
+      color: #5c6860;
+      margin: 0;
+    }
+
+    .lm-scr-cta-full {
+      background: #0d4b31;
+      color: #ffffff;
+      border-radius: 999px;
+      padding: 7px 10px;
+      text-align: center;
+      font-size: 8.5px;
+      font-weight: 700;
+    }
+
+    /* Scene 2: Masjid & Iqamah */
+    .lm-scr-masjid-body {
+      padding: 8px 11px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      min-height: 0;
+      background: #f5f6f2;
+    }
+
+    .lm-scr-today-card {
+      background: #ffffff;
+      border: 1px solid #e6ebe4;
+      border-radius: 13px;
+      padding: 9px 10px;
       display: flex;
       flex-direction: column;
       gap: 5px;
-      margin-top: 4px;
+      box-shadow: 0 2px 8px rgba(10, 30, 18, 0.03);
+      margin-top: 2px;
+    }
+
+    .lm-scr-today-title {
+      font-size: 11px;
+      font-weight: 800;
+      color: #102018;
+      line-height: 1.15;
+    }
+
+    .lm-scr-today-sub {
+      font-size: 7.3px;
+      font-weight: 700;
+      color: #a66f24;
+      margin-top: -3px;
+    }
+
+    .lm-scr-prayer-table {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lm-scr-pt-head,
+    .lm-app-prayer-row {
+      display: grid;
+      grid-template-columns: 1fr auto 52px;
+      align-items: center;
+      gap: 6px;
+      font-size: 8.2px;
+      padding: 4.5px 0;
+      border-bottom: 1px solid #f0f2ee;
+    }
+
+    .lm-scr-pt-head {
+      font-size: 7.4px;
+      font-weight: 600;
+      color: #77837b;
+      padding-top: 2px;
+    }
+
+    .lm-scr-pt-head span:last-child,
+    .lm-app-prayer-row .lm-pt-iqamah {
+      text-align: right;
     }
 
     .lm-app-prayer-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 11px;
-      color: rgba(255, 255, 255, 0.85);
-      padding: 4px 8px;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.04);
+      color: #14221a;
+      font-weight: 700;
+      background: transparent;
+      border-radius: 0;
+    }
+
+    .lm-app-prayer-row .lm-pt-adhan {
+      color: #5c6961;
+      font-weight: 600;
+      font-size: 8px;
+      white-space: nowrap;
+    }
+
+    .lm-app-prayer-row .lm-pt-next {
+      color: #0e633f;
+      font-weight: 800;
+      margin-right: 4px;
+      font-size: 7.5px;
+    }
+
+    .lm-app-prayer-row .lm-pt-iqamah {
+      color: #102018;
+      font-weight: 800;
+      white-space: nowrap;
     }
 
     .lm-app-prayer-row.now {
-      background: rgba(197, 225, 126, 0.2);
-      color: var(--lm-lime);
+      background: rgba(14, 99, 63, 0.06);
+      margin: 0 -4px;
+      padding: 4.5px 4px;
+      border-radius: 6px;
+      border-bottom-color: transparent;
+    }
+
+    .lm-scr-source {
+      font-size: 7.2px;
+      color: #6b7870;
+      padding-top: 2px;
+    }
+
+    .lm-scr-source b {
+      color: #0e5a3b;
       font-weight: 700;
     }
 
+    .lm-scr-jummah-box {
+      background: #e5f1ea;
+      border-radius: 10px;
+      padding: 7px 9px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 2px;
+    }
+
+    .lm-scr-jummah-box i {
+      color: #0e5a3b;
+      font-size: 10px;
+    }
+
+    .lm-scr-jummah-box b {
+      display: block;
+      font-size: 8px;
+      font-weight: 800;
+      color: #0d452d;
+      line-height: 1.2;
+    }
+
+    .lm-scr-jummah-box span {
+      display: block;
+      font-size: 7.4px;
+      color: #3d5e4d;
+      font-weight: 600;
+    }
+
+    /* Scene 3: Trip Planner */
+    .lm-scr-trip-body {
+      padding: 6px 10px 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      min-height: 0;
+      background: #f5f6f2;
+      overflow: hidden;
+    }
+
+    .lm-scr-navy-panel {
+      background: #10203a;
+      border-radius: 14px;
+      padding: 7px 9px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      color: #ffffff;
+    }
+
+    .lm-scr-stop-sep {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 7px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .lm-scr-stop-sep::before,
+    .lm-scr-stop-sep::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .lm-scr-ticket {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.48fr 0.92fr;
+      border-radius: 11px;
+      overflow: hidden;
+    }
+
+    .lm-scr-ticket.light {
+      background: #f7f8f5;
+      color: #102018;
+    }
+
+    .lm-scr-ticket.dark {
+      background: #1b2f50;
+      color: #ffffff;
+    }
+
+    .lm-scr-ticket-l {
+      padding: 8px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .lm-scr-ticket-r {
+      position: relative;
+      padding: 8px 8px 8px 10px;
+      border-left: 1.5px dashed rgba(16, 32, 58, 0.25);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .lm-scr-ticket.dark .lm-scr-ticket-r {
+      border-left-color: rgba(255, 255, 255, 0.18);
+      border-left-style: solid;
+    }
+
+    .lm-scr-ticket.light .lm-scr-ticket-r::before,
+    .lm-scr-ticket.light .lm-scr-ticket-r::after {
+      content: "";
+      position: absolute;
+      left: -5px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #10203a;
+    }
+
+    .lm-scr-ticket.light .lm-scr-ticket-r::before {
+      top: -5px;
+    }
+
+    .lm-scr-ticket.light .lm-scr-ticket-r::after {
+      bottom: -5px;
+    }
+
+    .lm-scr-tk-eye {
+      font-size: 6.4px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0e633f;
+    }
+
+    .lm-scr-ticket.dark .lm-scr-tk-eye {
+      color: #eba88c;
+    }
+
+    .lm-scr-tk-big {
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .lm-scr-tk-name {
+      font-size: 7.8px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .lm-scr-tk-sub {
+      font-size: 6.8px;
+      opacity: 0.68;
+      line-height: 1.25;
+    }
+
+    .lm-scr-tk-stat span {
+      display: block;
+      font-size: 5.8px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      opacity: 0.58;
+      line-height: 1.1;
+    }
+
+    .lm-scr-tk-stat b {
+      display: block;
+      font-size: 8.5px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .lm-scr-map-card {
+      position: relative;
+      height: 148px;
+      border-radius: 13px;
+      overflow: hidden;
+      background: #e8f1e4;
+      border: 1px solid #d9e4d5;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-map-card svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .lm-scr-qibla-fab {
+      position: absolute;
+      top: 7px;
+      right: 7px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 4px 10px rgba(10, 30, 18, 0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #0e5a3b;
+      font-size: 9px;
+      line-height: 1;
+      gap: 1px;
+    }
+
+    .lm-scr-qibla-fab span {
+      font-size: 6.2px;
+      font-weight: 800;
+      color: #16241c;
+    }
+
+    .lm-scr-osm {
+      position: absolute;
+      right: 5px;
+      bottom: 4px;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 1px 4px;
+      border-radius: 3px;
+      font-size: 5.8px;
+      color: #3e4d44;
+      font-weight: 600;
+    }
+
+    .lm-scr-trip-sum {
+      line-height: 1.2;
+      padding: 0 2px;
+    }
+
+    .lm-scr-trip-sum b {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      color: #102018;
+      letter-spacing: -0.02em;
+    }
+
+    .lm-scr-trip-sum span {
+      font-size: 7.4px;
+      color: #6b776f;
+    }
+
+    .lm-scr-trip-mini-row {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 6px;
+    }
+
+    .lm-scr-trip-mini {
+      background: #ffffff;
+      border: 1px solid #e6ebe4;
+      border-radius: 9px;
+      padding: 5px 7px;
+      overflow: hidden;
+    }
+
+    .lm-scr-trip-mini span {
+      display: block;
+      font-size: 6.5px;
+      font-weight: 700;
+      color: #0e633f;
+    }
+
+    .lm-scr-trip-mini.food span {
+      color: #b45d36;
+    }
+
+    .lm-scr-trip-mini b {
+      display: block;
+      font-size: 7.6px;
+      font-weight: 800;
+      color: #102018;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Clean Light App Bottom Navigation Bar matching the screenshots */
     .lm-phone-tabs {
-      padding: 9px 12px 14px;
+      padding: 5px 8px 9px;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 5px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(4, 15, 9, 0.65);
+      gap: 2px;
+      border-top: 1px solid rgba(16, 40, 28, 0.08);
+      background: #ffffff;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .lm-phone-tabs::after {
+      content: "";
+      position: absolute;
+      bottom: 3px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 78px;
+      height: 3px;
+      border-radius: 999px;
+      background: rgba(16, 32, 24, 0.25);
     }
 
     .lm-phone-tab {
       border: none;
-      background: rgba(255, 255, 255, 0.08);
-      color: rgba(255, 255, 255, 0.74);
-      font-size: 10px;
+      background: transparent;
+      color: #4f5c54;
+      font-size: 7.6px;
       font-weight: 700;
-      padding: 6px 2px;
-      border-radius: 9px;
+      padding: 2px 2px 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
       cursor: pointer;
+      transition: color 180ms ease;
+    }
+
+    .lm-phone-tab-ico {
+      width: 34px;
+      height: 20px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      font-size: 10px;
       transition: background 200ms ease, color 200ms ease;
     }
 
     .lm-phone-tab.active {
-      background: var(--lm-lime);
-      color: #072416;
+      color: #0b462e;
+    }
+
+    .lm-phone-tab.active .lm-phone-tab-ico {
+      background: #0b462e;
+      color: #ffffff;
     }
 
     /* Right-edge scene dots + bottom scroll hint (LvlUpKids style) */
@@ -4258,96 +5389,401 @@
               <div class="lm-phone-island"></div>
               <div class="lm-phone-status">
                 <span>9:41</span>
-                <span><i class="fa-solid fa-signal me-1"></i><i class="fa-solid fa-battery-full"></i></span>
-              </div>
-              <div class="lm-phone-app-head">
-                <div class="lm-phone-brand">
-                  <img alt="" src="images/mark-white.svg" />
-                  <span>Local Muslims</span>
-                </div>
-                <span class="lm-phone-city">DFW</span>
+                <span><i class="fa-solid fa-signal me-1"></i><i class="fa-solid fa-wifi me-1"></i><i class="fa-solid fa-battery-full"></i></span>
               </div>
 
               <div class="lm-phone-stage">
-                <!-- Screen 0: Overview -->
+                <!-- Screen 0: Home (full scrollable feed matching screenshots 1 & 5) -->
                 <div class="lm-phone-scene active" data-scene="0">
-                  <div class="lm-app-card highlight">
-                    <div class="lm-app-eyebrow">Dallas–Fort Worth</div>
-                    <div class="lm-app-h">60+ Masjids &amp; Verified Halal</div>
-                    <p class="lm-app-p">One free app built for halal transparency, daily iqamah, and prayer-aware
-                      drives.</p>
-                    <div class="lm-app-pill-row">
-                      <span class="lm-app-pill">Zero Tracking</span>
-                      <span class="lm-app-pill dark">No Account</span>
+                  <div class="lm-scr-home-sticky">
+                    <div class="lm-scr-home-head">
+                      <div class="lm-scr-logo">
+                        <img alt="" src="images/mark-green.svg" />
+                        <span>Local <b>Muslims</b></span>
+                      </div>
+                      <div class="lm-scr-avatar">S</div>
+                    </div>
+                    <div class="lm-scr-greeting">
+                      <div>Assalamu alaikum</div>
+                      <span>14 Rajab 1448 · Umm al-Qura</span>
                     </div>
                   </div>
-                  <div class="lm-app-card">
-                    <div class="lm-app-eyebrow">Near You Today</div>
-                    <p class="lm-app-p">• Verified Halal Dining<br />• Live Masjid Iqamah<br />• Highway Prayer Stops
-                    </p>
+
+                  <div class="lm-scr-home-body">
+                    <div class="lm-scr-loc-row">
+                      <div class="lm-scr-city">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Dallas, TX</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                      </div>
+                      <span class="lm-scr-near-pill"><i class="fa-solid fa-location-crosshairs"></i> Near me</span>
+                    </div>
+
+                    <div class="lm-scr-search">
+                      <i class="fa-solid fa-magnifying-glass"></i>
+                      <span>Halal food, masjids, businesses...</span>
+                    </div>
+
+                    <div class="lm-scr-prayer-card">
+                      <div class="lm-scr-pc-row lm-scr-pc-top">
+                        <div class="lm-scr-pc-left">
+                          <i class="fa-regular fa-clock"></i>
+                          <div class="lm-scr-pc-title" id="lmPhoneNextPrayer">Fajr 6:12 AM</div>
+                        </div>
+                        <div class="lm-scr-pc-eta">
+                          <span id="lmPhoneNextEta">in 5 hr 5 min</span>
+                          <i class="fa-solid fa-chevron-right lm-scr-pc-chev"></i>
+                        </div>
+                      </div>
+                      <div class="lm-scr-pc-row lm-scr-pc-bot">
+                        <div class="lm-scr-pc-left">
+                          <i class="fa-solid fa-mosque"></i>
+                          <div>
+                            <div class="lm-scr-pc-title">Ek minar masjid</div>
+                            <div class="lm-scr-pc-sub">Your masjid · iqamah times live</div>
+                          </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right lm-scr-pc-chev"></i>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-cats">
+                      <div class="lm-scr-cat">
+                        <div class="lm-scr-cat-box"><i class="fa-solid fa-utensils"></i></div>
+                        <div class="lm-scr-cat-lbl">Halal food</div>
+                      </div>
+                      <div class="lm-scr-cat">
+                        <div class="lm-scr-cat-box"><i class="fa-solid fa-mosque"></i></div>
+                        <div class="lm-scr-cat-lbl">Masjids</div>
+                      </div>
+                      <div class="lm-scr-cat">
+                        <div class="lm-scr-cat-box"><i class="fa-solid fa-store"></i></div>
+                        <div class="lm-scr-cat-lbl">Businesses</div>
+                      </div>
+                      <div class="lm-scr-cat muted">
+                        <div class="lm-scr-cat-box"><i class="fa-regular fa-calendar"></i></div>
+                        <div class="lm-scr-cat-lbl">Events</div>
+                        <div class="lm-scr-cat-soon">Coming soon</div>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-sec-head">
+                      <b>Happening nearby</b>
+                      <span>See all</span>
+                    </div>
+
+                    <div class="lm-scr-event-card">
+                      <div class="lm-scr-ev-top">
+                        <div class="lm-scr-ev-icon"><i class="fa-solid fa-mosque"></i></div>
+                        <div>
+                          <div class="lm-scr-ev-eyebrow">Jummah · Automatic</div>
+                          <div class="lm-scr-ev-name">Masjid Al-Furqan WCIC</div>
+                        </div>
+                      </div>
+                      <div class="lm-scr-ev-foot">
+                        <span>Jummah at 1:00 PM and 2:15 PM.</span>
+                        <span class="lm-scr-view-btn">View</span>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-sec-head">
+                      <b>Halal near Dallas</b>
+                      <span>See all</span>
+                    </div>
+
+                    <div class="lm-scr-halal-scroll">
+                      <div class="lm-scr-place-card">
+                        <div class="lm-scr-place-thumb">
+                          <svg viewBox="0 0 180 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                            <path d="M95 -10 L132 12 L132 88 L116 88 L116 20 L95 8 Z M132 12 L169 -10 L169 8 L148 20 L148 88 L132 88 Z" fill="#dfc7ad"/>
+                          </svg>
+                          <div class="lm-scr-pt-ico"><i class="fa-solid fa-utensils"></i></div>
+                        </div>
+                        <div class="lm-scr-place-info">
+                          <b>Fork In The Road Halal Food</b>
+                          <span>Pop Up · Powder Springs</span>
+                          <span class="lm-scr-unver-pill">Unverified · help verify</span>
+                        </div>
+                      </div>
+
+                      <div class="lm-scr-place-card">
+                        <div class="lm-scr-place-thumb">
+                          <svg viewBox="0 0 180 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                            <path d="M95 -10 L132 12 L132 88 L116 88 L116 20 L95 8 Z M132 12 L169 -10 L169 8 L148 20 L148 88 L132 88 Z" fill="#dfc7ad"/>
+                          </svg>
+                          <div class="lm-scr-pt-ico"><i class="fa-solid fa-utensils"></i></div>
+                        </div>
+                        <div class="lm-scr-place-info">
+                          <b>Grey Bird Cafe</b>
+                          <span>Restaurant · Douglasville</span>
+                          <span class="lm-scr-unver-pill">Unverified · help verify</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-promo navy">
+                      <div class="lm-scr-promo-ico"><i class="fa-solid fa-mosque"></i></div>
+                      <div class="lm-scr-promo-txt">
+                        <b>Ramadan 1448 is coming</b>
+                        <span>Expected around Feb 8. Suhoor and iftar times for all 30 days.</span>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-promo cream">
+                      <div class="lm-scr-promo-ico"><i class="fa-solid fa-route"></i></div>
+                      <div class="lm-scr-promo-txt">
+                        <b>Traveling this weekend?</b>
+                        <span>Plan where to pray, eat and stay along the way.</span>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-sec-head">
+                      <b>Masjids near Dallas</b>
+                      <span>All 81</span>
+                    </div>
+
+                    <div class="lm-scr-masjid-item">
+                      <div class="lm-scr-mi-ico"><i class="fa-solid fa-mosque"></i></div>
+                      <div class="lm-scr-mi-txt">
+                        <b>Islamic Center of Paulding County</b>
+                        <span>481 Butler Industrial Dr, Dallas, GA 30132</span>
+                        <span>Iqamah times not posted yet</span>
+                      </div>
+                      <i class="fa-solid fa-chevron-right lm-scr-mi-chev"></i>
+                    </div>
                   </div>
                 </div>
 
-                <!-- Screen 1: Halal Source -->
+                <!-- Screen 1: Halal Restaurant Detail (matches screenshot 3) -->
                 <div class="lm-phone-scene" data-scene="1">
-                  <div class="lm-app-card highlight">
-                    <div class="lm-app-eyebrow">Halal Source Transparency</div>
-                    <div class="lm-app-h">Sabri Nihari &amp; Grill • Plano</div>
-                    <p class="lm-app-p">Third-party audited kitchen &amp; supplier chain. Hand-slaughtered Zabiha.</p>
-                    <div class="lm-app-pill-row">
-                      <span class="lm-app-pill">HMS Certified</span>
-                      <span class="lm-app-pill dark">0.8 mi</span>
-                    </div>
+                  <div class="lm-scr-topbar">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Shish Kabob Mediterranean...</span>
                   </div>
-                  <div class="lm-app-card">
-                    <div class="lm-app-eyebrow">Three Proof Tiers</div>
-                    <p class="lm-app-p">• Named Certifier (HMS / HFSAA / ISA)<br />• Owner Verified Statement<br />•
-                      Community Diner Reports</p>
+                  <div class="lm-scr-hero-banner peach">
+                    <svg class="lm-scr-banner-wm" viewBox="0 0 280 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                      <path d="M165 -10 L215 18 L215 120 L195 120 L195 30 L165 13 Z M215 18 L265 -10 L265 13 L235 30 L235 120 L215 120 Z" fill="#dfc7ad"/>
+                    </svg>
+                    <div class="lm-scr-banner-icon"><i class="fa-solid fa-utensils"></i></div>
+                  </div>
+                  <div class="lm-scr-detail-body">
+                    <h4 class="lm-scr-detail-title">Shish Kabob Mediterranean Grill</h4>
+                    <div class="lm-scr-save-row">
+                      <span class="lm-scr-pill-outline"><i class="fa-regular fa-bookmark"></i> Save</span>
+                    </div>
+                    <div class="lm-scr-meta">
+                      <b>Mediterranean</b>
+                      962 Roswell St SE, Marietta, GA 30060
+                    </div>
+                    <div class="lm-scr-rate">
+                      <div class="lm-scr-rate-lbl">Tap to rate</div>
+                      <div class="lm-scr-stars">
+                        <i class="fa-solid fa-star is-filled"></i>
+                        <i class="fa-solid fa-star is-filled"></i>
+                        <i class="fa-solid fa-star is-filled"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                      </div>
+                      <span class="lm-scr-link">Write a review</span>
+                    </div>
+                    <div class="lm-scr-actions-2">
+                      <div class="lm-scr-act-btn"><i class="fa-solid fa-diamond-turn-right"></i>Directions</div>
+                      <div class="lm-scr-act-btn"><i class="fa-solid fa-arrow-up-from-bracket"></i>Share</div>
+                    </div>
+                    <div class="lm-scr-halal-card">
+                      <div class="lm-scr-halal-head">
+                        <div class="lm-scr-halal-ico"><i class="fa-solid fa-certificate"></i></div>
+                        <div>
+                          <b>Halal not confirmed: ask the restaurant</b>
+                          <span>No certificate on file yet</span>
+                        </div>
+                      </div>
+                      <p class="lm-scr-halal-note">Local Muslims is not a halal certifying body. We report what we find and where we found it.</p>
+                      <div class="lm-scr-cta-full">I asked them</div>
+                    </div>
                   </div>
                 </div>
 
-                <!-- Screen 2: Live Masjid Iqamah -->
+                <!-- Screen 2: Masjid & Iqamah Times (matches screenshot 4) -->
                 <div class="lm-phone-scene" data-scene="2">
-                  <div class="lm-app-card highlight">
-                    <div class="lm-app-eyebrow">Home Masjid • Today</div>
-                    <div class="lm-app-h">Next Iqamah: Asr at 4:00 PM</div>
-                    <p class="lm-app-p">Opens directly to your masjid's schedule with no sign-in required.</p>
+                  <div class="lm-scr-topbar">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Masjid Al-Furqan WCIC</span>
                   </div>
-                  <div class="lm-app-card">
-                    <div class="lm-app-prayer-list">
-                      <div class="lm-app-prayer-row"><span>Fajr</span><span>6:15 AM</span></div>
-                      <div class="lm-app-prayer-row"><span>Zuhr</span><span>1:30 PM</span></div>
-                      <div class="lm-app-prayer-row now"><span>Asr (Next)</span><span>4:00 PM</span></div>
-                      <div class="lm-app-prayer-row"><span>Maghrib</span><span>5:30 PM</span></div>
-                      <div class="lm-app-prayer-row"><span>Isha</span><span>7:45 PM</span></div>
+                  <div class="lm-scr-hero-banner mint">
+                    <svg class="lm-scr-banner-wm" viewBox="0 0 260 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                      <path d="M135 -10 L185 18 L185 110 L165 110 L165 30 L135 13 Z M185 18 L235 -10 L235 13 L205 30 L205 110 L185 110 Z" fill="#bfd7ca"/>
+                    </svg>
+                    <div class="lm-scr-banner-icon"><i class="fa-solid fa-mosque"></i></div>
+                  </div>
+                  <div class="lm-scr-masjid-body">
+                    <h4 class="lm-scr-detail-title">Masjid Al-Furqan WCIC</h4>
+                    <div class="lm-scr-meta">3861 Ernest W Barrett Pkwy SW, Marietta, GA</div>
+                    <div class="lm-scr-save-row">
+                      <span class="lm-scr-pill-outline"><i class="fa-regular fa-bookmark"></i> Save</span>
+                      <span class="lm-scr-pill-solid"><i class="fa-solid fa-house"></i> Your home masjid</span>
+                    </div>
+                    <div class="lm-scr-today-card">
+                      <div class="lm-scr-today-title">Today</div>
+                      <div class="lm-scr-today-sub">Iqamah times as of Nov 10</div>
+                      <div class="lm-scr-prayer-table">
+                        <div class="lm-scr-pt-head">
+                          <span>Prayer</span>
+                          <span>Adhan</span>
+                          <span>Iqamah</span>
+                        </div>
+                        <div class="lm-app-prayer-row now">
+                          <span class="lm-pt-name">Fajr</span>
+                          <span class="lm-pt-adhan"><span class="lm-pt-next">Next</span>6:11 AM</span>
+                          <span class="lm-pt-iqamah">6:15 AM</span>
+                        </div>
+                        <div class="lm-app-prayer-row">
+                          <span class="lm-pt-name">Dhuhr</span>
+                          <span class="lm-pt-adhan">12:43 PM</span>
+                          <span class="lm-pt-iqamah">2:00 PM</span>
+                        </div>
+                        <div class="lm-app-prayer-row">
+                          <span class="lm-pt-name">Asr</span>
+                          <span class="lm-pt-adhan">3:17 PM</span>
+                          <span class="lm-pt-iqamah">3:45 PM</span>
+                        </div>
+                        <div class="lm-app-prayer-row">
+                          <span class="lm-pt-name">Maghrib</span>
+                          <span class="lm-pt-adhan">5:38 PM</span>
+                          <span class="lm-pt-iqamah">5:40 PM</span>
+                        </div>
+                        <div class="lm-app-prayer-row">
+                          <span class="lm-pt-name">Isha</span>
+                          <span class="lm-pt-adhan">7:04 PM</span>
+                          <span class="lm-pt-iqamah">8:00 PM</span>
+                        </div>
+                      </div>
+                      <div class="lm-scr-source">Times from <b>masjidal.com</b></div>
+                      <div class="lm-scr-jummah-box">
+                        <i class="fa-regular fa-calendar"></i>
+                        <div>
+                          <b>Jummah · Friday</b>
+                          <span>1:00 PM · 2:15 PM</span>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
 
-                <!-- Screen 3: Road Trip Planner -->
+                <!-- Screen 3: Road Trip Planner (matches screenshot 2) -->
                 <div class="lm-phone-scene" data-scene="3">
-                  <div class="lm-app-card highlight">
-                    <div class="lm-app-eyebrow">Highway Salah Planner</div>
-                    <div class="lm-app-h">Dallas → Waco Road Trip</div>
-                    <p class="lm-app-p">Masjid stops timed before each prayer window closes + halal meal stops.</p>
-                  </div>
-                  <div class="lm-app-card">
-                    <div class="lm-app-eyebrow">En Route Stops</div>
-                    <p class="lm-app-p">1. Carrollton Masjid • Dhuhr 1:15 PM<br />2. Halal Smokehouse • HMS
-                      Audit<br />3. Waco Islamic Center • Asr 4:30 PM</p>
-                    <div class="lm-app-pill-row">
-                      <span class="lm-app-pill">1-Tap Maps</span>
-                      <span class="lm-app-pill dark">Zero Tracking</span>
+                  <div class="lm-scr-trip-body">
+                    <div class="lm-scr-navy-panel">
+                      <div class="lm-scr-stop-sep">Stop 2 · 5:59 AM</div>
+                      <div class="lm-scr-ticket light">
+                        <div class="lm-scr-ticket-l">
+                          <div class="lm-scr-tk-eye">Next Prayer</div>
+                          <div class="lm-scr-tk-big">Fajr</div>
+                          <div class="lm-scr-tk-name">Islamic Center of Coppell</div>
+                          <div class="lm-scr-tk-sub">About 3.1 km off the route</div>
+                        </div>
+                        <div class="lm-scr-ticket-r">
+                          <div class="lm-scr-tk-stat"><span>Adhan</span><b>5:59 AM</b></div>
+                          <div class="lm-scr-tk-stat"><span>Time In</span><b>19 min</b></div>
+                          <div class="lm-scr-tk-stat"><span>Qibla</span><b>43° NE</b></div>
+                        </div>
+                      </div>
+
+                      <div class="lm-scr-stop-sep">Stop 3 · 6:45 AM</div>
+                      <div class="lm-scr-ticket dark">
+                        <div class="lm-scr-ticket-l">
+                          <div class="lm-scr-tk-eye">Food Stop</div>
+                          <div class="lm-scr-tk-big">Food break</div>
+                          <div class="lm-scr-tk-name">Lucky Dhaba Indian Restaurant</div>
+                          <div class="lm-scr-tk-sub">No halal info found yet · Restaurant</div>
+                        </div>
+                        <div class="lm-scr-ticket-r">
+                          <div class="lm-scr-tk-stat"><span>Time In</span><b>1 hr 5 min</b></div>
+                          <div class="lm-scr-tk-stat"><span>Off Route</span><b>18.7 km</b></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-map-card">
+                      <svg viewBox="0 0 260 148" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <rect width="260" height="148" fill="#ebf2e6"/>
+                        <!-- Lakes / Rivers -->
+                        <path d="M180 42 q10 8 4 18 q-12 6 -16 -6 q2 -10 12 -12z M125 60 q8 4 2 14 q-9 2 -8 -8z M215 92 q14 -2 10 14 q-10 8 -14 -4z M28 38 q6 -3 10 4 q-3 8 -10 4z" fill="#aed7ea" opacity="0.8"/>
+                        <!-- Highways -->
+                        <path d="M0 98 L260 98 M140 0 L140 148 M208 0 L195 148 M70 0 L185 112 M185 112 L255 128 M185 112 L152 148 M55 148 L120 100" stroke="#f0c978" stroke-width="1.5" fill="none" opacity="0.9"/>
+                        <path d="M52 24 L260 124 M118 0 L195 104" stroke="#ecc064" stroke-width="1.2" fill="none" opacity="0.7"/>
+                        <!-- Route Polyline -->
+                        <polyline points="205,112 191,92 178,74 148,74 112,50 86,28 52,24" fill="none" stroke="#0b5c3b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <!-- City Labels -->
+                        <text x="158" y="68" font-size="7.5" fill="#505e55" font-weight="600">Denton</text>
+                        <text x="86" y="108" font-size="9" fill="#46544b" font-weight="700">Fort Worth</text>
+                        <text x="190" y="108" font-size="9" fill="#3a4940" font-weight="700">Dallas</text>
+                        <text x="154" y="138" font-size="6.8" fill="#5e6b62" font-weight="600">Cleburne</text>
+                        <text x="208" y="34" font-size="7" fill="#5e6b62" font-weight="600">Sherman</text>
+                        <text x="30" y="34" font-size="7" fill="#5e6b62" font-weight="600">Wichita</text>
+                        <!-- Stop Markers -->
+                        <g>
+                          <circle cx="205" cy="112" r="11" fill="#0b5c3b" opacity="0.2"/>
+                          <circle cx="205" cy="112" r="7.5" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
+                          <text x="205" y="114.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">1</text>
+                        </g>
+                        <g>
+                          <circle cx="190" cy="92" r="7.5" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
+                          <text x="190" y="94.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">2</text>
+                        </g>
+                        <g>
+                          <circle cx="148" cy="79" r="7.5" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
+                          <text x="148" y="81.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">3</text>
+                        </g>
+                        <g>
+                          <circle cx="52" cy="24" r="11" fill="#c56522" opacity="0.2"/>
+                          <circle cx="52" cy="24" r="7.5" fill="#c56522" stroke="#fff" stroke-width="1.5"/>
+                          <text x="52" y="26.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">4</text>
+                        </g>
+                      </svg>
+                      <div class="lm-scr-qibla-fab">
+                        <i class="fa-solid fa-location-arrow"></i>
+                        <span>Qibla</span>
+                      </div>
+                      <div class="lm-scr-osm">© OpenStreetMap</div>
+                    </div>
+
+                    <div class="lm-scr-trip-sum">
+                      <b>243 km · 2 hr 31 min</b>
+                      <span>Tap a stop to swap it</span>
+                    </div>
+
+                    <div class="lm-scr-trip-mini-row">
+                      <div class="lm-scr-trip-mini">
+                        <span>Fajr · masjid stop</span>
+                        <b>Islamic Center of Coppell</b>
+                      </div>
+                      <div class="lm-scr-trip-mini food">
+                        <span>Food break · food stop</span>
+                        <b>Lucky Dhaba Indian</b>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div class="lm-phone-tabs" role="tablist" aria-label="App preview screens">
-                <button type="button" class="lm-phone-tab active" data-target="0">Home</button>
-                <button type="button" class="lm-phone-tab" data-target="1">Halal</button>
-                <button type="button" class="lm-phone-tab" data-target="2">Iqamah</button>
-                <button type="button" class="lm-phone-tab" data-target="3">Trip</button>
+                <button type="button" class="lm-phone-tab active" data-target="0">
+                  <span class="lm-phone-tab-ico"><i class="fa-solid fa-house"></i></span>
+                  <span>Home</span>
+                </button>
+                <button type="button" class="lm-phone-tab" data-target="1">
+                  <span class="lm-phone-tab-ico"><i class="fa-solid fa-utensils"></i></span>
+                  <span>Halal</span>
+                </button>
+                <button type="button" class="lm-phone-tab" data-target="2">
+                  <span class="lm-phone-tab-ico"><i class="fa-solid fa-mosque"></i></span>
+                  <span>Iqamah</span>
+                </button>
+                <button type="button" class="lm-phone-tab" data-target="3">
+                  <span class="lm-phone-tab-ico"><i class="fa-solid fa-route"></i></span>
+                  <span>Trips</span>
+                </button>
               </div>
             </div>
           </div>
@@ -5932,25 +7368,36 @@
           }
         });
 
-        // Sync Hero Phone Preview Prayer List
+        // Sync Hero Phone Preview (Home emerald card + Masjid Today table)
+        var phoneNextEl = document.getElementById("lmPhoneNextPrayer");
+        var phoneEtaEl = document.getElementById("lmPhoneNextEta");
+        if (phoneNextEl) {
+          phoneNextEl.textContent = nextName + " " + C.formatMins(nextMins % 1440, true);
+        }
+        if (phoneEtaEl) {
+          phoneEtaEl.textContent = h > 0 ? ("in " + h + " hr " + minsRem + " min") : ("in " + minsRem + " min");
+        }
+
         var phoneScene2 = document.querySelector("#lmHeroPhone .lm-phone-scene[data-scene='2']");
         if (phoneScene2) {
-          var phoneHeadline = phoneScene2.querySelector(".lm-app-card.highlight .lm-app-h");
-          if (phoneHeadline) {
-            phoneHeadline.textContent = "Now: " + currentName + " • Next " + nextName + " " + C.formatMins(nextMins % 1440, true);
-          }
           var rows = phoneScene2.querySelectorAll(".lm-app-prayer-row");
           var keys = ["fajr", "dhuhr", "asr", "maghrib", "isha"];
-          var labels = ["Fajr", "Zuhr", "Asr", "Maghrib", "Isha"];
+          var labels = ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"];
           rows.forEach(function (row, idx) {
             var k = keys[idx];
-            var val = prayerState.isDFW ? iqamah[k] : times[k];
-            var isRowNow = (k === currentKey) || (currentKey === "sunrise" && k === "dhuhr");
-            row.classList.toggle("now", isRowNow);
-            var spans = row.querySelectorAll("span");
-            if (spans.length >= 2) {
-              spans[0].textContent = labels[idx] + (k === currentKey ? " (Now)" : (isRowNow ? " (Next)" : ""));
-              spans[1].textContent = C.formatMins(val, true);
+            var adhanVal = times[k];
+            var iqamahVal = iqamah[k];
+            var isNextRow = (k === nextKey);
+            row.classList.toggle("now", isNextRow);
+            var nameEl = row.querySelector(".lm-pt-name");
+            var adhanEl = row.querySelector(".lm-pt-adhan");
+            var iqEl = row.querySelector(".lm-pt-iqamah");
+            if (nameEl) nameEl.textContent = labels[idx];
+            if (adhanEl && typeof adhanVal === "number") {
+              adhanEl.innerHTML = (isNextRow ? '<span class="lm-pt-next">Next</span>' : "") + C.formatMins(adhanVal, true);
+            }
+            if (iqEl && typeof iqamahVal === "number") {
+              iqEl.textContent = C.formatMins(iqamahVal, true);
             }
           });
         }
