@@ -3,18 +3,15 @@
 
 <head>
   <meta charset="utf-8" />
-  <title>Local Muslims - Halal Food You Can Verify, Masjids &amp; Iqamah Times | Dallas–Fort Worth</title>
+  <title>Local Muslims - See Where Each Halal Claim Comes From | Dallas–Fort Worth</title>
   <meta name="description"
-    content="Local Muslims brings halal food you can verify, your masjid's iqamah times, and Muslim-owned businesses into one place, starting in Dallas–Fort Worth. Free, no tracking, and no account needed." />
+    content="Local Muslims helps you see where each halal claim comes from, check masjid iqamah times where posted, and discover Muslim-owned businesses in Dallas–Fort Worth. Free, no tracking, and no account needed." />
   <meta content="IE=edge" http-equiv="X-UA-Compatible" />
   <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+  <meta name="robots" content="noindex, nofollow" />
 
   <!-- Fonts & Stylesheets -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet" />
+  <link href="css/lm-fonts.css" rel="stylesheet" />
   <link href="css/bootstrap.min.css" rel="stylesheet" />
   <link href="css/style.css" rel="stylesheet" />
   <link href="images/favicon.svg" rel="icon" type="image/svg+xml" />
@@ -1566,13 +1563,92 @@
     }
 
     .lm-scr-detail-body {
-      padding: 10px 12px 10px;
+      padding: 10px 12px 12px;
       display: flex;
       flex-direction: column;
       gap: 7px;
       flex: 1;
       min-height: 0;
       background: #ffffff;
+      overflow-y: auto;
+      overflow-x: hidden;
+      scrollbar-width: none;
+    }
+
+    .lm-scr-detail-body::-webkit-scrollbar {
+      display: none;
+    }
+
+    .lm-scr-actions-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 5px;
+      margin-top: 1px;
+    }
+
+    .lm-scr-src-link {
+      font-size: 7.3px;
+      font-weight: 700;
+      color: #0e633f;
+    }
+
+    .lm-scr-halal-rows {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid #e7ece6;
+      margin-top: 2px;
+      padding-top: 2px;
+    }
+
+    .lm-scr-halal-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.2px;
+      padding: 4px 0;
+      border-bottom: 1px solid #eff2ee;
+    }
+
+    .lm-scr-halal-row:last-child {
+      border-bottom: none;
+    }
+
+    .lm-scr-halal-row span {
+      color: #6b7870;
+    }
+
+    .lm-scr-halal-row b {
+      color: #2c3a31;
+      font-weight: 700;
+    }
+
+    .lm-scr-own-card {
+      background: #f9faf8;
+      border: 1px dashed #d7dfd5;
+      border-radius: 11px;
+      padding: 8px 9px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-own-card b {
+      display: block;
+      font-size: 8px;
+      font-weight: 800;
+      color: #14221a;
+      margin-bottom: 2px;
+    }
+
+    .lm-scr-own-card p {
+      font-size: 6.9px;
+      color: #5c6860;
+      margin: 0 0 3px;
+      line-height: 1.3;
+    }
+
+    .lm-scr-own-card span {
+      font-size: 7.2px;
+      font-weight: 700;
+      color: #0e633f;
     }
 
     .lm-scr-detail-title {
@@ -1890,14 +1966,276 @@
 
     /* Scene 3: Trip Planner */
     .lm-scr-trip-body {
-      padding: 6px 10px 6px;
+      padding: 8px 10px 12px;
       display: flex;
       flex-direction: column;
       gap: 7px;
       flex: 1;
       min-height: 0;
       background: #f5f6f2;
-      overflow: hidden;
+      overflow-y: auto;
+      overflow-x: hidden;
+      scrollbar-width: none;
+    }
+
+    .lm-scr-trip-body::-webkit-scrollbar {
+      display: none;
+    }
+
+    .lm-scr-trip-head {
+      padding: 2px 2px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .lm-scr-trip-head h4 {
+      font-size: 13px;
+      font-weight: 800;
+      color: #102018;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .lm-scr-trip-edit-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 8.2px;
+      color: #5c6860;
+      font-weight: 600;
+    }
+
+    .lm-scr-trip-edit-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #ffffff;
+      border: 1px solid #e2e7e1;
+      border-radius: 999px;
+      padding: 3.5px 10px;
+      font-size: 8px;
+      font-weight: 700;
+      color: #0e5a3b;
+      box-shadow: 0 2px 5px rgba(10, 30, 18, 0.04);
+    }
+
+    .lm-scr-navy-title {
+      font-size: 12.2px;
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin: 2px 1px 0;
+    }
+
+    .lm-scr-navy-sub {
+      font-size: 7.4px;
+      color: rgba(255, 255, 255, 0.72);
+      margin: -2px 1px 0;
+    }
+
+    .lm-scr-slider {
+      position: relative;
+      height: 16px;
+      display: flex;
+      align-items: center;
+      margin: 1px 1px 0;
+    }
+
+    .lm-scr-slider-track {
+      width: 100%;
+      height: 3.5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      position: relative;
+    }
+
+    .lm-scr-slider-fill {
+      width: 14%;
+      height: 100%;
+      border-radius: 999px;
+      background: #e4be73;
+    }
+
+    .lm-scr-slider-knob {
+      position: absolute;
+      left: 11%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+    }
+
+    .lm-scr-ov-card {
+      background: #10203a;
+      border-radius: 14px;
+      padding: 11px 11px 12px;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-ov-eye {
+      font-size: 6.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    .lm-scr-ov-route {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lm-scr-ov-route b {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    .lm-scr-ov-line {
+      flex: 1;
+      text-align: center;
+      position: relative;
+      padding-top: 2px;
+    }
+
+    .lm-scr-ov-line::before {
+      content: "";
+      display: block;
+      height: 1.5px;
+      background: #d9b468;
+      margin-bottom: 3px;
+    }
+
+    .lm-scr-ov-line span {
+      font-size: 7px;
+      color: #e4be73;
+      font-weight: 700;
+    }
+
+    .lm-scr-ov-sub {
+      font-size: 9px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-top: -3px;
+    }
+
+    .lm-scr-ov-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 10px;
+    }
+
+    .lm-scr-ov-stat span {
+      display: block;
+      font-size: 6px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.56);
+    }
+
+    .lm-scr-ov-stat b {
+      font-size: 8.6px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .lm-scr-ov-meta {
+      font-size: 7px;
+      color: rgba(255, 255, 255, 0.68);
+      line-height: 1.4;
+    }
+
+    .lm-scr-ov-btn {
+      align-self: flex-start;
+      background: #ffffff;
+      color: #0e4a31;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 7.8px;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    .lm-scr-tl-card {
+      background: #ffffff;
+      border: 1px solid #e6ebe4;
+      border-radius: 13px;
+      padding: 9px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .lm-scr-tl-row {
+      display: grid;
+      grid-template-columns: 36px 18px 14px 1fr;
+      align-items: start;
+      gap: 5px;
+      font-size: 7.6px;
+    }
+
+    .lm-scr-tl-time {
+      color: #5c6860;
+      font-weight: 600;
+      font-size: 7px;
+      padding-top: 2px;
+      white-space: nowrap;
+    }
+
+    .lm-scr-tl-num {
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: #0b5c3b;
+      color: #ffffff;
+      font-size: 7.5px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+    }
+
+    .lm-scr-tl-ico {
+      color: #0e5a3b;
+      font-size: 9px;
+      padding-top: 3px;
+      text-align: center;
+    }
+
+    .lm-scr-tl-txt b {
+      display: block;
+      font-size: 8px;
+      font-weight: 800;
+      color: #102018;
+      line-height: 1.25;
+    }
+
+    .lm-scr-tl-txt span {
+      display: block;
+      font-size: 6.9px;
+      color: #5e6b62;
+      line-height: 1.25;
+    }
+
+    .lm-scr-trip-note {
+      background: #f5eddc;
+      border: 1px solid #ede2cb;
+      border-radius: 10px;
+      padding: 6px 9px;
+      font-size: 7.8px;
+      font-weight: 800;
+      color: #102018;
+      flex-shrink: 0;
     }
 
     .lm-scr-navy-panel {
@@ -5283,25 +5621,25 @@
         <div class="lm-film" aria-hidden="true">
           <!-- Scene 0: Modern Masjid Drone Video -->
           <div class="lm-clip active" data-clip="0">
-            <video autoplay loop muted playsinline preload="auto" poster="images/hero-quran-beam.jpg">
+            <video loop muted playsinline preload="none" poster="images/hero-quran-beam.jpg">
               <source src="video/masjid.mp4" type="video/mp4" />
             </video>
           </div>
           <!-- Scene 1: People Sharing Halal Meal Video -->
           <div class="lm-clip" data-clip="1">
-            <video loop muted playsinline preload="metadata" poster="islamic%20images/imgs%20(1).jpeg">
+            <video loop muted playsinline preload="none" poster="islamic%20images/imgs%20(1).jpeg">
               <source src="video/halal-food.mp4" type="video/mp4" />
             </video>
           </div>
           <!-- Scene 2: Worshipper Prostrating in Masjid Video -->
           <div class="lm-clip" data-clip="2">
-            <video loop muted playsinline preload="metadata" poster="images/hero-salah-rug.jpg">
+            <video loop muted playsinline preload="none" poster="images/hero-salah-rug.jpg">
               <source src="video/prayer-timing.mp4" type="video/mp4" />
             </video>
           </div>
           <!-- Scene 3: Highway Road Trip Video -->
           <div class="lm-clip" data-clip="3">
-            <video loop muted playsinline preload="metadata" poster="islamic%20images/imgs%20(3).jpeg">
+            <video loop muted playsinline preload="none" poster="islamic%20images/imgs%20(3).jpeg">
               <source src="video/trips.mp4" type="video/mp4" />
             </video>
           </div>
@@ -5317,7 +5655,7 @@
           <div class="lm-story l on" data-scene="0">
             <span class="lm-hero-clock">DFW · Halal Food · Masjids · Iqamah</span>
             <h1>Halal food, masjids and <em>Muslim businesses</em> near you.</h1>
-            <p>Verified halal evidence, live masjid iqamah times, and prayer-aware road trips in one place.</p>
+            <p>See where each halal claim comes from, check masjid iqamah times where posted, and plan prayer-aware road trips in one place.</p>
             <div class="lm-hero-actions">
               <a class="lm-hero-btn-primary" href="#notify-modal" data-lm-open-notify>
                 <i class="fa-solid fa-bell"></i>
@@ -5352,14 +5690,14 @@
           <div class="lm-story r" data-scene="1">
             <span class="lm-hero-clock">Feature 01 · Halal Proof</span>
             <h2>One “Halal” sign says little. <em>See the proof.</em></h2>
-            <p>Named certifiers (HMS, HFSAA, ISA, AHF), owner statements, or community reports, so you decide.</p>
+            <p>Named certifiers (HMS and HFSAA), owner statements, or community reports, so you decide.</p>
           </div>
 
           <!-- Scene 2 -->
           <div class="lm-story l" data-scene="2">
             <span class="lm-hero-clock">Feature 02 · Home Masjid</span>
             <h2>Your masjid’s iqamah times. <em>Straight to today.</em></h2>
-            <p>Pick your home masjid across 60+ DFW masjids for today’s verified adhan and iqamah.</p>
+            <p>Browse 100+ DFW masjid listings, with iqamah times where the masjid posts them.</p>
           </div>
 
           <!-- Scene 3 -->
@@ -5405,7 +5743,7 @@
                     </div>
                     <div class="lm-scr-greeting">
                       <div>Assalamu alaikum</div>
-                      <span>14 Rajab 1448 · Umm al-Qura</span>
+                      <span>19 Rajab 1448 · Umm al-Qura</span>
                     </div>
                   </div>
 
@@ -5416,7 +5754,6 @@
                         <span>Dallas, TX</span>
                         <i class="fa-solid fa-chevron-right"></i>
                       </div>
-                      <span class="lm-scr-near-pill"><i class="fa-solid fa-location-crosshairs"></i> Near me</span>
                     </div>
 
                     <div class="lm-scr-search">
@@ -5428,10 +5765,10 @@
                       <div class="lm-scr-pc-row lm-scr-pc-top">
                         <div class="lm-scr-pc-left">
                           <i class="fa-regular fa-clock"></i>
-                          <div class="lm-scr-pc-title" id="lmPhoneNextPrayer">Fajr 6:12 AM</div>
+                          <div class="lm-scr-pc-title" id="lmPhoneNextPrayer">Fajr 6:01 AM</div>
                         </div>
                         <div class="lm-scr-pc-eta">
-                          <span id="lmPhoneNextEta">in 5 hr 5 min</span>
+                          <span id="lmPhoneNextEta">in 3 hr 33 min</span>
                           <i class="fa-solid fa-chevron-right lm-scr-pc-chev"></i>
                         </div>
                       </div>
@@ -5439,8 +5776,8 @@
                         <div class="lm-scr-pc-left">
                           <i class="fa-solid fa-mosque"></i>
                           <div>
-                            <div class="lm-scr-pc-title">Ek minar masjid</div>
-                            <div class="lm-scr-pc-sub">Your masjid · iqamah times live</div>
+                            <div class="lm-scr-pc-title">Islamic Association of North Texas (IANT)</div>
+                            <div class="lm-scr-pc-sub">Fajr iqamah 6:00 AM (as of Nov 10)</div>
                           </div>
                         </div>
                         <i class="fa-solid fa-chevron-right lm-scr-pc-chev"></i>
@@ -5477,12 +5814,22 @@
                         <div class="lm-scr-ev-icon"><i class="fa-solid fa-mosque"></i></div>
                         <div>
                           <div class="lm-scr-ev-eyebrow">Jummah · Automatic</div>
-                          <div class="lm-scr-ev-name">Masjid Al-Furqan WCIC</div>
+                          <div class="lm-scr-ev-name">Al-ansar Society</div>
                         </div>
                       </div>
                       <div class="lm-scr-ev-foot">
-                        <span>Jummah at 1:00 PM and 2:15 PM.</span>
+                        <span>Jummah at 12:45 PM and 1:45 PM.</span>
                         <span class="lm-scr-view-btn">View</span>
+                      </div>
+                    </div>
+
+                    <div class="lm-scr-event-card">
+                      <div class="lm-scr-ev-top">
+                        <div class="lm-scr-ev-icon"><i class="fa-solid fa-plus"></i></div>
+                        <div>
+                          <div class="lm-scr-ev-eyebrow">New near you · Automatic</div>
+                          <div class="lm-scr-ev-name">Deliman's Grill</div>
+                        </div>
                       </div>
                     </div>
 
@@ -5500,9 +5847,9 @@
                           <div class="lm-scr-pt-ico"><i class="fa-solid fa-utensils"></i></div>
                         </div>
                         <div class="lm-scr-place-info">
-                          <b>Fork In The Road Halal Food</b>
-                          <span>Pop Up · Powder Springs</span>
-                          <span class="lm-scr-unver-pill">Unverified · help verify</span>
+                          <b>Wava Halal Grill</b>
+                          <span>Restaurant &middot; Dallas</span>
+                          <span class="lm-scr-unver-pill">Listed as halal in open map data</span>
                         </div>
                       </div>
 
@@ -5514,9 +5861,9 @@
                           <div class="lm-scr-pt-ico"><i class="fa-solid fa-utensils"></i></div>
                         </div>
                         <div class="lm-scr-place-info">
-                          <b>Grey Bird Cafe</b>
-                          <span>Restaurant · Douglasville</span>
-                          <span class="lm-scr-unver-pill">Unverified · help verify</span>
+                          <b>Fadi's Mediterranean</b>
+                          <span>Lebanese &middot; Dallas</span>
+                          <span class="lm-scr-unver-pill">Website says halal</span>
                         </div>
                       </div>
                     </div>
@@ -5539,76 +5886,101 @@
 
                     <div class="lm-scr-sec-head">
                       <b>Masjids near Dallas</b>
-                      <span>All 81</span>
+                      <span>All 106</span>
                     </div>
 
                     <div class="lm-scr-masjid-item">
                       <div class="lm-scr-mi-ico"><i class="fa-solid fa-mosque"></i></div>
                       <div class="lm-scr-mi-txt">
-                        <b>Islamic Center of Paulding County</b>
-                        <span>481 Butler Industrial Dr, Dallas, GA 30132</span>
+                        <b>Masjid Rassull Center</b>
+                        <span>9450 Skillman St, Dallas, TX 75243-6068</span>
                         <span>Iqamah times not posted yet</span>
+                      </div>
+                      <i class="fa-solid fa-chevron-right lm-scr-mi-chev"></i>
+                    </div>
+
+                    <div class="lm-scr-masjid-item">
+                      <div class="lm-scr-mi-ico"><i class="fa-solid fa-mosque"></i></div>
+                      <div class="lm-scr-mi-txt">
+                        <b>Islamic Center of South Dallas</b>
+                        <span>Dallas, TX</span>
                       </div>
                       <i class="fa-solid fa-chevron-right lm-scr-mi-chev"></i>
                     </div>
                   </div>
                 </div>
 
-                <!-- Screen 1: Halal Restaurant Detail (matches screenshot 3) -->
+                <!-- Screen 1: Halal Restaurant Detail (real Wava Halal Grill Dallas, TX) -->
                 <div class="lm-phone-scene" data-scene="1">
                   <div class="lm-scr-topbar">
                     <i class="fa-solid fa-arrow-left"></i>
-                    <span>Shish Kabob Mediterranean...</span>
+                    <span>Wava Halal Grill</span>
                   </div>
-                  <div class="lm-scr-hero-banner peach">
-                    <svg class="lm-scr-banner-wm" viewBox="0 0 280 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-                      <path d="M165 -10 L215 18 L215 120 L195 120 L195 30 L165 13 Z M215 18 L265 -10 L265 13 L235 30 L235 120 L215 120 Z" fill="#dfc7ad"/>
-                    </svg>
-                    <div class="lm-scr-banner-icon"><i class="fa-solid fa-utensils"></i></div>
-                  </div>
-                  <div class="lm-scr-detail-body">
-                    <h4 class="lm-scr-detail-title">Shish Kabob Mediterranean Grill</h4>
-                    <div class="lm-scr-save-row">
-                      <span class="lm-scr-pill-outline"><i class="fa-regular fa-bookmark"></i> Save</span>
+                  <div class="lm-scr-detail-body" style="padding:0;">
+                    <div class="lm-scr-hero-banner peach">
+                      <svg class="lm-scr-banner-wm" viewBox="0 0 280 110" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <path d="M165 -10 L215 18 L215 120 L195 120 L195 30 L165 13 Z M215 18 L265 -10 L265 13 L235 30 L235 120 L215 120 Z" fill="#dfc7ad"/>
+                      </svg>
+                      <div class="lm-scr-banner-icon"><i class="fa-solid fa-utensils"></i></div>
                     </div>
-                    <div class="lm-scr-meta">
-                      <b>Mediterranean</b>
-                      962 Roswell St SE, Marietta, GA 30060
-                    </div>
-                    <div class="lm-scr-rate">
-                      <div class="lm-scr-rate-lbl">Tap to rate</div>
-                      <div class="lm-scr-stars">
-                        <i class="fa-solid fa-star is-filled"></i>
-                        <i class="fa-solid fa-star is-filled"></i>
-                        <i class="fa-solid fa-star is-filled"></i>
-                        <i class="fa-regular fa-star"></i>
-                        <i class="fa-regular fa-star"></i>
+                    <div style="padding:10px 12px 12px;display:flex;flex-direction:column;gap:7px;">
+                      <h4 class="lm-scr-detail-title">Wava Halal Grill</h4>
+                      <div class="lm-scr-save-row">
+                        <span class="lm-scr-pill-outline"><i class="fa-regular fa-bookmark"></i> Save</span>
                       </div>
-                      <span class="lm-scr-link">Write a review</span>
-                    </div>
-                    <div class="lm-scr-actions-2">
-                      <div class="lm-scr-act-btn"><i class="fa-solid fa-diamond-turn-right"></i>Directions</div>
-                      <div class="lm-scr-act-btn"><i class="fa-solid fa-arrow-up-from-bracket"></i>Share</div>
-                    </div>
-                    <div class="lm-scr-halal-card">
-                      <div class="lm-scr-halal-head">
-                        <div class="lm-scr-halal-ico"><i class="fa-solid fa-certificate"></i></div>
-                        <div>
-                          <b>Halal not confirmed: ask the restaurant</b>
-                          <span>No certificate on file yet</span>
+                      <div class="lm-scr-meta">
+                        <b>Restaurant</b>
+                        3611 Greenville Ave, Dallas, TX 75206-5631<br />
+                        (469) 778-0787 &middot; wavahalalgrill.com
+                      </div>
+                      <div class="lm-scr-rate">
+                        <div class="lm-scr-rate-lbl">Tap to rate</div>
+                        <div class="lm-scr-stars">
+                          <i class="fa-solid fa-star is-filled"></i>
+                          <i class="fa-solid fa-star is-filled"></i>
+                          <i class="fa-solid fa-star is-filled"></i>
+                          <i class="fa-regular fa-star"></i>
+                          <i class="fa-regular fa-star"></i>
+                        </div>
+                        <span class="lm-scr-link">Write a review</span>
+                      </div>
+                      <div class="lm-scr-actions-4">
+                        <div class="lm-scr-act-btn"><i class="fa-solid fa-phone"></i>Call</div>
+                        <div class="lm-scr-act-btn"><i class="fa-solid fa-diamond-turn-right"></i>Directions</div>
+                        <div class="lm-scr-act-btn"><i class="fa-solid fa-book-open"></i>Website</div>
+                        <div class="lm-scr-act-btn"><i class="fa-solid fa-arrow-up-from-bracket"></i>Share</div>
+                      </div>
+                      <div class="lm-scr-halal-card" style="margin-top:2px;">
+                        <div class="lm-scr-halal-head">
+                          <div>
+                            <b>Listed as halal in open map data</b>
+                            <span>Listed in Overture Maps as 'Wava Halal Grill'</span>
+                          </div>
+                        </div>
+                        <div class="lm-scr-src-link">Overture Maps &#8599; &middot; Last seen Dec 1, 2026</div>
+                        <p class="lm-scr-halal-note">Local Muslims is not a halal certifying body. We report what we find and where we found it. Ask the shop if it matters to you.</p>
+                        <div class="lm-scr-cta-full">I asked them</div>
+                        <div class="lm-scr-halal-rows">
+                          <div class="lm-scr-halal-row"><span>Meat</span><b>Not yet confirmed</b></div>
+                          <div class="lm-scr-halal-row"><span>Applies to</span><b>Not yet confirmed</b></div>
+                          <div class="lm-scr-halal-row"><span>Alcohol</span><b>Not confirmed</b></div>
+                          <div class="lm-scr-halal-row"><span>Pork on premises</span><b>Not confirmed</b></div>
                         </div>
                       </div>
-                      <p class="lm-scr-halal-note">Local Muslims is not a halal certifying body. We report what we find and where we found it.</p>
-                      <div class="lm-scr-cta-full">I asked them</div>
+                      <div class="lm-scr-own-card">
+                        <b>Own this restaurant?</b>
+                        <p>Claim it to update your menu, hours and halal details.</p>
+                        <span>Claiming opens soon</span>
+                      </div>
                     </div>
                   </div>
                 </div>
 
-                <!-- Screen 2: Masjid & Iqamah Times (matches screenshot 4) -->
+                <!-- Screen 2: Masjid & Iqamah Times (real IANT Richardson screenshot) -->
                 <div class="lm-phone-scene" data-scene="2">
                   <div class="lm-scr-topbar">
                     <i class="fa-solid fa-arrow-left"></i>
-                    <span>Masjid Al-Furqan WCIC</span>
+                    <span>Islamic Association of North...</span>
                   </div>
                   <div class="lm-scr-hero-banner mint">
                     <svg class="lm-scr-banner-wm" viewBox="0 0 260 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -5617,11 +5989,11 @@
                     <div class="lm-scr-banner-icon"><i class="fa-solid fa-mosque"></i></div>
                   </div>
                   <div class="lm-scr-masjid-body">
-                    <h4 class="lm-scr-detail-title">Masjid Al-Furqan WCIC</h4>
-                    <div class="lm-scr-meta">3861 Ernest W Barrett Pkwy SW, Marietta, GA</div>
+                    <h4 class="lm-scr-detail-title">Islamic Association of North Texas (IANT)</h4>
+                    <div class="lm-scr-meta">840 Abrams Rd, Richardson, TX 75081-5034<br />(972) 231-5698 &middot; iant.com</div>
                     <div class="lm-scr-save-row">
                       <span class="lm-scr-pill-outline"><i class="fa-regular fa-bookmark"></i> Save</span>
-                      <span class="lm-scr-pill-solid"><i class="fa-solid fa-house"></i> Your home masjid</span>
+                      <span class="lm-scr-pill-outline"><i class="fa-solid fa-house"></i> Make this my masjid</span>
                     </div>
                     <div class="lm-scr-today-card">
                       <div class="lm-scr-today-title">Today</div>
@@ -5634,27 +6006,27 @@
                         </div>
                         <div class="lm-app-prayer-row now">
                           <span class="lm-pt-name">Fajr</span>
-                          <span class="lm-pt-adhan"><span class="lm-pt-next">Next</span>6:11 AM</span>
-                          <span class="lm-pt-iqamah">6:15 AM</span>
+                          <span class="lm-pt-adhan"><span class="lm-pt-next">Next</span>6:00 AM</span>
+                          <span class="lm-pt-iqamah">6:00 AM</span>
                         </div>
                         <div class="lm-app-prayer-row">
                           <span class="lm-pt-name">Dhuhr</span>
-                          <span class="lm-pt-adhan">12:43 PM</span>
-                          <span class="lm-pt-iqamah">2:00 PM</span>
+                          <span class="lm-pt-adhan">12:34 PM</span>
+                          <span class="lm-pt-iqamah">1:45 PM</span>
                         </div>
                         <div class="lm-app-prayer-row">
                           <span class="lm-pt-name">Asr</span>
-                          <span class="lm-pt-adhan">3:17 PM</span>
-                          <span class="lm-pt-iqamah">3:45 PM</span>
+                          <span class="lm-pt-adhan">3:11 PM</span>
+                          <span class="lm-pt-iqamah">4:00 PM</span>
                         </div>
                         <div class="lm-app-prayer-row">
                           <span class="lm-pt-name">Maghrib</span>
-                          <span class="lm-pt-adhan">5:38 PM</span>
-                          <span class="lm-pt-iqamah">5:40 PM</span>
+                          <span class="lm-pt-adhan">5:32 PM</span>
+                          <span class="lm-pt-iqamah">5:38 PM</span>
                         </div>
                         <div class="lm-app-prayer-row">
                           <span class="lm-pt-name">Isha</span>
-                          <span class="lm-pt-adhan">7:04 PM</span>
+                          <span class="lm-pt-adhan">6:57 PM</span>
                           <span class="lm-pt-iqamah">8:00 PM</span>
                         </div>
                       </div>
@@ -5663,82 +6035,75 @@
                         <i class="fa-regular fa-calendar"></i>
                         <div>
                           <b>Jummah · Friday</b>
-                          <span>1:00 PM · 2:15 PM</span>
+                          <span>1:15 PM · 2:15 PM</span>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                <!-- Screen 3: Road Trip Planner (matches screenshot 2) -->
+                <!-- Screen 3: Road Trip Planner (real Dallas -> Waco screenshot, distances in miles) -->
                 <div class="lm-phone-scene" data-scene="3">
                   <div class="lm-scr-trip-body">
+                    <div class="lm-scr-trip-head">
+                      <h4>Plan a trip</h4>
+                      <div class="lm-scr-trip-edit-row">
+                        <span class="lm-scr-trip-edit-pill"><i class="fa-solid fa-sliders"></i> Edit</span>
+                        <span>Dallas &rarr; Waco</span>
+                      </div>
+                    </div>
+
                     <div class="lm-scr-navy-panel">
-                      <div class="lm-scr-stop-sep">Stop 2 · 5:59 AM</div>
+                      <div class="lm-scr-navy-title">Where will you pray on the way to Waco?</div>
+                      <div class="lm-scr-navy-sub">Leave at 5:40 AM. Slide to change it.</div>
+                      <div class="lm-scr-slider">
+                        <div class="lm-scr-slider-track"><div class="lm-scr-slider-fill"></div></div>
+                        <div class="lm-scr-slider-knob"></div>
+                      </div>
+                      <div class="lm-scr-stop-sep">Stop 2 · 6:00 AM</div>
                       <div class="lm-scr-ticket light">
                         <div class="lm-scr-ticket-l">
                           <div class="lm-scr-tk-eye">Next Prayer</div>
                           <div class="lm-scr-tk-big">Fajr</div>
-                          <div class="lm-scr-tk-name">Islamic Center of Coppell</div>
-                          <div class="lm-scr-tk-sub">About 3.1 km off the route</div>
+                          <div class="lm-scr-tk-name">Dar Al-Arqam Masjid</div>
+                          <div class="lm-scr-tk-sub">About 1.3 mi off the route</div>
                         </div>
                         <div class="lm-scr-ticket-r">
-                          <div class="lm-scr-tk-stat"><span>Adhan</span><b>5:59 AM</b></div>
-                          <div class="lm-scr-tk-stat"><span>Time In</span><b>19 min</b></div>
-                          <div class="lm-scr-tk-stat"><span>Qibla</span><b>43° NE</b></div>
-                        </div>
-                      </div>
-
-                      <div class="lm-scr-stop-sep">Stop 3 · 6:45 AM</div>
-                      <div class="lm-scr-ticket dark">
-                        <div class="lm-scr-ticket-l">
-                          <div class="lm-scr-tk-eye">Food Stop</div>
-                          <div class="lm-scr-tk-big">Food break</div>
-                          <div class="lm-scr-tk-name">Lucky Dhaba Indian Restaurant</div>
-                          <div class="lm-scr-tk-sub">No halal info found yet · Restaurant</div>
-                        </div>
-                        <div class="lm-scr-ticket-r">
-                          <div class="lm-scr-tk-stat"><span>Time In</span><b>1 hr 5 min</b></div>
-                          <div class="lm-scr-tk-stat"><span>Off Route</span><b>18.7 km</b></div>
+                          <div class="lm-scr-tk-stat"><span>Adhan</span><b>6:00 AM</b></div>
+                          <div class="lm-scr-tk-stat"><span>Time In</span><b>20 min</b></div>
+                          <div class="lm-scr-tk-stat"><span>Qibla</span><b>44° NE</b></div>
                         </div>
                       </div>
                     </div>
 
-                    <div class="lm-scr-map-card">
-                      <svg viewBox="0 0 260 148" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-                        <rect width="260" height="148" fill="#ebf2e6"/>
+                    <div class="lm-scr-map-card" style="height:126px;">
+                      <svg viewBox="0 0 260 132" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <rect width="260" height="132" fill="#ebf2e6"/>
                         <!-- Lakes / Rivers -->
-                        <path d="M180 42 q10 8 4 18 q-12 6 -16 -6 q2 -10 12 -12z M125 60 q8 4 2 14 q-9 2 -8 -8z M215 92 q14 -2 10 14 q-10 8 -14 -4z M28 38 q6 -3 10 4 q-3 8 -10 4z" fill="#aed7ea" opacity="0.8"/>
+                        <path d="M180 24 q10 8 4 18 q-12 6 -16 -6 q2 -10 12 -12z M215 62 q14 -2 10 14 q-10 8 -14 -4z M65 18 q8 4 2 14 q-9 2 -8 -8z M118 98 q10 -4 12 8 q-8 8 -14 0z" fill="#aed7ea" opacity="0.82"/>
                         <!-- Highways -->
-                        <path d="M0 98 L260 98 M140 0 L140 148 M208 0 L195 148 M70 0 L185 112 M185 112 L255 128 M185 112 L152 148 M55 148 L120 100" stroke="#f0c978" stroke-width="1.5" fill="none" opacity="0.9"/>
-                        <path d="M52 24 L260 124 M118 0 L195 104" stroke="#ecc064" stroke-width="1.2" fill="none" opacity="0.7"/>
-                        <!-- Route Polyline -->
-                        <polyline points="205,112 191,92 178,74 148,74 112,50 86,28 52,24" fill="none" stroke="#0b5c3b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M0 24 L260 24 M142 0 L118 132 M162 0 L228 132 M60 0 L146 28 M146 28 L92 64 M92 64 L54 132" stroke="#f0c978" stroke-width="1.5" fill="none" opacity="0.9"/>
+                        <!-- I-35 Route Polyline (Dallas -> Dar Al-Arqam -> Waco) -->
+                        <polyline points="146,24 140,38 137,56 122,64 121,98" fill="none" stroke="#0b5c3b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
                         <!-- City Labels -->
-                        <text x="158" y="68" font-size="7.5" fill="#505e55" font-weight="600">Denton</text>
-                        <text x="86" y="108" font-size="9" fill="#46544b" font-weight="700">Fort Worth</text>
-                        <text x="190" y="108" font-size="9" fill="#3a4940" font-weight="700">Dallas</text>
-                        <text x="154" y="138" font-size="6.8" fill="#5e6b62" font-weight="600">Cleburne</text>
-                        <text x="208" y="34" font-size="7" fill="#5e6b62" font-weight="600">Sherman</text>
-                        <text x="30" y="34" font-size="7" fill="#5e6b62" font-weight="600">Wichita</text>
+                        <text x="48" y="20" font-size="8.5" fill="#46544b" font-weight="700">Fort Worth</text>
+                        <text x="132" y="16" font-size="8.5" fill="#3a4940" font-weight="700">Dallas</text>
+                        <text x="82" y="54" font-size="7" fill="#5e6b62" font-weight="600">Cleburne</text>
+                        <text x="64" y="122" font-size="7" fill="#5e6b62" font-weight="600">Killeen</text>
                         <!-- Stop Markers -->
                         <g>
-                          <circle cx="205" cy="112" r="11" fill="#0b5c3b" opacity="0.2"/>
-                          <circle cx="205" cy="112" r="7.5" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
-                          <text x="205" y="114.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">1</text>
+                          <circle cx="146" cy="24" r="10.5" fill="#0b5c3b" opacity="0.2"/>
+                          <circle cx="146" cy="24" r="7.2" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
+                          <text x="146" y="26.5" text-anchor="middle" font-size="7.2" fill="#fff" font-weight="800">1</text>
                         </g>
                         <g>
-                          <circle cx="190" cy="92" r="7.5" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
-                          <text x="190" y="94.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">2</text>
+                          <circle cx="140" cy="39" r="7.2" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
+                          <text x="140" y="41.5" text-anchor="middle" font-size="7.2" fill="#fff" font-weight="800">2</text>
                         </g>
                         <g>
-                          <circle cx="148" cy="79" r="7.5" fill="#0b5c3b" stroke="#fff" stroke-width="1.5"/>
-                          <text x="148" y="81.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">3</text>
-                        </g>
-                        <g>
-                          <circle cx="52" cy="24" r="11" fill="#c56522" opacity="0.2"/>
-                          <circle cx="52" cy="24" r="7.5" fill="#c56522" stroke="#fff" stroke-width="1.5"/>
-                          <text x="52" y="26.6" text-anchor="middle" font-size="7.5" fill="#fff" font-weight="800">4</text>
+                          <circle cx="121" cy="99" r="10.5" fill="#c56522" opacity="0.2"/>
+                          <circle cx="121" cy="99" r="7.2" fill="#c56522" stroke="#fff" stroke-width="1.5"/>
+                          <text x="121" y="101.5" text-anchor="middle" font-size="7.2" fill="#fff" font-weight="800">3</text>
                         </g>
                       </svg>
                       <div class="lm-scr-qibla-fab">
@@ -5749,20 +6114,60 @@
                     </div>
 
                     <div class="lm-scr-trip-sum">
-                      <b>243 km · 2 hr 31 min</b>
+                      <b>96 mi &middot; 1 hr 36 min</b>
                       <span>Tap a stop to swap it</span>
                     </div>
 
-                    <div class="lm-scr-trip-mini-row">
-                      <div class="lm-scr-trip-mini">
-                        <span>Fajr · masjid stop</span>
-                        <b>Islamic Center of Coppell</b>
+                    <div class="lm-scr-trip-mini" style="width:68%;">
+                      <span>Fajr · masjid stop</span>
+                      <b>Dar Al-Arqam Masjid</b>
+                      <span style="color:#6b776f;font-weight:600;">20 min in</span>
+                    </div>
+
+                    <div class="lm-scr-ov-card">
+                      <div class="lm-scr-ov-eye">Trip Overview</div>
+                      <div class="lm-scr-ov-route">
+                        <b>DAL</b>
+                        <div class="lm-scr-ov-line"><span>1 hr 36 min</span></div>
+                        <b>WAC</b>
                       </div>
-                      <div class="lm-scr-trip-mini food">
-                        <span>Food break · food stop</span>
-                        <b>Lucky Dhaba Indian</b>
+                      <div class="lm-scr-ov-sub">Dallas &rarr; Waco</div>
+                      <div class="lm-scr-ov-grid">
+                        <div class="lm-scr-ov-stat"><span>Leaves</span><b>5:40 AM</b></div>
+                        <div class="lm-scr-ov-stat"><span>Arrives Around</span><b>7:16 AM</b></div>
+                        <div class="lm-scr-ov-stat"><span>Distance</span><b>About 96 mi</b></div>
+                        <div class="lm-scr-ov-stat"><span>Driving</span><b>1 hr 36 min</b></div>
+                      </div>
+                      <div class="lm-scr-ov-stat"><span>Mostly</span><b>I-35</b></div>
+                      <div class="lm-scr-ov-meta">1 stop &middot; 1 prayer &middot; 0 food<br />Highway data &copy; OpenStreetMap contributors</div>
+                      <div class="lm-scr-ov-btn">Open route in Maps</div>
+                    </div>
+
+                    <div class="lm-scr-tl-card">
+                      <div class="lm-scr-tl-row">
+                        <div class="lm-scr-tl-time">5:40 AM</div>
+                        <div class="lm-scr-tl-num">1</div>
+                        <div class="lm-scr-tl-ico"><i class="fa-solid fa-route"></i></div>
+                        <div class="lm-scr-tl-txt"><b>Leave Dallas</b></div>
+                      </div>
+                      <div class="lm-scr-tl-row">
+                        <div class="lm-scr-tl-time">6:00 AM</div>
+                        <div class="lm-scr-tl-num">2</div>
+                        <div class="lm-scr-tl-ico"><i class="fa-solid fa-mosque"></i></div>
+                        <div class="lm-scr-tl-txt">
+                          <b>Fajr &middot; adhan 6:00 AM</b>
+                          <span>Dar Al-Arqam Masjid &middot; about 1.3 mi off the route</span>
+                        </div>
+                      </div>
+                      <div class="lm-scr-tl-row">
+                        <div class="lm-scr-tl-time">7:16 AM</div>
+                        <div class="lm-scr-tl-num">3</div>
+                        <div class="lm-scr-tl-ico"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="lm-scr-tl-txt"><b>Arrive in Waco</b></div>
                       </div>
                     </div>
+
+                    <div class="lm-scr-trip-note">Traveling over 50 mi</div>
                   </div>
                 </div>
               </div>
@@ -5830,7 +6235,7 @@
             <h2 class="h2 title">Your Masjid's Prayer &amp; Iqamah Times</h2>
             <p class="text mt-15" style="max-width:760px;margin:15px auto 0;color:var(--lm-muted);">Prayer times (adhan)
               mark the start of each prayer window, while iqamah is when the congregation stands together at your
-              masjid. Set your home masjid once, and Local Muslims opens directly to today's verified times without
+              masjid. Set your home masjid once, and Local Muslims opens to posted iqamah times where the masjid shares them, without
               having to hunt through masjid websites.<br /><strong style="color:var(--lm-emerald);">Stored privately on
                 your device • Calculated dynamically • No account or sign-in needed.</strong></p>
           </div>
@@ -5981,7 +6386,7 @@
             <div class="col-lg-5">
               <div class="lm-salah-postures-wrap">
                 <img alt="The Five Daily Prayers Postures" class="lm-salah-postures-img"
-                  src="islamic%20images/imgs%20(8).jpeg" />
+                  src="islamic%20images/imgs%20(8).jpeg" loading="lazy" decoding="async" />
                 <div class="lm-salah-postures-labels">
                   <span>Fajr</span>
                   <span>Zuhr</span>
@@ -6036,7 +6441,7 @@
                 <div class="inner-box">
                   <div class="image-box">
                     <div class="image">
-                      <img alt="Halal Food You Can Verify" src="islamic%20images/imgs%20(1).jpeg" />
+                      <img alt="See where each halal claim comes from" src="islamic%20images/imgs%20(1).jpeg" loading="lazy" decoding="async" />
                     </div>
                     <div class="image-bg"></div>
                     <div class="image-bg hover-bg"></div>
@@ -6059,7 +6464,7 @@
                 <div class="inner-box">
                   <div class="image-box">
                     <div class="image">
-                      <img alt="Your Home Masjid First" src="islamic%20images/imgs%20(23).jpeg" />
+                      <img alt="Your Home Masjid First" src="islamic%20images/imgs%20(23).jpeg" loading="lazy" decoding="async" />
                     </div>
                     <div class="image-bg"></div>
                     <div class="image-bg hover-bg"></div>
@@ -6082,7 +6487,7 @@
                 <div class="inner-box">
                   <div class="image-box">
                     <div class="image">
-                      <img alt="Road Trips and Prayer Stops" src="islamic%20images/imgs%20(3).jpeg" />
+                      <img alt="Road Trips and Prayer Stops" src="islamic%20images/imgs%20(3).jpeg" loading="lazy" decoding="async" />
                     </div>
                     <div class="image-bg"></div>
                     <div class="image-bg hover-bg"></div>
@@ -6091,7 +6496,7 @@
                     <div>
                       <div class="h4 title">Road Trips &amp; Prayer Stops</div>
                       <p class="text">Plan a drive and get a masjid along your highway route before each prayer window
-                        closes, plus verified halal food paired at meal times.</p>
+                        closes, plus halal dining listings where you can see each claim's source.</p>
                     </div>
                     <a class="btn-more" href="#highlights"><i class="fa-light fa-arrow-up-right"></i></a>
                   </div>
@@ -6105,7 +6510,7 @@
                 <div class="inner-box">
                   <div class="image-box">
                     <div class="image">
-                      <img alt="Near Me and Muslim Businesses" src="islamic%20images/imgs%20(12).jpeg" />
+                      <img alt="Near Me and Muslim Businesses" src="islamic%20images/imgs%20(12).jpeg" loading="lazy" decoding="async" />
                     </div>
                     <div class="image-bg"></div>
                     <div class="image-bg hover-bg"></div>
@@ -6157,8 +6562,8 @@
             <div class="inner-box">
               <div class="image-box">
                 <figure class="image">
-                  <img alt="Mosque Sunbeams Arch" src="islamic%20images/imgs%20(18).jpeg" />
-                  <img alt="Quiet Mosque Window &amp; Quran" src="islamic%20images/imgs%20(13).jpeg" />
+                  <img alt="Mosque Sunbeams Arch" src="islamic%20images/imgs%20(18).jpeg" loading="lazy" decoding="async" />
+                  <img alt="Quiet Mosque Window &amp; Quran" src="islamic%20images/imgs%20(13).jpeg" loading="lazy" decoding="async" />
                   <div class="tag"><span>01</span> Focus</div>
                 </figure>
               </div>
@@ -6170,11 +6575,11 @@
                 <div class="h3 title"><a href="#time">Home Masjid First: Daily Adhan &amp; Congregational Iqamah</a>
                 </div>
                 <p class="text">Adhan is when the prayer window begins; iqamah is when the congregation stands together.
-                  Pick your home masjid once, and Local Muslims opens directly to today's verified timings without
+                  Pick your home masjid once, and Local Muslims opens to today's iqamah times where the masjid posts them, without
                   having to dig through multiple websites or social media posts.</p>
                 <div class="info">
                   <div>
-                    <div class="h4 info-title"><span>Coverage:</span> 60+ Masjids in DFW Metroplex</div>
+                    <div class="h4 info-title"><span>Coverage:</span> 100+ DFW masjid listings (iqamah where posted)</div>
                     <div class="h4 info-title"><span>Storage:</span> Device-only, no account needed</div>
                   </div>
                   <a class="theme-btn btn-style-three" href="#time">
@@ -6192,8 +6597,8 @@
             <div class="inner-box">
               <div class="image-box">
                 <figure class="image">
-                  <img alt="Sanctuary Illumination" src="islamic%20images/imgs%20(5).jpeg" />
-                  <img alt="Traveler Under Starry Desert Sky" src="islamic%20images/imgs%20(3).jpeg" />
+                  <img alt="Sanctuary Illumination" src="islamic%20images/imgs%20(5).jpeg" loading="lazy" decoding="async" />
+                  <img alt="Traveler Under Starry Desert Sky" src="islamic%20images/imgs%20(3).jpeg" loading="lazy" decoding="async" />
                   <div class="tag"><span>02</span> Focus</div>
                 </figure>
               </div>
@@ -6211,7 +6616,7 @@
                   <div class="d-flex align-items-center justify-content-between mb-2 flex-wrap gap-2">
                     <div
                       style="font-size:12px; font-weight:700; color:#1f5f3e; text-transform:uppercase; letter-spacing:0.5px;">
-                      <i class="fa-solid fa-map-location-dot me-1"></i> Highway Route Preview • DFW to Central Texas
+                      <i class="fa-solid fa-map-location-dot me-1"></i> Example Route Preview &bull; DFW to Waco, TX (illustrative)
                     </div>
                     <span class="route-tag"
                       style="background:#123824; color:#c5e17e; padding:4px 10px; border-radius:20px; font-size:11px; font-weight:700;"><i
@@ -6233,8 +6638,8 @@
                       <div class="route-node-icon" style="background:#e4f3e8; color:#0d3e22;"><i
                           class="fa-solid fa-mosque"></i></div>
                       <div class="route-node-info">
-                        <h6>Carrollton Masjid</h6>
-                        <p>Dhuhr Iqamah 1:15 PM</p>
+                        <h6>Example Masjid Stop</h6>
+                        <p>Dhuhr stop (example time)</p>
                         <span class="route-tag">Prayer Stop</span>
                       </div>
                     </div>
@@ -6242,8 +6647,8 @@
                       <div class="route-node-icon" style="background:#fef7e6; color:#b25e02;"><i
                           class="fa-solid fa-utensils"></i></div>
                       <div class="route-node-info">
-                        <h6>Halal Smokehouse</h6>
-                        <p>HMS-Certified Audit</p>
+                        <h6>Example Halal Restaurant</h6>
+                        <p>Source shown when available</p>
                         <span class="route-tag" style="background:#fef0d2; color:#b25e02;">Meal Stop</span>
                       </div>
                     </div>
@@ -6251,8 +6656,8 @@
                       <div class="route-node-icon" style="background:#e4f3e8; color:#0d3e22;"><i
                           class="fa-solid fa-kaaba"></i></div>
                       <div class="route-node-info">
-                        <h6>Waco Islamic Center</h6>
-                        <p>Asr Iqamah 4:30 PM</p>
+                        <h6>Example Masjid Stop</h6>
+                        <p>Asr stop (example time)</p>
                         <span class="route-tag">Prayer Stop</span>
                       </div>
                     </div>
@@ -6278,15 +6683,15 @@
             <div class="inner-box">
               <div class="image-box">
                 <figure class="image">
-                  <img alt="Illuminated Quran in Mosque" src="islamic%20images/imgs%20(14).jpeg" />
-                  <img alt="Lantern in Evening Mosque Arch" src="islamic%20images/imgs%20(16).jpeg" />
+                  <img alt="Illuminated Quran in Mosque" src="islamic%20images/imgs%20(14).jpeg" loading="lazy" decoding="async" />
+                  <img alt="Lantern in Evening Mosque Arch" src="islamic%20images/imgs%20(16).jpeg" loading="lazy" decoding="async" />
                   <div class="tag"><span>03</span> Focus</div>
                 </figure>
               </div>
               <div class="content-box">
                 <div class="event-focus-badge mb-20">
                   <span class="focus-pill"><i class="fa-solid fa-shield-halved"></i> Focus <strong>03</strong></span>
-                  <span class="badge-accent">Zero Tracking &amp; No Account</span>
+                  <span class="badge-accent">Zero Tracking &amp; No Account Needed</span>
                 </div>
                 <div class="h3 title"><a href="#notify-modal" data-lm-open-notify>Privacy by Design: Zero Trackers, Zero
                     Ads</a></div>
@@ -6316,28 +6721,28 @@
     <section class="marquee-section">
       <div class="marquee">
         <div class="marquee-group">
-          <div class="text">Halal Food You Can Verify</div>
+          <div class="text">See Each Halal Source</div>
           <div class="text">Home Masjid First</div>
-          <div class="text">60+ DFW Masjids &amp; Iqamah</div>
+          <div class="text">100+ DFW Masjid Listings</div>
           <div class="text">Road Trips with Prayer Stops</div>
           <div class="text">Privacy by Design</div>
-          <div class="text">100% Free &amp; No Account</div>
+          <div class="text">100% Free &amp; No Account Needed</div>
         </div>
         <div class="marquee-group">
-          <div class="text">Halal Food You Can Verify</div>
+          <div class="text">See Each Halal Source</div>
           <div class="text">Home Masjid First</div>
-          <div class="text">60+ DFW Masjids &amp; Iqamah</div>
+          <div class="text">100+ DFW Masjid Listings</div>
           <div class="text">Road Trips with Prayer Stops</div>
           <div class="text">Privacy by Design</div>
-          <div class="text">100% Free &amp; No Account</div>
+          <div class="text">100% Free &amp; No Account Needed</div>
         </div>
         <div class="marquee-group">
-          <div class="text">Halal Food You Can Verify</div>
+          <div class="text">See Each Halal Source</div>
           <div class="text">Home Masjid First</div>
-          <div class="text">60+ DFW Masjids &amp; Iqamah</div>
+          <div class="text">100+ DFW Masjid Listings</div>
           <div class="text">Road Trips with Prayer Stops</div>
           <div class="text">Privacy by Design</div>
-          <div class="text">100% Free &amp; No Account</div>
+          <div class="text">100% Free &amp; No Account Needed</div>
         </div>
       </div>
     </section>
@@ -6357,7 +6762,7 @@
         <div class="lm-who-deck" id="lmWhoDeck" aria-label="Audiences served by Local Muslims">
           <!-- Panel 1: DFW Residents & Families (Active by Default) -->
           <article class="lm-who-panel is-active" tabindex="0" data-who-index="0">
-            <img alt="Halal dining and dates hospitality" class="lm-who-bg" src="islamic%20images/imgs%20(1).jpeg" />
+            <img alt="Halal dining and dates hospitality" class="lm-who-bg" src="islamic%20images/imgs%20(1).jpeg" loading="lazy" decoding="async" />
             <div class="lm-who-scrim"></div>
             <div class="lm-who-collapsed" aria-hidden="true">
               <div class="lm-who-strip-icon"><i class="fa-solid fa-utensils"></i></div>
@@ -6387,7 +6792,7 @@
           <!-- Panel 2: Travelers & Road Trippers -->
           <article class="lm-who-panel" tabindex="0" data-who-index="1">
             <img alt="Traveler journey across Texas highways" class="lm-who-bg"
-              src="islamic%20images/imgs%20(3).jpeg" />
+              src="islamic%20images/imgs%20(3).jpeg" loading="lazy" decoding="async" />
             <div class="lm-who-scrim"></div>
             <div class="lm-who-collapsed" aria-hidden="true">
               <div class="lm-who-strip-icon"><i class="fa-solid fa-car-side"></i></div>
@@ -6404,7 +6809,7 @@
                 <div class="lm-who-exp-copy">
                   <h3 class="lm-who-exp-title">Travelers &amp; Road Trippers</h3>
                   <p class="lm-who-exp-desc">Muslims planning drives across Texas who need timely masjid stops before
-                    prayer windows expire and verified halal food along interstate corridors.</p>
+                    prayer windows expire and halal food listings with clear sources along interstate corridors.</p>
                 </div>
                 <div class="lm-who-exp-stat">
                   <div class="lm-who-stat-num">1-Tap</div>
@@ -6416,7 +6821,7 @@
 
           <!-- Panel 3: Masjid Administrators -->
           <article class="lm-who-panel" tabindex="0" data-who-index="2">
-            <img alt="Mosque green dome across DFW" class="lm-who-bg" src="islamic%20images/imgs%20(23).jpeg" />
+            <img alt="Mosque green dome across DFW" class="lm-who-bg" src="islamic%20images/imgs%20(23).jpeg" loading="lazy" decoding="async" />
             <div class="lm-who-scrim"></div>
             <div class="lm-who-collapsed" aria-hidden="true">
               <div class="lm-who-strip-icon"><i class="fa-solid fa-mosque"></i></div>
@@ -6432,12 +6837,12 @@
               <div class="lm-who-exp-bottom">
                 <div class="lm-who-exp-copy">
                   <h3 class="lm-who-exp-title">Masjid Administrators</h3>
-                  <p class="lm-who-exp-desc">Masjids across DFW seeking verified listings, up-to-date daily iqamah
+                  <p class="lm-who-exp-desc">Masjids across DFW seeking clear listings, up-to-date daily iqamah
                     schedules, Jumu'ah shifts, and Ramadan calendars reached by local worshippers.</p>
                 </div>
                 <div class="lm-who-exp-stat">
-                  <div class="lm-who-stat-num">60+</div>
-                  <div class="lm-who-stat-lbl">DFW Masjids</div>
+                  <div class="lm-who-stat-num">100+</div>
+                  <div class="lm-who-stat-lbl">DFW Listings</div>
                 </div>
               </div>
             </div>
@@ -6446,7 +6851,7 @@
           <!-- Panel 4: Muslim Business Owners -->
           <article class="lm-who-panel" tabindex="0" data-who-index="3">
             <img alt="Muslim businesses and warm hospitality lanterns" class="lm-who-bg"
-              src="islamic%20images/imgs%20(12).jpeg" />
+              src="islamic%20images/imgs%20(12).jpeg" loading="lazy" decoding="async" />
             <div class="lm-who-scrim"></div>
             <div class="lm-who-collapsed" aria-hidden="true">
               <div class="lm-who-strip-icon"><i class="fa-solid fa-briefcase"></i></div>
@@ -6462,7 +6867,7 @@
               <div class="lm-who-exp-bottom">
                 <div class="lm-who-exp-copy">
                   <h3 class="lm-who-exp-title">Muslim Business Owners</h3>
-                  <p class="lm-who-exp-desc">Restaurateurs, grocers, and professionals who want their verified business
+                  <p class="lm-who-exp-desc">Restaurateurs, grocers, and professionals who want their business
                     visible to the community with zero paid placement and zero advertising fees.</p>
                 </div>
                 <div class="lm-who-exp-stat">
@@ -6499,11 +6904,11 @@
                   </div>
                   <div class="why-pill-card">
                     <h5><i class="fa-solid fa-circle-check text-success"></i> Name Your Certifier</h5>
-                    <p>Show HMS, HFSAA, ISA, AHF, or direct owner halal guarantee.</p>
+                    <p>Show HMS, HFSAA, or a direct owner statement.</p>
                   </div>
                 </div>
                 <div class="lm-donation-arch">
-                  <img alt="Masjid Green Dome Artwork" src="islamic%20images/imgs%20(23).jpeg" />
+                  <img alt="Masjid Green Dome Artwork" src="islamic%20images/imgs%20(23).jpeg" loading="lazy" decoding="async" />
                 </div>
               </div>
             </div>
@@ -6513,21 +6918,26 @@
                 <div class="h3 title mb-15">Submit or Verify Your Listing</div>
                 <p class="mb-25" style="color:var(--lm-muted);font-size:15px;">Fill out your details below to get your
                   masjid or business verified in the Local Muslims directory before launch.</p>
+                <p class="lm-form-paused-note">Online submissions are paused while storage is finalized. Please email <a href="mailto:hello@localmuslims.com">hello@localmuslims.com</a> directly with your listing details.</p>
                 <form id="listingForm">
-                  <div class="row g-4">
+                  <div class="row g-3">
                     <div class="col-md-6">
-                      <input class="form-control" name="contact_name" placeholder="Contact Name" required=""
+                      <label class="lm-form-label" for="listingContactName">Contact Name</label>
+                      <input class="form-control" id="listingContactName" name="contact_name" placeholder="Your full name" required=""
                         type="text" />
                     </div>
                     <div class="col-md-6">
-                      <input class="form-control" name="email" placeholder="Contact Email" required="" type="email" />
+                      <label class="lm-form-label" for="listingEmail">Contact Email</label>
+                      <input class="form-control" id="listingEmail" name="email" placeholder="you@example.com" required="" type="email" />
                     </div>
                     <div class="col-md-6">
-                      <input class="form-control" name="org_name" placeholder="Masjid or Business Name" required=""
+                      <label class="lm-form-label" for="listingOrgName">Masjid or Business Name</label>
+                      <input class="form-control" id="listingOrgName" name="org_name" placeholder="Name of masjid or business" required=""
                         type="text" />
                     </div>
                     <div class="col-md-6">
-                      <select class="listing-form-select" name="category" required="">
+                      <label class="lm-form-label" for="listingCategory">Category</label>
+                      <select class="listing-form-select" id="listingCategory" name="category" required="">
                         <option value="masjid">Masjid / Islamic Center</option>
                         <option value="restaurant">Halal Restaurant / Food Truck</option>
                         <option value="grocery">Halal Grocery / Meat Market</option>
@@ -6535,22 +6945,24 @@
                       </select>
                     </div>
                     <div class="col-12">
-                      <input class="form-control" name="city"
-                        placeholder="City in DFW (e.g. Plano, Richardson, Irving, Frisco, Dallas)" required=""
+                      <label class="lm-form-label" for="listingCity">City in DFW</label>
+                      <input class="form-control" id="listingCity" name="city"
+                        placeholder="e.g. Plano, Richardson, Irving, Frisco, Dallas" required=""
                         type="text" />
                     </div>
                     <div class="col-12">
-                      <textarea class="listing-form-textarea" name="details"
-                        placeholder="Listing Details: Operating hours, daily iqamah times, halal certifier name (e.g. HMS, HFSAA, ISA) or owner guarantee"
+                      <label class="lm-form-label" for="listingDetails">Listing Details</label>
+                      <textarea class="listing-form-textarea" id="listingDetails" name="details"
+                        placeholder="Operating hours, posted iqamah times, or halal certifier name (e.g. HMS, HFSAA) / owner statement"
                         required=""></textarea>
                     </div>
                     <div class="col-12">
                       <button class="theme-btn btn-style-one w-100" style="padding:16px;" type="submit">
                         <span class="btn-arrow-left"><i class="fal fa-arrow-right"></i></span>
-                        <span class="btn-title">Submit Free Listing Information</span>
+                        <span class="btn-title">Submit listing</span>
                         <span class="btn-arrow-right"><i class="fal fa-arrow-right"></i></span>
                       </button>
-                      <p class="text-center mt-3" style="font-size:14px;color:#555;">Prefer direct email? Contact us at
+                      <p class="text-center mt-3" style="font-size:14px;color:#555;">Direct email:
                         <a href="mailto:hello@localmuslims.com"
                           style="color:#0E4D3A;font-weight:700;">hello@localmuslims.com</a></p>
                     </div>
@@ -6584,7 +6996,7 @@
                   <div class="acc-content current" style="display:block;">
                     <div class="content">
                       <div class="text">In the US, halal certification is voluntary and standard-setting bodies (such as
-                        HMS, HFSAA, ISA, and AHF) each apply different rules. Instead of one blanket tag, Local Muslims
+                        HMS and HFSAA) each apply different rules. Instead of one blanket tag, Local Muslims
                         shows where each restaurant's status comes from: a named certifier, the business owner, or
                         community diner reports. We give you the evidence and let you decide what you're comfortable
                         with.</div>
@@ -6597,7 +7009,7 @@
                       class="icon fas fa-plus"></i></div>
                   <div class="acc-content">
                     <div class="content">
-                      <div class="text">We cover over 60 masjids and musallas across the DFW Metroplex, including East
+                      <div class="text">We have 100+ DFW masjid listings, with iqamah times where the masjid posts them, including including East
                         Plano Islamic Center (EPIC), Islamic Association of North Texas (IANT Richardson), Valley Ranch
                         Islamic Center (VRIC), Islamic Center of Irving (ICI), Islamic Center of Frisco (ICF), Dallas
                         Central Mosque, Dar El-Eman (Arlington), and dozens more across North Texas.</div>
@@ -6623,7 +7035,7 @@
                     account? <i class="icon fas fa-plus"></i></div>
                   <div class="acc-content">
                     <div class="content">
-                      <div class="text">No sign-up, account, name, email, or phone number is required. The app runs
+                      <div class="text">No account is needed to browse the directory (sign-in exists and is optional). The app runs
                         without third-party ad trackers, without analytics cookies, and never sells or rents personal
                         data. Your saved places and home masjid stay securely on your device. Location is rounded (~1
                         km) for distance sorting only and is never stored or transmitted to our servers.</div>
@@ -6683,14 +7095,13 @@
                   </a>
                   <div class="lm-guide-photo lm-guide-photo--top">
                     <img alt="Halal Food &amp; Hospitality: Dates and Milk Platter"
-                      src="islamic%20images/imgs%20(1).jpeg" />
+                      src="islamic%20images/imgs%20(1).jpeg" loading="lazy" decoding="async" />
                   </div>
                 </div>
                 <div class="lm-guide-copy-full">
                   <a class="lm-guide-pill" href="about.html#causes"><i class="fa-solid fa-stamp"></i> Halal Guide</a>
                   <h3 class="lm-guide-heading"><a href="about.html#causes">Halal Proof, <em>Beyond Badges</em></a></h3>
-                  <p class="lm-guide-desc">Compare HMS, HFSAA, ISA, and owner-verified kitchens so your family eats with
-                    clarity.</p>
+                  <p class="lm-guide-desc">Compare HMS, HFSAA, and owner statements so you can see where each halal claim comes from.</p>
                 </div>
               </div>
             </article>
@@ -6703,15 +7114,14 @@
                 <div class="lm-guide-copy-top">
                   <a class="lm-guide-pill" href="#highlights"><i class="fa-solid fa-route"></i> Travel &amp; Salah</a>
                   <h3 class="lm-guide-heading"><a href="#highlights">Road Trips, <em>Timed to Salah</em></a></h3>
-                  <p class="lm-guide-desc">Hit Texas highway masjid stops before iqamah closes alongside verified halal
-                    meal stops.</p>
+                  <p class="lm-guide-desc">Hit Texas highway masjid stops before iqamah closes alongside halal dining listings showing each claim's source.</p>
                 </div>
                 <div class="lm-guide-bottom-row">
                   <a class="lm-guide-arrow" href="#highlights" aria-label="Explore Highway Salah Planner">
                     <i class="fa-solid fa-arrow-right" style="transform:rotate(-45deg);"></i>
                   </a>
                   <div class="lm-guide-photo lm-guide-photo--bottom">
-                    <img alt="Texas Highway Travel &amp; Masjid Stops" src="islamic%20images/imgs%20(3).jpeg" />
+                    <img alt="Texas Highway Travel &amp; Masjid Stops" src="islamic%20images/imgs%20(3).jpeg" loading="lazy" decoding="async" />
                   </div>
                 </div>
               </div>
@@ -6727,7 +7137,7 @@
                     <i class="fa-solid fa-arrow-right" style="transform:rotate(-45deg);"></i>
                   </a>
                   <div class="lm-guide-photo lm-guide-photo--top">
-                    <img alt="Illuminated Quran: Privacy by Design" src="images/hero-quran-beam.jpg" />
+                    <img alt="Illuminated Quran: Privacy by Design" src="images/hero-quran-beam.jpg" loading="lazy" decoding="async" />
                   </div>
                 </div>
                 <div class="lm-guide-copy-full">
@@ -6735,8 +7145,7 @@
                       class="fa-solid fa-shield-halved"></i> Tech &amp; Privacy</a>
                   <h3 class="lm-guide-heading"><a href="#notify-modal" data-lm-open-notify>Zero Trackers, <em>Built With
                         Amanah</em></a></h3>
-                  <p class="lm-guide-desc">No accounts, no ad SDKs, and rounded coordinates with device-only home masjid
-                    preferences.</p>
+                  <p class="lm-guide-desc">No account needed, no ad SDKs, and rounded coordinates with device-only home masjid preferences.</p>
                 </div>
               </div>
             </article>
@@ -6762,8 +7171,7 @@
                     class="lm-muslims">Muslims</span></span>
               </a>
               <p class="footer-tagline">
-                Halal food you can verify, live masjid iqamah times, and Muslim-owned businesses, starting in
-                Dallas–Fort Worth.
+                See where each halal claim comes from, find masjid iqamah times where posted, and explore Muslim-owned businesses in Dallas–Fort Worth.
               </p>
               <span class="footer-social-label">Connect</span>
               <div class="footer-social-row">
@@ -6819,9 +7227,9 @@
                     <i class="fa-solid fa-mosque"></i>
                     <span>List Your Masjid or Halal Business</span>
                   </a>
-                  <a class="footer-quick-link" href="privacy.html">
+                  <a class="footer-quick-link" href="https://localmuslims.com/privacy" target="_blank" rel="noopener noreferrer">
                     <i class="fa-solid fa-shield-halved"></i>
-                    <span>Privacy by Design • No Accounts Required</span>
+                    <span>Privacy Policy &bull; No account needed</span>
                   </a>
                 </div>
                 <a class="footer-lime-cta" href="#notify-modal" data-lm-open-notify>
@@ -6838,7 +7246,7 @@
               <strong>Local Muslims</strong>, Dallas–Fort Worth, Texas.
             </p>
             <div class="footer-meta-right">
-              <a href="privacy.html">Privacy</a>
+              <a href="https://localmuslims.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
               <a href="#notify-modal" data-lm-open-notify>Contact</a>
               <a class="footer-top-btn" href="#top" aria-label="Back to top" title="Back to top">
                 <i class="fa-solid fa-arrow-up"></i>
@@ -6879,6 +7287,7 @@
         </p>
       </div>
       <div class="lm-notify-body">
+        <p class="lm-form-paused-note">Online email collection is paused while storage is finalized. Please email <a href="mailto:hello@localmuslims.com">hello@localmuslims.com</a> directly for launch updates.</p>
         <form id="notifyForm">
           <div class="row g-3">
             <div class="col-sm-6">
@@ -6908,7 +7317,7 @@
               <span class="lm-notify-label">What are you most excited to use?</span>
               <div class="lm-notify-chips">
                 <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Halal Food"
-                    checked="" /><span>Verified Halal Food</span></label>
+                    checked="" /><span>Halal claim sources</span></label>
                 <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Iqamah Times" /><span>Home
                     Masjid Iqamah</span></label>
                 <label class="lm-notify-chip"><input type="checkbox" name="interest" value="Road Trips" /><span>Highway
@@ -7084,7 +7493,7 @@
           clip.classList.toggle("active", isOn);
           var vid = clip.querySelector("video");
           if (vid) {
-            if (isOn) {
+            if (isOn && window.innerWidth >= 768) {
               vid.play().catch(function () { });
             } else {
               vid.pause();

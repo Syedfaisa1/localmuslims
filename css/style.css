@@ -30,7 +30,7 @@ License: copyright commercial
 22. News Section
 23. Main Footer
 **********************************************/
-@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+/* Google Fonts removed for privacy - self-hosted via css/lm-fonts.css */
 @import url("animate.css");
 @import url("aos.css");
 @import url("swiper.min.css");

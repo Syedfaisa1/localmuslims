@@ -1,6 +1,6 @@
 /* ==========================================================================
    LOCAL MUSLIMS - SITE-WIDE RESPONSIVE, SAFE-AREA, TOUCH & ACCESSIBILITY
-   Applies cleanly across index.html, about.html, and privacy.html
+   Applies cleanly across index.html and about.html
    Breakpoints covered: 320, 360, 375, 390, 414, 430, 480, 768, 1024, 1280+
    plus portrait and landscape mobile orientations.
    ========================================================================== */
@@ -627,8 +627,38 @@ textarea:focus-visible,
   }
   .theme-btn.btn-style-one {
     min-height: 50px;
-    padding: 14px 18px !important;
+    padding: 14px 48px 14px 18px !important;
   }
+  .theme-btn.btn-style-one .btn-title {
+    white-space: nowrap;
+  }
+}
+
+/* Visible labels & paused-form notice for listing form */
+.lm-form-label {
+  display: block;
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--lm-emerald-deep, #072416);
+  margin-bottom: 6px;
+}
+
+.lm-form-paused-note {
+  background: #f2f7f3;
+  border: 1px solid rgba(14, 61, 38, 0.16);
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #1c3a2a;
+  margin-bottom: 18px;
+}
+
+.lm-form-paused-note a {
+  color: #0e4d3a;
+  font-weight: 700;
+  text-decoration: underline;
 }
 
 @media (max-width: 375px) {

@@ -1,12 +1,11 @@
 (function (global) {
   "use strict";
 
-  // Pabbly Connect Webhook Configuration
-  // Leave NOTIFY_WEBHOOK_URL empty to route both forms through LISTING_WEBHOOK_URL
-  // using a Pabbly Router filter on `form_type` ("listing" vs "waitlist_lead").
-  // Or paste a second dedicated Pabbly webhook URL into NOTIFY_WEBHOOK_URL.
+  // Webhooks intentionally disabled until the product owner confirms where
+  // submissions should be stored and who can access them.
+  // While empty, both forms direct visitors to hello@localmuslims.com.
   var CONFIG = {
-    LISTING_WEBHOOK_URL: "https://connect.pabbly.com/webhook-listener/webhook/IjU3NjUwNTZiMDYzNjA0MzE1MjZkNTUzMCI_3D_pc/IjU3NjcwNTZhMDYzNTA0MzM1MjY5NTUzYzUxM2Ei_pc",
+    LISTING_WEBHOOK_URL: "",
     NOTIFY_WEBHOOK_URL: ""
   };
 
@@ -22,7 +21,17 @@
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(function () {
       toast.style.display = "none";
-    }, 4500);
+    }, 5500);
+  }
+
+  function buildMailtoHref(subject, lines) {
+    var body = lines.filter(Boolean).join("\n");
+    return (
+      "mailto:hello@localmuslims.com?subject=" +
+      encodeURIComponent(subject) +
+      "&body=" +
+      encodeURIComponent(body)
+    );
   }
 
   function buildListingPayload(formEl) {
@@ -57,8 +66,8 @@
     return payload;
   }
 
-  async function postPabbly(url, payload) {
-    if (!url) return;
+  async function postWebhook(url, payload) {
+    if (!url) return false;
     var res = await fetch(url, {
       method: "POST",
       body: payload
@@ -66,6 +75,7 @@
     if (!res.ok) {
       throw new Error("Webhook returned status " + res.status);
     }
+    return true;
   }
 
   function bindListingForm() {
@@ -80,15 +90,30 @@
       var originalText = btnTitle ? btnTitle.textContent : "";
       var payload = buildListingPayload(listingForm);
 
+      if (!CONFIG.LISTING_WEBHOOK_URL) {
+        var fd = new FormData(listingForm);
+        var mailtoUrl = buildMailtoHref("Local Muslims Listing Submission", [
+          "Contact Name: " + String(fd.get("contact_name") || "").trim(),
+          "Email: " + String(fd.get("email") || "").trim(),
+          "Masjid / Business: " + String(fd.get("org_name") || "").trim(),
+          "Category: " + String(fd.get("category") || "").trim(),
+          "City: " + String(fd.get("city") || "").trim(),
+          "Details: " + String(fd.get("details") || "").trim()
+        ]);
+        showToast("Online form is paused for privacy. Opening email to hello@localmuslims.com.");
+        global.location.href = mailtoUrl;
+        return;
+      }
+
       if (submitBtn) submitBtn.disabled = true;
-      if (btnTitle) btnTitle.textContent = "Submitting Listing...";
+      if (btnTitle) btnTitle.textContent = "Submitting...";
 
       try {
-        await postPabbly(CONFIG.LISTING_WEBHOOK_URL, payload);
-        showToast("JazakAllahu Khayran! Listing info submitted. Our DFW team will verify it soon.");
+        await postWebhook(CONFIG.LISTING_WEBHOOK_URL, payload);
+        showToast("JazakAllahu Khayran! Listing info received.");
         listingForm.reset();
       } catch (err) {
-        showToast("Could not send right now. Please try again or email hello@localmuslims.com.");
+        showToast("Could not send right now. Please email hello@localmuslims.com.");
       } finally {
         if (submitBtn) submitBtn.disabled = false;
         if (btnTitle) btnTitle.textContent = originalText;
@@ -110,19 +135,34 @@
       var payload = buildNotifyPayload(notifyForm);
       var targetUrl = CONFIG.NOTIFY_WEBHOOK_URL || CONFIG.LISTING_WEBHOOK_URL;
 
+      if (!targetUrl) {
+        var fd = new FormData(notifyForm);
+        var interests = fd.getAll("interest").map(function (v) { return String(v).trim(); }).filter(Boolean);
+        var mailtoUrl = buildMailtoHref("Local Muslims Launch Update Request", [
+          "Name: " + String(fd.get("name") || "").trim(),
+          "Email: " + String(fd.get("email") || "").trim(),
+          "Area: " + String(fd.get("city") || "").trim(),
+          interests.length ? ("Interests: " + interests.join(", ")) : "",
+          fd.get("message") ? ("Note: " + String(fd.get("message") || "").trim()) : ""
+        ]);
+        showToast("Email collection is paused. Please email hello@localmuslims.com instead.");
+        global.location.href = mailtoUrl;
+        return;
+      }
+
       if (submitBtn) submitBtn.disabled = true;
       if (btnSpan) btnSpan.textContent = "Submitting...";
 
       try {
-        await postPabbly(targetUrl, payload);
+        await postWebhook(targetUrl, payload);
         if (notifySuccessEl) {
           notifyForm.style.display = "none";
           notifySuccessEl.classList.add("is-visible");
         }
-        showToast("JazakAllahu Khayran! You're on the Dallas-Fort Worth early access list.");
+        showToast("JazakAllahu Khayran! Launch request received.");
         notifyForm.reset();
       } catch (err) {
-        showToast("Could not send right now. Please try again or email hello@localmuslims.com.");
+        showToast("Could not send right now. Please email hello@localmuslims.com.");
       } finally {
         if (submitBtn) submitBtn.disabled = false;
         if (btnSpan) btnSpan.textContent = originalText;
