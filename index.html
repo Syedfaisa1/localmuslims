@@ -5621,25 +5621,25 @@
         <div class="lm-film" aria-hidden="true">
           <!-- Scene 0: Modern Masjid Drone Video -->
           <div class="lm-clip active" data-clip="0">
-            <video loop muted playsinline preload="none" poster="images/hero-quran-beam.jpg">
+            <video autoplay loop muted playsinline preload="auto">
               <source src="video/masjid.mp4" type="video/mp4" />
             </video>
           </div>
           <!-- Scene 1: People Sharing Halal Meal Video -->
           <div class="lm-clip" data-clip="1">
-            <video loop muted playsinline preload="none" poster="islamic%20images/imgs%20(1).jpeg">
+            <video loop muted playsinline preload="metadata">
               <source src="video/halal-food.mp4" type="video/mp4" />
             </video>
           </div>
           <!-- Scene 2: Worshipper Prostrating in Masjid Video -->
           <div class="lm-clip" data-clip="2">
-            <video loop muted playsinline preload="none" poster="images/hero-salah-rug.jpg">
+            <video loop muted playsinline preload="metadata">
               <source src="video/prayer-timing.mp4" type="video/mp4" />
             </video>
           </div>
           <!-- Scene 3: Highway Road Trip Video -->
           <div class="lm-clip" data-clip="3">
-            <video loop muted playsinline preload="none" poster="islamic%20images/imgs%20(3).jpeg">
+            <video loop muted playsinline preload="metadata">
               <source src="video/trips.mp4" type="video/mp4" />
             </video>
           </div>
@@ -7493,7 +7493,7 @@
           clip.classList.toggle("active", isOn);
           var vid = clip.querySelector("video");
           if (vid) {
-            if (isOn && window.innerWidth >= 768) {
+            if (isOn) {
               vid.play().catch(function () { });
             } else {
               vid.pause();
@@ -7547,6 +7547,12 @@
           window.scrollTo({ top: targetY, behavior: "smooth" });
         });
       });
+
+      // Start Scene 0 video immediately on initial load across all resolutions
+      if (clips[0]) {
+        var firstHeroVid = clips[0].querySelector("video");
+        if (firstHeroVid) firstHeroVid.play().catch(function () { });
+      }
 
       // 3. Reading Progress Bar, Navbar Solid Switch & Journey Scene Sync
       var progressBar = document.getElementById("reading-progress");
